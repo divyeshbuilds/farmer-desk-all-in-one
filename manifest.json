@@ -1,0 +1,16 @@
+{
+  "name": "Farmer Desk All in One",
+  "short_name": "Farmer Desk",
+  "description": "Free all-in-one farmer desk: fair price, profit, schemes, insurance, credit, weather, tracking. English/Hindi, no login.",
+  "lang": "en",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3d2e",
+  "theme_color": "#0b3d2e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

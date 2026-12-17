@@ -10,6 +10,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Farmer Desk" />
+<meta name="application-name" content="Farmer Desk" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23166534'/%3E%3Cpath d='M90 148V84M90 96C90 62 64 40 34 36c2 38 22 60 56 60Zm0-14c0-30 20-50 52-54-2 36-20 54-52 54Z' stroke='white' stroke-width='11' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="icon" href="data:," />
 <title>Farmer Desk All in One — Fair Price, Profit, Schemes, Insurance, Credit | किसान डेस्क</title>
 <meta name="description" content="Free farmer desk for India: mandi net price calculator after transport and commission, MSP 2026-27, crop profit calculator, store or sell, PM-KISAN and PMFBY checklist, KCC loan calculator, input cost, labour planner, land records. आज का मंडी भाव समझें, फसल बेचने का सही भाव निकालें, aaj ka mandi bhav, soyabean bhav, fasals bechne ka rate, kisan payment hisaab. No login, English and Hindi." />
@@ -287,15 +290,101 @@ button:active,.pcard:active{transform:scale(.985)}
   .hero p,.chip{color:#000}.chip{border-color:#999}
   a{color:#000;text-decoration:none}
 }
+
+/* ===== Premium online / app layer ===== */
+:root{--gold:#f59e0b;--teal:#0f766e;--glass:rgba(255,255,255,.72);--ring:0 0 0 3px var(--green-soft)}
+@media (prefers-color-scheme:dark){:root{--glass:rgba(22,33,26,.78)}}
+body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(--green2) 18%,transparent),transparent 60%),radial-gradient(700px 380px at -10% 240px,color-mix(in srgb,var(--gold) 12%,transparent),transparent 60%),var(--bg)}
+.topbar{background:var(--glass);backdrop-filter:blur(16px) saturate(1.4)}
+.hero{background:linear-gradient(150deg,#052e16 0%,#14532d 38%,#166534 62%,#4d7c0f 100%);border:1px solid rgba(255,255,255,.18)}
+.hero h1{font-weight:800;text-wrap:balance}
+.chip{backdrop-filter:blur(6px)}
+.btn{border-radius:15px}
+.btn:hover{box-shadow:0 8px 22px rgba(22,101,52,.28)}
+.pcard{border-radius:20px;background:linear-gradient(180deg,var(--card),var(--card2));position:relative;overflow:hidden}
+.pcard::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--green2),#84cc16,var(--gold));opacity:0;transition:opacity .2s}
+.pcard:hover::before,.pcard:focus-visible::before{opacity:1}
+.pcard .ic{width:50px;height:50px;border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.card,.mod-head{border-radius:20px}
+.mod-head{background:linear-gradient(135deg,var(--card),var(--card2));border-top:4px solid var(--green2)}
+.big-num{letter-spacing:-.02em}
+.saved .stat,.steps .step{background:linear-gradient(180deg,var(--card),var(--card2))}
+.online-hero{border-radius:22px;padding:22px;color:#f0fdf4;background:linear-gradient(140deg,#082f2e,#14532d 55%,#3f6212);box-shadow:var(--shadow);margin-bottom:14px;position:relative;overflow:hidden}
+.online-hero::after{content:"";position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.5),transparent 65%)}
+.online-hero h3{font-size:1.35rem;position:relative;z-index:1}
+.online-hero p{color:#d1fae5;position:relative;z-index:1;max-width:62ch}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite;vertical-align:middle;margin-right:7px}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.netbanner{display:none;border:1.5px solid var(--amber);background:var(--amber-soft);border-radius:14px;padding:12px 15px;font-weight:700;margin:0 0 14px}
+.netbanner.show{display:block}
+.wx-now{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:stretch}
+@media(max-width:700px){.wx-now{grid-template-columns:1fr}}
+.wx-temp{font-family:"Sora","Hind",sans-serif;font-size:clamp(3rem,11vw,4.6rem);font-weight:800;line-height:1;color:var(--green)}
+.wx-days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:14px}
+@media(max-width:760px){.wx-days{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:430px){.wx-days{grid-template-columns:repeat(2,1fr)}}
+.wx-day{border:1px solid var(--line);border-radius:15px;padding:12px 10px;background:var(--card2);text-align:center}
+.wx-day b{display:block}.wx-day .rain{color:var(--blue);font-weight:800}.wx-day span{color:var(--muted);font-size:.88rem}
+.chart-wrap{position:relative;height:250px;margin-top:14px}
+.chart-wrap.small{height:210px}
+.skel{border-radius:14px;min-height:18px;margin:10px 0;background:linear-gradient(90deg,var(--bg2) 25%,var(--card2) 50%,var(--bg2) 75%);background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{to{background-position:-200% 0}}
+.place-btn{width:100%;text-align:left;margin-bottom:9px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:700px){.svc-grid{grid-template-columns:1fr}}
+.svc{border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(180deg,var(--card),var(--card2));display:flex;flex-direction:column;gap:8px}
+.svc .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--green-soft);color:var(--green)}
+.svc h3{margin:0}.svc p{margin:0;color:var(--muted);flex:1}.svc .domain{font-weight:800;color:var(--green);font-size:.92rem;word-break:break-all}
+.calc-panel{display:none}.calc-panel.on{display:block;animation:fade .2s ease}
+.cal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:14px 0}
+@media(max-width:640px){.cal-grid{grid-template-columns:repeat(3,1fr)}}
+.cal-m{border:1px solid var(--line);border-radius:13px;padding:11px 8px;text-align:center;background:var(--card2);font-weight:700;position:relative}
+.cal-m small{display:block;color:var(--muted);font-weight:600}
+.cal-m.sow{background:var(--green-soft);border-color:var(--green2)}
+.cal-m.harvest{background:var(--amber-soft);border-color:var(--amber)}
+.cal-m.both{background:linear-gradient(135deg,var(--green-soft) 50%,var(--amber-soft) 50%);border-color:var(--green2)}
+.cal-m.now{box-shadow:var(--ring)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:.92rem}
+.legend i{width:14px;height:14px;border-radius:4px;display:inline-block;vertical-align:-2px;margin-right:5px}
+#splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:linear-gradient(160deg,#052e16,#166534 60%,#3f6212);color:#f0fdf4;transition:opacity .45s,visibility .45s;animation:splashHide .4s ease 1.15s forwards}
+#splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+@keyframes splashHide{to{opacity:0;visibility:hidden}}
+.splash-in{text-align:center;padding:24px}
+.splash-leaf{width:86px;height:86px;margin:0 auto 16px;border-radius:26px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;animation:splashPop .7s cubic-bezier(.2,1.4,.4,1)}
+@keyframes splashPop{from{transform:scale(.7);opacity:0}}
+.splash-in h1{font-size:2rem}.splash-in p{color:#d1fae5;margin:8px 0 0}
+.splash-bar{width:150px;height:5px;border-radius:99px;background:rgba(255,255,255,.25);margin:20px auto 0;overflow:hidden}
+.splash-bar i{display:block;height:100%;width:45%;border-radius:99px;background:#fbbf24;animation:splashLoad 1s ease-in-out infinite alternate}
+@keyframes splashLoad{to{transform:translateX(125px)}}
+.install-steps{margin:0;padding-left:22px;color:var(--muted)}
+.install-steps li{margin:9px 0}.install-steps b{color:var(--ink)}
+@media(max-width:760px){
+ .hero-cta{display:grid;grid-template-columns:1fr 1fr}
+ .hero-cta .btn:first-child{grid-column:1/-1}
+ .hero-cta .btn{flex:none;min-height:52px;padding:11px 12px}
+ .chip{padding:5px 11px;font-size:.86rem}
+ .hero p{font-size:1rem;margin:8px 0 13px}
+ .chart-wrap{height:230px}
+}
+@media(max-width:520px){#installTopBtn{display:none}}
+@media print{#splash,.netbanner,.chart-wrap{display:none!important}}
 </style>
 </head>
 <body>
+<div id="splash" aria-hidden="true"><div class="splash-in">
+  <div class="splash-leaf"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></div>
+  <h1>Farmer Desk</h1><p>किसान डेस्क · Fair price · Live weather · Schemes</p>
+  <div class="splash-bar"><i></i></div>
+</div></div>
 <header class="topbar"><div class="topbar-in">
   <div class="brand"><span class="leaf" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></span><span data-en="Farmer Desk" data-hi="किसान डेस्क">Farmer Desk</span></div>
   <div class="lang" role="group" id="langGroup" aria-label="Language">
     <button id="langEn" class="on" type="button">English</button>
     <button id="langHi" type="button">हिंदी</button>
   </div>
+  <button class="icon-btn" id="installTopBtn" type="button" aria-label="Install app" title="Install app">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16"/></svg>
+  </button>
   <button class="icon-btn" id="deleteAllBtn" type="button" aria-label="Delete all my data" title="Delete all my data">
     <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m3 0-1 13a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1L6 7"/></svg>
   </button>
@@ -312,13 +401,16 @@ button:active,.pcard:active{transform:scale(.985)}
       <span class="chip" data-en="100% Free" data-hi="100% मुफ़्त">100% Free</span>
       <span class="chip" data-en="No login" data-hi="लॉगिन नहीं">No login</span>
       <span class="chip" data-en="No OTP · No bank details" data-hi="OTP नहीं · बैंक जानकारी नहीं">No OTP · No bank details</span>
+      <span class="chip"><span class="live-dot"></span><span data-en="Live weather online" data-hi="ऑनलाइन लाइव मौसम">Live weather online</span></span>
     </div>
     <div class="hero-cta">
       <button class="btn amber" type="button" data-open="fair" data-en="Check my selling price →" data-hi="मेरा बेचने का भाव जाँचें →">Check my selling price →</button>
+      <button class="btn ghost-light" type="button" data-open="online" data-en="🌐 Online tools" data-hi="🌐 ऑनलाइन टूल">🌐 Online tools</button>
       <button class="btn ghost-light" type="button" data-open="scheme" data-en="Check my schemes" data-hi="मेरी योजनाएँ जाँचें">Check my schemes</button>
     </div>
   </div>
 
+  <div class="netbanner" id="netBanner" role="status"></div>
   <div id="profileBar"></div>
   <div id="alertStrip"></div>
   <div class="saved" id="savedStrip" aria-live="polite"></div>
@@ -341,9 +433,11 @@ button:active,.pcard:active{transform:scale(.985)}
   <div class="card" style="margin-top:18px">
     <h3 data-en="Your data, your control — no limits" data-hi="आपका डेटा, आपका नियंत्रण — कोई सीमा नहीं">Your data, your control — no limits</h3>
     <p style="color:var(--muted);margin:0 0 14px" data-en="Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server — the backup file is yours." data-hi="एक फोन पर कई किसान (परिवार / FPO) ट्रैक करें, बैकअप फाइल डाउनलोड करके किसी नए फोन पर वापस लाएँ, CSV निकालें, रिमाइंडर फोन कैलेंडर में जोड़ें, और सारांश WhatsApp पर भेजें। कुछ भी किसी सर्वर पर नहीं जाता — बैकअप फाइल आपकी है।">Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server — the backup file is yours.</p>
+<p id="installStatus" style="color:var(--muted);margin:0 0 14px;font-weight:600"></p>
     <p style="color:var(--muted);margin:0 0 14px" data-en="Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap. Take a backup file every month and keep it in WhatsApp / Drive / memory card." data-hi="सलाह: इस डेस्क को होम स्क्रीन पर रखें — ब्राउज़र मेनू (⋮) → “होम स्क्रीन पर जोड़ें”। फिर ऐप की तरह एक टैप में खुलेगा। हर महीने बैकअप फाइल लेकर WhatsApp / Drive / मेमोरी कार्ड में रखें।">Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap. Take a backup file every month and keep it in WhatsApp / Drive / memory card.</p>
     <div class="btnrow" style="margin:0 0 12px">
       <button class="btn small" type="button" data-open="track" data-en="Backup · Restore · Reminders →" data-hi="बैकअप · वापस लाएँ · रिमाइंडर →">Backup · Restore · Reminders →</button>
+      <button class="btn amber small" type="button" id="installBtn" data-en="📲 Install App — home screen" data-hi="📲 ऐप इंस्टॉल करें — होम स्क्रीन">📲 Install App — home screen</button>
       <button class="btn danger small" type="button" id="deleteAllBtn2" data-en="Delete all my data" data-hi="मेरा सारा डेटा डिलीट करें">Delete all my data</button>
     </div>
   </div>
@@ -750,6 +844,7 @@ button:active,.pcard:active{transform:scale(.985)}
     <div>
       <div class="card">
         <h3 data-en="Official weather sources (free)" data-hi="आधिकारिक मौसम स्रोत (मुफ़्त)">Official weather sources (free)</h3>
+        <button class="btn" type="button" data-open="online" style="width:100%;margin-bottom:14px" data-en="🌐 Open Live Weather (online) →" data-hi="🌐 लाइव मौसम खोलें (ऑनलाइन) →">🌐 Open Live Weather (online) →</button>
         <div id="weatherSources"></div>
         <div class="note" data-en="Check the forecast for your district, not just your state. A warning for a far district may not affect your village — and a local warning matters even if the state looks clear." data-hi="अपने ज़िले का पूर्वानुमान देखें, सिर्फ़ राज्य का नहीं। दूर के ज़िले की चेतावनी आपके गाँव को प्रभावित न करे — और स्थानीय चेतावनी मायने रखती है भले राज्य साफ दिखे।">Check the forecast for your district, not just your state. A warning for a far district may not affect your village — and a local warning matters even if the state looks clear.</div>
       </div>
@@ -773,6 +868,176 @@ button:active,.pcard:active{transform:scale(.985)}
           <option value="dry" data-en="Long dry spell, no rain" data-hi="लंबा सूखा, बारिश नहीं">Long dry spell, no rain</option>
         </select></div>
       <div id="wxActions" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ONLINE TOOLS ============ -->
+<section class="module" id="mod-online">
+  <button class="btn ghost small back" type="button" data-home data-en="← All problems" data-hi="← सभी समस्याएँ">← All problems</button>
+  <div class="online-hero">
+    <h3><span class="live-dot"></span><span data-en="Online Tools — live &amp; official" data-hi="ऑनलाइन टूल — लाइव व आधिकारिक">Online Tools — live &amp; official</span></h3>
+    <p data-en="Live weather from Open-Meteo, official mandi &amp; scheme portals, smart farm calculators and crop calendar. Every online result shows its source and time. No login, no fake prices." data-hi="Open-Meteo से लाइव मौसम, आधिकारिक मंडी व योजना पोर्टल, स्मार्ट खेती कैलकुलेटर और फसल कैलेंडर। हर ऑनलाइन परिणाम में स्रोत व समय दिखता है। लॉगिन नहीं, नकली भाव नहीं।">Live weather from Open-Meteo, official mandi &amp; scheme portals, smart farm calculators and crop calendar. Every online result shows its source and time. No login, no fake prices.</p>
+  </div>
+  <div class="tabs" role="tablist">
+    <button type="button" class="on" data-tab="on-weather" data-en="🌦 Live weather" data-hi="🌦 लाइव मौसम">🌦 Live weather</button>
+    <button type="button" data-tab="on-mandi" data-en="🏪 Mandi price" data-hi="🏪 मंडी भाव">🏪 Mandi price</button>
+    <button type="button" data-tab="on-services" data-en="🏛 Official services" data-hi="🏛 आधिकारिक सेवाएँ">🏛 Official services</button>
+    <button type="button" data-tab="on-calc" data-en="🧮 Smart calculators" data-hi="🧮 स्मार्ट कैलकुलेटर">🧮 Smart calculators</button>
+    <button type="button" data-tab="on-calendar" data-en="📅 Crop calendar" data-hi="📅 फसल कैलेंडर">📅 Crop calendar</button>
+  </div>
+
+  <div class="tabpane on" id="on-weather">
+    <div class="card">
+      <h3 data-en="Live weather for your village / district" data-hi="आपके गाँव / ज़िले का लाइव मौसम">Live weather for your village / district</h3>
+      <div class="frow">
+        <div class="field"><label data-en="District / town name" data-hi="ज़िला / शहर का नाम">District / town name</label>
+          <input id="wxPlace" type="search" inputmode="search" autocomplete="off" placeholder="e.g. Sehore" /></div>
+        <div class="field"><label data-en="Search online" data-hi="ऑनलाइन खोजें">Search online</label>
+          <button class="btn" type="button" id="wxSearch" style="width:100%" data-en="Search weather" data-hi="मौसम खोजें">Search weather</button></div>
+      </div>
+      <button class="btn ghost" type="button" id="wxLocate" style="width:100%" data-en="📍 Use my location" data-hi="📍 मेरी लोकेशन इस्तेमाल करें">📍 Use my location</button>
+      <div id="wxPlaces" style="margin-top:14px"></div>
+      <div id="wxLive" aria-live="polite" style="margin-top:14px"></div>
+      <div class="chart-wrap" id="wxChartWrap" style="display:none"><canvas id="wxChart" aria-label="7 day temperature and rain chart"></canvas></div>
+      <div id="wxAdvice"></div>
+      <div class="note"><span data-en="Source: Open-Meteo (free weather API, CC BY 4.0) — this is a forecast model, not IMD. For official warnings always check IMD:" data-hi="स्रोत: Open-Meteo (मुफ़्त मौसम API, CC BY 4.0) — यह पूर्वानुमान मॉडल है, IMD नहीं। आधिकारिक चेतावनी के लिए हमेशा IMD देखें:">Source: Open-Meteo (free weather API, CC BY 4.0) — this is a forecast model, not IMD. For official warnings always check IMD:</span>
+        <a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener"><b>mausam.imd.gov.in</b></a> ·
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener">open-meteo.com</a></div>
+    </div>
+  </div>
+
+  <div class="tabpane" id="on-mandi">
+    <div class="card">
+      <h3 data-en="Today's mandi price — the honest way" data-hi="आज का मंडी भाव — ईमानदार तरीका">Today's mandi price — the honest way</h3>
+      <div class="warn" data-en="⚠ We do NOT show a fake “live price”. Real prices change by mandi, grade and hour. Check the official reported price below, then compare your real buyer quotes here and in Fair Price Desk." data-hi="⚠ हम नकली “लाइव भाव” नहीं दिखाते। असली भाव मंडी, ग्रेड व घंटे से बदलता है। नीचे आधिकारिक रिपोर्ट भाव देखें, फिर अपने असली खरीदार भाव यहाँ व सही भाव डेस्क में तुलना करें।">⚠ We do NOT show a fake “live price”. Real prices change by mandi, grade and hour. Check the official reported price below, then compare your real buyer quotes here and in Fair Price Desk.</div>
+      <div class="frow">
+        <div class="field"><label data-en="Crop" data-hi="फसल">Crop</label><select id="mdCrop"></select></div>
+        <div class="field"><label data-en="State" data-hi="राज्य">State</label><select id="mdState"></select></div>
+        <div class="field"><label data-en="District / mandi (optional)" data-hi="ज़िला / मंडी (वैकल्पिक)">District / mandi (optional)</label><input id="mdDistrict" type="text" placeholder="e.g. Sehore" /></div>
+      </div>
+      <div id="mdGuide"></div>
+      <div class="btnrow">
+        <a class="btn small" href="https://agmarknet.gov.in/" target="_blank" rel="noopener" data-en="Agmarknet — official prices ↗" data-hi="Agmarknet — आधिकारिक भाव ↗">Agmarknet — official prices ↗</a>
+        <a class="btn ghost small" href="https://enam.gov.in/" target="_blank" rel="noopener" data-en="eNAM — online mandi ↗" data-hi="eNAM — ऑनलाइन मंडी ↗">eNAM — online mandi ↗</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3 data-en="Compare quotes you actually got (₹/quintal)" data-hi="मिले असली भाव तुलना करें (₹/क्विंटल)">Compare quotes you actually got (₹/quintal)</h3>
+      <div id="mdQuotes"></div>
+      <div id="mdResult" aria-live="polite"></div>
+      <div class="chart-wrap small" id="mdChartWrap" style="display:none"><canvas id="mdChart" aria-label="Buyer quote comparison chart"></canvas></div>
+      <button class="btn amber" type="button" data-open="fair" style="width:100%;margin-top:14px" data-en="Now check net price after transport &amp; commission →" data-hi="अब ट्रांसपोर्ट व कमीशन के बाद शुद्ध भाव जाँचें →">Now check net price after transport &amp; commission →</button>
+    </div>
+  </div>
+
+  <div class="tabpane" id="on-services">
+    <div class="warn" data-en="⚠ Use only these official government domains. Never share OTP, never pay an agent for a free government service." data-hi="⚠ सिर्फ़ ये आधिकारिक सरकारी डोमेन इस्तेमाल करें। OTP कभी न दें, मुफ़्त सरकारी सेवा के लिए एजेंट को पैसा न दें।">⚠ Use only these official government domains. Never share OTP, never pay an agent for a free government service.</div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+
+  <div class="tabpane" id="on-calc">
+    <div class="card">
+      <h3 data-en="Smart farm calculators" data-hi="स्मार्ट खेती कैलकुलेटर">Smart farm calculators</h3>
+      <div class="field"><label data-en="Choose calculator" data-hi="कैलकुलेटर चुनें">Choose calculator</label>
+        <select id="calcType">
+          <option value="npk" data-en="Fertiliser NPK dose" data-hi="खाद NPK मात्रा">Fertiliser NPK dose</option>
+          <option value="seed" data-en="Seed rate" data-hi="बीज दर">Seed rate</option>
+          <option value="spray" data-en="Spray dilution / tank" data-hi="छिड़काव घोल / टंकी">Spray dilution / tank</option>
+          <option value="drip" data-en="Drip irrigation water &amp; time" data-hi="ड्रिप सिंचाई पानी व समय">Drip irrigation water &amp; time</option>
+          <option value="unit" data-en="Unit converter (acre / bigha / quintal…)" data-hi="इकाई बदलें (एकड़ / बीघा / क्विंटल…)">Unit converter (acre / bigha / quintal…)</option>
+          <option value="livestock" data-en="Livestock feed estimate" data-hi="पशु चारा अनुमान">Livestock feed estimate</option>
+        </select></div>
+
+      <div class="calc-panel on" data-calc="npk">
+        <div class="frow">
+          <div class="field"><label data-en="Crop" data-hi="फसल">Crop</label><select id="npkCrop"></select></div>
+          <div class="field"><label data-en="Area (acre)" data-hi="क्षेत्रफल (एकड़)">Area (acre)</label><input id="npkAcres" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 2" /></div>
+          <div class="field"><label>N (kg/acre)</label><input id="npkN" class="calc-in" type="number" inputmode="decimal" min="0" /></div>
+          <div class="field"><label>P₂O₅ (kg/acre)</label><input id="npkP" class="calc-in" type="number" inputmode="decimal" min="0" /></div>
+          <div class="field"><label>K₂O (kg/acre)</label><input id="npkK" class="calc-in" type="number" inputmode="decimal" min="0" /></div>
+        </div>
+        <div id="npkResult" aria-live="polite"></div>
+        <div class="note" data-en="General dose guidance only. Your Soil Health Card dose is best — soil, variety and irrigation change the right dose. Split urea as advised locally; do not apply all at once." data-hi="सामान्य मात्रा मार्गदर्शन। मृदा स्वास्थ्य कार्ड की मात्रा सबसे अच्छी है — मिट्टी, किस्म व सिंचाई से सही मात्रा बदलती है। यूरिया स्थानीय सलाह अनुसार बाँटकर डालें; एक साथ सारा न डालें।">General dose guidance only. Your Soil Health Card dose is best — soil, variety and irrigation change the right dose. Split urea as advised locally; do not apply all at once.</div>
+      </div>
+
+      <div class="calc-panel" data-calc="seed">
+        <div class="frow">
+          <div class="field"><label data-en="Crop" data-hi="फसल">Crop</label><select id="seedCrop"></select></div>
+          <div class="field"><label data-en="Area (acre)" data-hi="क्षेत्रफल (एकड़)">Area (acre)</label><input id="seedAcres" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 2" /></div>
+          <div class="field"><label data-en="Seed rate (kg/acre)" data-hi="बीज दर (kg/एकड़)">Seed rate (kg/acre)</label><input id="seedRate" class="calc-in" type="number" inputmode="decimal" min="0" /></div>
+        </div>
+        <label class="toggle-row"><input type="checkbox" id="seedBuffer" class="calc-in" checked /><span><b data-en="Add 10% extra for gap filling" data-hi="खाली जगह भरने के लिए 10% extra जोड़ें">Add 10% extra for gap filling</b></span></label>
+        <div id="seedResult" aria-live="polite"></div>
+        <div class="note" data-en="Seed rate changes with variety, spacing and germination %. Follow the seed packet / KVK advice for your variety." data-hi="बीज दर किस्म, दूरी व अंकुरण % से बदलती है। अपनी किस्म के लिए बीज पैकेट / KVK सलाह मानें।">Seed rate changes with variety, spacing and germination %. Follow the seed packet / KVK advice for your variety.</div>
+      </div>
+
+      <div class="calc-panel" data-calc="spray">
+        <div class="frow">
+          <div class="field"><label data-en="Dose per litre of water" data-hi="प्रति लीटर पानी मात्रा">Dose per litre of water</label><input id="spDose" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 2" /></div>
+          <div class="field"><label data-en="Dose unit" data-hi="मात्रा इकाई">Dose unit</label>
+            <select id="spUnit"><option value="ml">ml / litre</option><option value="g">gram / litre</option></select></div>
+          <div class="field"><label data-en="Tank size (litre)" data-hi="टंकी आकार (लीटर)">Tank size (litre)</label><input id="spTank" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 15" /></div>
+          <div class="field"><label data-en="Water needed (litre/acre)" data-hi="पानी चाहिए (लीटर/एकड़)">Water needed (litre/acre)</label><input id="spWater" class="calc-in" type="number" inputmode="decimal" min="0" value="80" /></div>
+          <div class="field"><label data-en="Area (acre)" data-hi="क्षेत्रफल (एकड़)">Area (acre)</label><input id="spAcres" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 2" /></div>
+        </div>
+        <div id="spResult" aria-live="polite"></div>
+        <div class="note" data-en="⚠ Always follow the pesticide label dose and safety instructions — label is law. Wear gloves/mask, never spray against wind, keep away from children and animals." data-hi="⚠ हमेशा कीटनाशक लेबल मात्रा व सुरक्षा निर्देश मानें — लेबल ही कानून है। दस्ताने/मास्क पहनें, हवा के विरुद्ध छिड़काव न करें, बच्चों व पशुओं से दूर रखें।">⚠ Always follow the pesticide label dose and safety instructions — label is law. Wear gloves/mask, never spray against wind, keep away from children and animals.</div>
+      </div>
+
+      <div class="calc-panel" data-calc="drip">
+        <div class="frow">
+          <div class="field"><label data-en="Area (acre)" data-hi="क्षेत्रफल (एकड़)">Area (acre)</label><input id="drAcres" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 1" /></div>
+          <div class="field"><label data-en="Emitter discharge (litre/hour)" data-hi="ड्रिपर पानी (लीटर/घंटा)">Emitter discharge (litre/hour)</label><input id="drLph" class="calc-in" type="number" inputmode="decimal" min="0" value="4" /></div>
+          <div class="field"><label data-en="Row spacing (metre)" data-hi="कतार दूरी (मीटर)">Row spacing (metre)</label><input id="drRow" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 1.2" /></div>
+          <div class="field"><label data-en="Plant / emitter spacing (metre)" data-hi="पौधा / ड्रिपर दूरी (मीटर)">Plant / emitter spacing (metre)</label><input id="drPlant" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 0.6" /></div>
+          <div class="field"><label data-en="Water depth wanted (mm)" data-hi="पानी गहराई चाहिए (mm)">Water depth wanted (mm)</label><input id="drMm" class="calc-in" type="number" inputmode="decimal" min="0" value="10" /></div>
+        </div>
+        <div id="drResult" aria-live="polite"></div>
+      </div>
+
+      <div class="calc-panel" data-calc="unit">
+        <div class="frow">
+          <div class="field"><label data-en="Type" data-hi="प्रकार">Type</label>
+            <select id="unCat"><option value="land" data-en="Land area" data-hi="ज़मीन क्षेत्रफल">Land area</option><option value="weight" data-en="Weight" data-hi="वज़न">Weight</option></select></div>
+          <div class="field"><label data-en="Value" data-hi="मान">Value</label><input id="unVal" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 5" /></div>
+          <div class="field"><label data-en="From" data-hi="से">From</label><select id="unFrom"></select></div>
+          <div class="field"><label data-en="To" data-hi="में">To</label><select id="unTo"></select></div>
+          <div class="field" id="unRegionRow"><label data-en="Bigha region (bigha size varies!)" data-hi="बीघा क्षेत्र (बीघा आकार बदलता है!)">Bigha region (bigha size varies!)</label>
+            <select id="unRegion">
+              <option value="0.625" data-en="UP / MP / Bihar type — 1 bigha ≈ 0.625 acre" data-hi="UP / MP / बिहार प्रकार — 1 बीघा ≈ 0.625 एकड़">UP / MP / Bihar type — 1 bigha ≈ 0.625 acre</option>
+              <option value="0.33" data-en="West Bengal / Assam type — 1 bigha ≈ 0.33 acre" data-hi="पश्चिम बंगाल / असम प्रकार — 1 बीघा ≈ 0.33 एकड़">West Bengal / Assam type — 1 bigha ≈ 0.33 acre</option>
+              <option value="0.4" data-en="Rajasthan kachha bigha ≈ 0.4 acre" data-hi="राजस्थान कच्चा बीघा ≈ 0.4 एकड़">Rajasthan kachha bigha ≈ 0.4 acre</option>
+            </select></div>
+        </div>
+        <div id="unResult" aria-live="polite"></div>
+        <div class="note" data-en="Bigha is NOT one fixed size in India — it changes by state and even district. For land sale / record, always confirm sq. ft. / hectare in the official record." data-hi="बीघा भारत में एक तय आकार नहीं है — राज्य व ज़िले से बदलता है। ज़मीन बिक्री / रिकॉर्ड के लिए हमेशा आधिकारिक रिकॉर्ड में वर्ग फुट / हेक्टेयर जाँचें।">Bigha is NOT one fixed size in India — it changes by state and even district. For land sale / record, always confirm sq. ft. / hectare in the official record.</div>
+      </div>
+
+      <div class="calc-panel" data-calc="livestock">
+        <div class="frow">
+          <div class="field"><label data-en="Animal" data-hi="पशु">Animal</label>
+            <select id="lvAnimal">
+              <option value="cow" data-en="Cow" data-hi="गाय">Cow</option>
+              <option value="buffalo" data-en="Buffalo" data-hi="भैंस">Buffalo</option>
+              <option value="goat" data-en="Goat" data-hi="बकरी">Goat</option>
+            </select></div>
+          <div class="field"><label data-en="Number of animals" data-hi="पशुओं की संख्या">Number of animals</label><input id="lvCount" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 2" /></div>
+          <div class="field"><label data-en="Avg body weight (kg)" data-hi="औसत शरीर वज़न (kg)">Avg body weight (kg)</label><input id="lvWeight" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 400" /></div>
+          <div class="field"><label data-en="Milk (litre/day/animal)" data-hi="दूध (लीटर/दिन/पशु)">Milk (litre/day/animal)</label><input id="lvMilk" class="calc-in" type="number" inputmode="decimal" min="0" placeholder="e.g. 8" /></div>
+        </div>
+        <div id="lvResult" aria-live="polite"></div>
+        <div class="note" data-en="Rough estimate only (dry matter ≈ 2.5–3% of body weight for cattle/buffalo, 3–4% for goats). Breed, pregnancy, season and fodder quality change needs — confirm with your veterinary doctor." data-hi="सिर्फ़ मोटा अनुमान (शुष्क पदार्थ ≈ गाय/भैंस शरीर वज़न का 2.5–3%, बकरी 3–4%)। नस्ल, गर्भावस्था, मौसम व चारा गुणवत्ता से ज़रूरत बदलती है — पशु चिकित्सक से जाँचें।">Rough estimate only (dry matter ≈ 2.5–3% of body weight for cattle/buffalo, 3–4% for goats). Breed, pregnancy, season and fodder quality change needs — confirm with your veterinary doctor.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabpane" id="on-calendar">
+    <div class="card">
+      <h3 data-en="Crop calendar — sowing &amp; harvest windows" data-hi="फसल कैलेंडर — बुवाई व कटाई समय">Crop calendar — sowing &amp; harvest windows</h3>
+      <div class="field"><label data-en="Crop" data-hi="फसल">Crop</label><select id="calCrop"></select></div>
+      <div id="calResult" aria-live="polite"></div>
+      <div class="note" data-en="General India guidance. Sowing window changes with your state, soil, irrigation and variety duration — confirm with KVK / agriculture office before sowing." data-hi="सामान्य भारत मार्गदर्शन। बुवाई समय राज्य, मिट्टी, सिंचाई व किस्म अवधि से बदलता है — बुवाई से पहले KVK / कृषि कार्यालय से जाँचें।">General India guidance. Sowing window changes with your state, soil, irrigation and variety duration — confirm with KVK / agriculture office before sowing.</div>
     </div>
   </div>
 </section>
@@ -819,6 +1084,7 @@ button:active,.pcard:active{transform:scale(.985)}
       <div class="field"><label data-en="Add entry in season" data-hi="एंट्री का मौसम">Add entry in season</label><select id="ledgerAddSeason"></select></div>
     </div>
     <div id="seasonTotals"></div>
+    <div class="chart-wrap small" id="ledgerChartWrap" style="display:none"><canvas id="ledgerChart" aria-label="Season income and cost chart"></canvas></div>
     <div class="frow">
       <div class="field"><label data-en="Income or cost?" data-hi="आय या खर्च?">Income or cost?</label>
         <select id="ledType">
@@ -948,9 +1214,22 @@ button:active,.pcard:active{transform:scale(.985)}
     </div>
   </div>
 </div>
+<div class="modal" id="installModal" role="dialog" aria-modal="true">
+  <div class="box" style="max-width:500px;max-height:92vh;overflow:auto">
+    <h3 data-en="📲 Install Farmer Desk as an app" data-hi="📲 Farmer Desk ऐप की तरह इंस्टॉल करें">📲 Install Farmer Desk as an app</h3>
+    <p style="color:var(--muted)" data-en="One tap from your home screen — no Play Store, no login, free. Your saved data stays on this phone." data-hi="होम स्क्रीन से एक टैप — Play Store नहीं, लॉगिन नहीं, मुफ़्त। सेव डेटा इसी फोन में रहेगा।">One tap from your home screen — no Play Store, no login, free. Your saved data stays on this phone.</p>
+    <div id="installGuide"></div>
+    <div class="row">
+      <button class="btn ghost" type="button" id="installClose" data-en="Close" data-hi="बंद करें">Close</button>
+      <button class="btn" type="button" id="installNow" style="display:none" data-en="Install now" data-hi="अभी इंस्टॉल करें">Install now</button>
+    </div>
+  </div>
+</div>
 <button type="button" class="miniverdict" id="miniVerdict"></button>
 <nav class="bottomnav" id="bottomNav" aria-label="Quick actions"></nav>
 <div class="toast" id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script type="application/json" id="farmerData">
 {"msp":[
 {"crop":"Paddy (common)","hi":"धान (सामान्य)","season":"Kharif 2026-27","seasonHi":"खरीफ़ 2026-27","price":2441},
@@ -1019,6 +1298,78 @@ function emiCalc(principal, annualRatePct, months){
   var r = annualRatePct/1200;
   var emi = r===0 ? principal/months : principal*r*Math.pow(1+r,months)/(Math.pow(1+r,months)-1);
   return {emi:emi, total:emi*months, interest:emi*months-principal};
+}
+
+/** Fertiliser kg for NPK dose (kg/acre). DAP 18-46-0, Urea 46% N, MOP 60% K2O. */
+function npkCalc(acres, nPerAcre, pPerAcre, kPerAcre){
+  if(!(acres>0)) return null;
+  var N=nPerAcre*acres, P=pPerAcre*acres, K=kPerAcre*acres;
+  var dap = P>0 ? P/0.46 : 0;
+  var nFromDap = dap*0.18;
+  var urea = Math.max(0,N-nFromDap)/0.46;
+  var mop = K>0 ? K/0.60 : 0;
+  return {N:N,P:P,K:K,dap:dap,urea:urea,mop:mop,nFromDap:nFromDap,
+    dapBags:dap/50, ureaBags:urea/45, mopBags:mop/50};
+}
+function seedCalc(acres, rateKgPerAcre, buffer){
+  if(!(acres>0)||!(rateKgPerAcre>0)) return null;
+  var base=acres*rateKgPerAcre;
+  return {base:base, total: buffer?base*1.10:base};
+}
+function sprayCalc(dosePerLitre, tankLitre, waterPerAcre, acres){
+  if(!(dosePerLitre>0)||!(tankLitre>0)||!(waterPerAcre>0)||!(acres>0)) return null;
+  var water=waterPerAcre*acres;
+  return {perTank:dosePerLitre*tankLitre, water:water, tanks:water/tankLitre,
+    totalChemical:dosePerLitre*water};
+}
+function dripCalc(acres, lph, rowM, plantM, mm){
+  if(!(acres>0)||!(lph>0)||!(rowM>0)||!(plantM>0)||!(mm>0)) return null;
+  var areaM2=acres*4046.8564224;
+  var emitters=areaM2/(rowM*plantM);
+  var flowLph=emitters*lph;
+  var waterL=mm*areaM2; /* 1 mm over 1 m2 = 1 litre */
+  return {emitters:emitters, flowLph:flowLph, waterL:waterL, hours:waterL/flowLph};
+}
+/* factors to base: land base=acre (bigha factor passed in), weight base=kg */
+var UNIT_FACTORS={land:{acre:1,hectare:2.47105381,sqm:0.000247105381,sqft:0.0000229568411},
+  weight:{kg:1,quintal:100,maund:40,tonne:1000,gram:0.001}};
+function unitConvert(cat,value,from,to,bighaAcre){
+  var f=UNIT_FACTORS[cat]; if(!f||!(value>=0)) return null;
+  function factor(u){ return u==="bigha" ? (bighaAcre||0.625) : f[u]; }
+  if(!factor(from)||!factor(to)) return null;
+  return value*factor(from)/factor(to);
+}
+function livestockCalc(animal,count,weightKg,milkPerDay){
+  if(!(count>0)||!(weightKg>0)) return null;
+  var dmPct = animal==="goat" ? [0.03,0.04] : [0.025,0.03];
+  var dmLow=weightKg*dmPct[0]*count, dmHigh=weightKg*dmPct[1]*count;
+  var concentrate=0;
+  if(animal!=="goat") concentrate=(1 + (milkPerDay>0?milkPerDay/2.5:0))*count;
+  else concentrate=(0.2 + (milkPerDay>0?milkPerDay/2.5:0))*count;
+  return {dmLow:dmLow,dmHigh:dmHigh,concentrate:concentrate,
+    greenFodder:(dmLow+dmHigh)/2*2.2, dryFodder:(dmLow+dmHigh)/2*0.9};
+}
+/** Advice codes from daily forecast arrays + current wind/humidity. Pure. */
+function weatherAdvice(daily, current){
+  var codes=[];
+  if(!daily||!daily.time||!daily.time.length) return codes;
+  function at(arr,i){ return arr&&arr[i]!=null?arr[i]:null; }
+  var rainProb2=Math.max(at(daily.precipitation_probability_max,0)||0, at(daily.precipitation_probability_max,1)||0);
+  var rainMm2=(at(daily.precipitation_sum,0)||0)+(at(daily.precipitation_sum,1)||0);
+  var wind2=Math.max(at(daily.wind_speed_10m_max,0)||0, at(daily.wind_speed_10m_max,1)||0,
+    current&&current.wind_speed_10m?current.wind_speed_10m:0);
+  var tmax2=Math.max(at(daily.temperature_2m_max,0)||0, at(daily.temperature_2m_max,1)||0);
+  var tmin7=Math.min.apply(null,(daily.temperature_2m_min||[99]).filter(function(x){return x!=null;}));
+  var rain7=(daily.precipitation_sum||[]).reduce(function(a,b){return a+(b||0);},0);
+  var hum=current&&current.relative_humidity_2m!=null?current.relative_humidity_2m:null;
+  if(rainProb2>=60||rainMm2>=5) codes.push("no-spray-rain","harvest-rain");
+  else if(rainProb2<30&&wind2<=20) codes.push("spray-ok");
+  if(wind2>25) codes.push("wind");
+  if(hum!=null&&hum>=85) codes.push("disease");
+  if(tmax2>=38) codes.push("heat");
+  if(tmin7<=4) codes.push("frost");
+  if(rain7<2) codes.push("irrigate-dry");
+  return codes;
 }
 /*CALC-END*/
 
@@ -1292,6 +1643,45 @@ function clearInvalid(scope){
   (scope||document).querySelectorAll(".field.invalid").forEach(function(f){ f.classList.remove("invalid"); });
 }
 
+
+/* ---------- Premium libraries: Chart.js / GSAP / Lucide (graceful fallback) ---------- */
+var chartRegistry={};
+function makeChart(id, config){
+  var el=$(id); if(!el) return null;
+  if(typeof Chart==="undefined"){ var w=el.parentElement; if(w) w.style.display="none"; return null; }
+  try{
+    if(chartRegistry[id]) chartRegistry[id].destroy();
+    Chart.defaults.font.family='"Hind",system-ui,sans-serif';
+    Chart.defaults.color=getComputedStyle(document.documentElement).getPropertyValue("--muted").trim()||"#46594b";
+    config.options=config.options||{};
+    config.options.responsive=true; config.options.maintainAspectRatio=false;
+    config.options.animation=window.matchMedia("(prefers-reduced-motion: reduce)").matches?false:{duration:650};
+    chartRegistry[id]=new Chart(el.getContext("2d"),config);
+    return chartRegistry[id];
+  }catch(e){ return null; }
+}
+function premiumMotion(sel){
+  if(typeof gsap==="undefined") return;
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  try{ gsap.fromTo(sel,{opacity:0,y:14},{opacity:1,y:0,duration:.5,stagger:.06,ease:"power2.out",clearProps:"opacity,transform"}); }catch(e){}
+}
+function refreshIcons(){
+  if(typeof lucide!=="undefined"&&lucide.createIcons){ try{ lucide.createIcons(); }catch(e){} }
+}
+function animateCounters(scope){
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  (scope||document).querySelectorAll("[data-count]").forEach(function(el){
+    var target=parseFloat(el.getAttribute("data-count")); if(!isFinite(target)) return;
+    var prefix=el.getAttribute("data-prefix")||"", t0=null;
+    function step(ts){
+      if(!t0) t0=ts;
+      var k=Math.min(1,(ts-t0)/650), eased=1-Math.pow(1-k,3);
+      el.textContent=prefix+Math.round(target*eased).toLocaleString("en-IN");
+      if(k<1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+}
 /* ---------- icons ---------- */
 var ICONS = {
  fair:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M5 7l7-4 7 4M3 13l2-6 2 6a3.5 3.5 0 0 1-4 0Zm14 0 2-6 2 6a3.5 3.5 0 0 1-4 0ZM8 21h8"/></svg>',
@@ -1302,6 +1692,7 @@ var ICONS = {
  credit:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>',
  labour:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5M16 5.5a3.2 3.2 0 0 1 0 5.8M17.5 15.3c1.7.7 2.7 2.2 3 4.7"/></svg>',
  land:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2ZM9 4v14M15 6v14"/></svg>',
+ online:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.7 2.6 4 5.7 4 9s-1.3 6.4-4 9c-2.7-2.6-4-5.7-4-9s1.3-6.4 4-9Z"/></svg>',
  track:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 3h13a1 1 0 0 1 1 1v17l-3.5-2.5L12 21l-3.5-2.5L5 21V4a1 1 0 0 1 0-1Z"/><path d="M8.5 8h7M8.5 12h7"/></svg>'
 };
 var SEARCH_KEYS = {
@@ -1313,11 +1704,14 @@ var SEARCH_KEYS = {
  credit:"loan karz kcc bank credit interest byaj moneylender sahukar emi",
  labour:"labour mazdoor mazdoori workers irrigation sinchai pani water reminder",
  land:"land zameen record khatauni mutation namantaran patwari tehsil registry",
+ online:"online live weather mausam forecast mandi agmarknet enam official services pm-kisan pmfby soil health calculator npk khad seed beej spray drip unit bigha acre quintal livestock pashu calendar buvai sowing harvest katai install app",
  track:"track tracking backup restore profile family fpo reminder calendar csv export import data hisaab ledger season kharif rabi zaid report print share phone change"
 };
 var PROBLEMS = [
  {id:"fair", cls:"", icon:"fair", en:"Fair Price — sell right", hi:"सही भाव — सही बेचें",
   den:"Compare buyers after all costs, profit, store-or-sell, WhatsApp quote, payment tracker.", dhi:"सभी खर्च के बाद खरीदार तुलना, लाभ, रखें या बेचें, WhatsApp भाव, पेमेंट ट्रैकर।"},
+ {id:"online", cls:"blue", icon:"online", en:"Online Tools — live weather & more", hi:"ऑनलाइन टूल — लाइव मौसम व अन्य",
+  den:"Live weather, official mandi & scheme portals, NPK / seed / spray / drip calculators, crop calendar.", dhi:"लाइव मौसम, आधिकारिक मंडी व योजना पोर्टल, NPK / बीज / छिड़काव / ड्रिप कैलकुलेटर, फसल कैलेंडर।"},
  {id:"track", cls:"amber", icon:"track", en:"My Tracking — backup & reminders", hi:"मेरी ट्रैकिंग — बैकअप व रिमाइंडर",
   den:"Many farmer profiles, season ledger, reminder centre, backup/restore to any phone, CSV, printable report.", dhi:"कई किसान प्रोफ़ाइल, मौसम खाता, रिमाइंडर केंद्र, किसी फोन पर बैकअप/वापस, CSV, छपने वाली रिपोर्ट।"},
  {id:"weather", cls:"blue", icon:"weather", en:"Weather risk", hi:"मौसम का जोखिम",
@@ -1343,6 +1737,8 @@ var FAQS = [
  ["Can I track father + uncle on one phone?","क्या एक फोन पर पिता + चाचा ट्रैक कर सकता हूँ?","Yes. My Tracking → add a profile for each farmer (name, village, crop). Every desk then works for the selected farmer only, fully separate. Switch from the home screen in one tap.","हाँ। मेरी ट्रैकिंग → हर किसान की प्रोफ़ाइल जोड़ें (नाम, गाँव, फसल)। फिर हर डेस्क सिर्फ़ चुने किसान के लिए काम करेगा, पूरी तरह अलग। होम स्क्रीन से एक टैप में बदलें।"],
  ["Will the phone remind me automatically?","क्या फोन अपने आप याद दिलाएगा?","Yes, through your phone calendar: My Tracking → “Add all to phone calendar” downloads a file; open it and every due payment, claim follow-up and reminder is added with an alert one day before — even when this desk is closed. WhatsApp reminders open ready-made; you press send.","हाँ, फोन कैलेंडर से: मेरी ट्रैकिंग → “सभी फोन कैलेंडर में जोड़ें” से फाइल डाउनलोड होगी; खोलते ही हर पेमेंट, दावा फॉलो-अप व रिमाइंडर एक दिन पहले अलर्ट सहित जुड़ जाएगा — डेस्क बंद हो तब भी। WhatsApp रिमाइंडर तैयार खुलता है; भेजना आप दबाते हैं।"],
  ["Why no live mandi price?","लाइव मंडी भाव क्यों नहीं?","A board price is not a promise for your lot — grade, moisture and arrivals change it. Wrong “live” prices make farmers reject real offers and lose money. So you enter the real quotes you got, and we do honest arithmetic. Check today's reported prices on Agmarknet / eNAM and your mandi board.","बोर्ड भाव आपके माल का वादा नहीं — ग्रेड, नमी और आवक से बदलता है। गलत “लाइव” भाव से किसान असली प्रस्ताव ठुकराकर नुकसान करता है। इसलिए आप मिले असली भाव लिखें, हम ईमानदार हिसाब करते हैं। आज के रिपोर्ट भाव Agmarknet / eNAM और मंडी बोर्ड पर देखें।"],
+ ["How do I see live weather?","लाइव मौसम कैसे देखें?","Open Online Tools → Live weather. Type your district name (e.g. Sehore) or tap Use my location. You get current temperature, humidity, wind, rain chance and 7-day forecast from Open-Meteo, with spray / harvest / irrigation advice. For official warnings, check IMD.","ऑनलाइन टूल → लाइव मौसम खोलें। ज़िला नाम लिखें (जैसे सीहोर) या मेरी लोकेशन दबाएँ। Open-Meteo से वर्तमान तापमान, नमी, हवा, बारिश संभावना व 7 दिन पूर्वानुमान मिलेगा, छिड़काव / कटाई / सिंचाई सलाह सहित। आधिकारिक चेतावनी के लिए IMD देखें।"],
+ ["How do I install this as an app?","इसे ऐप की तरह कैसे इंस्टॉल करें?","Tap Install App on the home screen. Android: Install now or browser menu ⋮ → Install app / Add to Home screen. iPhone (Safari): Share → Add to Home Screen. Then Farmer Desk opens one-tap like an app, no Play Store, no login.","होम स्क्रीन पर ऐप इंस्टॉल करें दबाएँ। Android: अभी इंस्टॉल करें या ब्राउज़र मेनू ⋮ → Install app / Add to Home screen। iPhone (Safari): Share → Add to Home Screen। फिर Farmer Desk एक टैप में ऐप की तरह खुलेगा, Play Store नहीं, लॉगिन नहीं।"],
  ["Hindi me chalega?","हिंदी में चलेगा?","Yes — tap हिंदी at the top. Every screen, checklist and WhatsApp message changes to simple Hindi. English stays one tap away.","हाँ — ऊपर हिंदी दबाएँ। हर स्क्रीन, चेकलिस्ट और WhatsApp संदेश आसान हिंदी में बदल जाएगा। English एक टैप दूर रहेगा।"]
 ];
 function renderHome(){
@@ -1402,14 +1798,15 @@ function renderSaved(){
   var ticks = Object.keys(state.checks).filter(function(k){return state.checks[k];}).length;
   var dueSoon = buildReminders(state, todayStr()).filter(function(r){return r.daysLeft!=null && r.daysLeft<=7;}).length;
   var stats = [
-    [inr(pending), L("payment pending","पेमेंट बाकी")],
-    [dueSoon, L("reminders due in 7 days","7 दिन में रिमाइंडर")],
-    [state.claims.length, L("insurance claims","बीमा दावे")],
-    [countEntries(state), L("total entries tracked","कुल ट्रैक एंट्री")]
+    [pending,"₹", L("payment pending","पेमेंट बाकी")],
+    [dueSoon,"", L("reminders due in 7 days","7 दिन में रिमाइंडर")],
+    [state.claims.length,"", L("insurance claims","बीमा दावे")],
+    [countEntries(state),"", L("total entries tracked","कुल ट्रैक एंट्री")]
   ];
   $("savedStrip").innerHTML = stats.map(function(s){
-    return '<div class="stat"><b>'+s[0]+'</b><span>'+s[1]+"</span></div>";
+    return '<div class="stat"><b data-count="'+s[0]+'" data-prefix="'+s[1]+'">'+s[1]+Math.round(s[0]).toLocaleString("en-IN")+'</b><span>'+s[2]+"</span></div>";
   }).join("");
+  animateCounters($("savedStrip"));
 }
 function bindOpenButtons(){
   document.querySelectorAll("[data-open]").forEach(function(b){
@@ -1423,6 +1820,8 @@ function openModule(id){
   document.querySelectorAll(".module").forEach(function(m){ m.classList.remove("open"); });
   var m = $("mod-"+id); if(m) m.classList.add("open");
   if(id==="track") renderTrack();
+  if(id==="online") renderOnline();
+  premiumMotion("#mod-"+id+" .mod-head, #mod-"+id+" .online-hero, #mod-"+id+" .card");
   renderBottomNav();
   window.scrollTo({top:0,behavior:"auto"});
 }
@@ -1431,6 +1830,7 @@ function goHome(){
   document.querySelectorAll(".module").forEach(function(m){ m.classList.remove("open"); });
   $("home").style.display = "";
   renderHome(); renderBottomNav();
+  premiumMotion("#home .pcard");
   window.scrollTo({top:0,behavior:"auto"});
 }
 function renderBottomNav(){
@@ -1439,8 +1839,8 @@ function renderBottomNav(){
   var items=[
     ["home",L("Home","होम"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 11 12 4l8 7M6 9.5V20h12V9.5"/></svg>'],
     ["fair",L("Price","भाव"),ICONS.fair],
-    ["track",L("My Tracking","ट्रैकिंग"),ICONS.track],
-    ["insurance",L("Insurance","बीमा"),ICONS.insurance],
+    ["online",L("Online","ऑनलाइन"),ICONS.online],
+    ["track",L("Tracking","ट्रैकिंग"),ICONS.track],
     ["more",L("All desks","सभी डेस्क"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>']
   ];
   nav.innerHTML = items.map(function(it){
@@ -1461,9 +1861,9 @@ document.querySelectorAll(".tabs button").forEach(function(b){
   b.onclick = function(){
     var pane = b.getAttribute("data-tab");
     b.parentElement.querySelectorAll("button").forEach(function(x){ x.classList.toggle("on", x===b); });
-    ["fair-compare","fair-profit","fair-store","fair-wa","fair-pay"].forEach(function(id){
-      $(id).classList.toggle("on", id===pane);
-    });
+    var mod = b.closest(".module");
+    if(mod) mod.querySelectorAll(".tabpane").forEach(function(pn){ pn.classList.toggle("on", pn.id===pane); });
+    premiumMotion("#"+pane+" .card");
   };
 });
 
@@ -1655,6 +2055,7 @@ function calcFair(){
       ? L("Too close to call (under 2% difference). Choose on payment speed and trust, not only price.","फर्क बहुत कम है (2% से कम)। सिर्फ़ भाव नहीं, पेमेंट गति व भरोसे पर चुनें।")
       : L("You gain","आपको लाभ")+" <b>"+inr(gain)+"</b> "+L("by choosing","चुनने से")+" "+esc(top.o.name)+" "+L("over","बनाम")+" "+esc(second.o.name)+".") + "</div>" : "") +
     '<div style="margin-top:8px">'+rows+"</div>" +
+    (sorted.length>1?'<div class="chart-wrap small"><canvas id="fairChart" aria-label="Net price comparison chart"></canvas></div>':"") +
     (sens ? '<h3 style="margin-top:16px">'+L("What could change this?","क्या बदल सकता है?")+"</h3>"+sens : "") +
     '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">' +
     '<button class="btn small" type="button" id="fairCopy">'+L("Copy result card","परिणाम कार्ड कॉपी करें")+"</button>" +
@@ -1666,6 +2067,11 @@ function calcFair(){
     L("Best","सर्वश्रेष्ठ")+": "+top.o.name+" ("+inr(top.net*qty)+")" +
     (second ? "\n"+L("Gain over next buyer","अगले खरीदार से लाभ")+": "+inr(gain) : "") + "\n" +
     L("Guidance only — confirm latest price locally.","सिर्फ़ मार्गदर्शन — ताज़ा भाव स्थानीय जाँचें।");
+  if(sorted.length>1) makeChart("fairChart",{type:"bar",
+    data:{labels:sorted.map(function(x){return x.o.name;}),datasets:[{label:L("Net ₹/quintal","शुद्ध ₹/क्विंटल"),
+      data:sorted.map(function(x){return Math.round(x.net);}),
+      backgroundColor:sorted.map(function(_,i){return i===0?"#16a34a":"#f59e0b";}),borderRadius:9}]},
+    options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:function(v){return "₹"+v.toLocaleString("en-IN");}}}}}});
   $("fairCopy").onclick = function(){ copyText(lastFairText); };
   $("fairWa").href = "https://wa.me/?text=" + encodeURIComponent(lastFairText);
 }
@@ -2297,6 +2703,23 @@ function renderLedger(){
       '<div class="kv"><span>'+L("Labour cost","मज़दूरी खर्च")+'</span><b>'+inr(t.labour)+"</b></div>"+
       '<div class="kv"><span>'+L("Irrigation cost","सिंचाई खर्च")+'</span><b>'+inr(t.irrigation)+"</b></div>";
   }
+  (function(){
+    var wrap=$("ledgerChartWrap"); if(!wrap) return;
+    var seasons={};
+    ["ledger","payments","labour","irrigation"].forEach(function(k){
+      (state[k]||[]).forEach(function(e){ if(e.season) seasons[e.season]=1; });
+    });
+    var keys=Object.keys(seasons).sort();
+    if(!keys.length){ wrap.style.display="none"; return; }
+    wrap.style.display="";
+    var inc=keys.map(function(k){return seasonTotals(state,k).income;});
+    var cst=keys.map(function(k){return seasonTotals(state,k).cost;});
+    makeChart("ledgerChart",{type:"bar",
+      data:{labels:keys.map(seasonLabel),datasets:[
+        {label:L("Income ₹","आय ₹"),data:inc,backgroundColor:"#16a34a",borderRadius:8},
+        {label:L("Cost ₹","खर्च ₹"),data:cst,backgroundColor:"#f59e0b",borderRadius:8}]},
+      options:{plugins:{legend:{position:"bottom"}},scales:{y:{ticks:{callback:function(v){return "₹"+Number(v).toLocaleString("en-IN");}}}}}});
+  })();
   var listBox=$("ledgerList");
   if(listBox){
     var rows=state.ledger.filter(function(e){return season==="all"||e.season===season;})
@@ -2688,6 +3111,512 @@ function csvRows(kind){
   fillProfileForm();
 })();
 
+/* ---------- Online Tools: live weather, mandi, services, calculators, calendar ---------- */
+var INDIAN_STATES=["Andhra Pradesh","Arunachal Pradesh","Assam","Bihar","Chhattisgarh","Goa","Gujarat","Haryana","Himachal Pradesh","Jharkhand","Karnataka","Kerala","Madhya Pradesh","Maharashtra","Manipur","Meghalaya","Mizoram","Nagaland","Odisha","Punjab","Rajasthan","Sikkim","Tamil Nadu","Telangana","Tripura","Uttar Pradesh","Uttarakhand","West Bengal","Delhi","Jammu & Kashmir","Ladakh","Puducherry"];
+var SERVICES=[
+ {icon:"scheme",name:"PM-KISAN",url:"https://pmkisan.gov.in/",domain:"pmkisan.gov.in",
+  en:"₹6,000/year income support — registration, beneficiary status, eKYC.",hi:"₹6,000/वर्ष आय सहायता — पंजीकरण, लाभार्थी स्थिति, eKYC।",
+  den:"Aadhaar, bank account, land record (khatauni), mobile.",dhi:"आधार, बैंक खाता, ज़मीन रिकॉर्ड (खतौनी), मोबाइल।"},
+ {icon:"insurance",name:"PMFBY — Crop Insurance",url:"https://pmfby.gov.in/",domain:"pmfby.gov.in",
+  en:"Crop insurance enrolment, policy & claim status. Helpline 14447.",hi:"फसल बीमा नामांकन, पॉलिसी व दावा स्थिति। हेल्पलाइन 14447।",
+  den:"Aadhaar, bank passbook, land record, sowing details.",dhi:"आधार, बैंक पासबुक, ज़मीन रिकॉर्ड, बुवाई विवरण।"},
+ {icon:"fair",name:"eNAM — Online Mandi",url:"https://enam.gov.in/",domain:"enam.gov.in",
+  en:"Sell through linked mandis to buyers beyond your local market.",hi:"जुड़ी मंडियों से स्थानीय बाज़ार से आगे के खरीदारों को बेचें।",
+  den:"Aadhaar, bank account, mandi registration (through your APMC).",dhi:"आधार, बैंक खाता, मंडी पंजीकरण (अपने APMC से)।"},
+ {icon:"track",name:"Agmarknet — Mandi Prices",url:"https://agmarknet.gov.in/",domain:"agmarknet.gov.in",
+  en:"Official daily mandi arrivals & reported prices, market by market.",hi:"आधिकारिक दैनिक मंडी आवक व रिपोर्ट भाव, मंडी अनुसार।",
+  den:"No documents — free public price reports.",dhi:"दस्तावेज़ नहीं — मुफ़्त सार्वजनिक भाव रिपोर्ट।"},
+ {icon:"input",name:"Soil Health Card",url:"https://soilhealth.dac.gov.in/",domain:"soilhealth.dac.gov.in",
+  en:"Soil test report & fertiliser dose for your field.",hi:"आपके खेत की मिट्टी जाँच रिपोर्ट व खाद मात्रा।",
+  den:"Soil sample via agriculture office / KVK, Aadhaar, land details.",dhi:"कृषि कार्यालय / KVK से मिट्टी नमूना, आधार, ज़मीन विवरण।"},
+ {icon:"credit",name:"KCC — Kisan Credit Card",url:"https://fasalrin.gov.in/",domain:"fasalrin.gov.in",
+  en:"Crop loan interest-subvention portal. Apply for KCC at your bank / cooperative.",hi:"फसल लोन ब्याज-सब्सिडी पोर्टल। KCC आवेदन अपने बैंक / सहकारी में करें।",
+  den:"Aadhaar, land record, crop details, bank account, photo.",dhi:"आधार, ज़मीन रिकॉर्ड, फसल विवरण, बैंक खाता, फोटो।"},
+ {icon:"weather",name:"IMD — Official Weather",url:"https://mausam.imd.gov.in/",domain:"mausam.imd.gov.in",
+  en:"India Meteorological Department district forecast & warnings.",hi:"भारत मौसम विज्ञान विभाग ज़िला पूर्वानुमान व चेतावनी।",
+  den:"No documents — free. Also Meghdoot & Mausam apps by IMD.",dhi:"दस्तावेज़ नहीं — मुफ़्त। IMD के Meghdoot व Mausam ऐप भी।"},
+ {icon:"online",name:"Meghdoot — IMD + ICAR Advisory",url:"https://mausam.imd.gov.in/",domain:"mausam.imd.gov.in",
+  en:"District weather + crop advisory in local languages (free app by IMD & ICAR — search “Meghdoot” in your app store, check publisher).",hi:"ज़िला मौसम + फसल सलाह स्थानीय भाषाओं में (IMD व ICAR का मुफ़्त ऐप — ऐप स्टोर में “Meghdoot” खोजें, प्रकाशक जाँचें)।",
+  den:"No documents — free app.",dhi:"दस्तावेज़ नहीं — मुफ़्त ऐप।"}
+];
+var CROP_DOSE={
+ wheat:{en:"Wheat",hi:"गेहूँ",n:50,p:25,k:12,seed:40},
+ paddy:{en:"Paddy",hi:"धान",n:40,p:20,k:20,seed:10},
+ maize:{en:"Maize",hi:"मक्का",n:60,p:30,k:20,seed:8},
+ soybean:{en:"Soybean",hi:"सोयाबीन",n:12,p:32,k:16,seed:30},
+ cotton:{en:"Cotton",hi:"कपास",n:40,p:20,k:20,seed:2},
+ mustard:{en:"Mustard",hi:"सरसों",n:32,p:16,k:16,seed:2},
+ gram:{en:"Gram",hi:"चना",n:10,p:20,k:10,seed:30},
+ moong:{en:"Moong",hi:"मूंग",n:8,p:16,k:8,seed:8},
+ groundnut:{en:"Groundnut",hi:"मूंगफली",n:10,p:20,k:16,seed:40},
+ onion:{en:"Onion",hi:"प्याज",n:50,p:20,k:20,seed:3}
+};
+var CROP_CAL={
+ wheat:{en:"Wheat (Rabi)",hi:"गेहूँ (रबी)",sow:[10,11],harvest:[3,4],noteEn:"Sow after kharif harvest when soil cools; harvest before peak summer heat.",noteHi:"खरीफ़ कटाई बाद मिट्टी ठंडी होने पर बुवाई; तेज गर्मी से पहले कटाई।"},
+ paddy:{en:"Paddy (Kharif)",hi:"धान (खरीफ़)",sow:[6,7],harvest:[10,11],noteEn:"Nursery in June, transplant with monsoon; drain field before harvest.",noteHi:"जून में नर्सरी, मानसून साथ रोपाई; कटाई से पहले खेत सुखाएँ।"},
+ soybean:{en:"Soybean (Kharif)",hi:"सोयाबीन (खरीफ़)",sow:[6,7],harvest:[9,10],noteEn:"Sow with first good monsoon rain; harvest when pods turn brown.",noteHi:"पहली अच्छी मानसून बारिश साथ बुवाई; फलियाँ भूरी होने पर कटाई।"},
+ maize:{en:"Maize (Kharif)",hi:"मक्का (खरीफ़)",sow:[6,7],harvest:[9,10],noteEn:"Also grown in rabi/spring in some states with irrigation.",noteHi:"कुछ राज्यों में सिंचाई साथ रबी/वसंत में भी होती है।"},
+ cotton:{en:"Cotton (Kharif)",hi:"कपास (खरीफ़)",sow:[4,6],harvest:[10,12],noteEn:"Long-duration crop; picking in multiple rounds.",noteHi:"लंबी अवधि फसल; कई बार चुनाई होती है।"},
+ mustard:{en:"Mustard (Rabi)",hi:"सरसों (रबी)",sow:[10,11],harvest:[2,3],noteEn:"Sow in October for best yield in most regions.",noteHi:"अधिकांश क्षेत्रों में अक्टूबर बुवाई से अच्छी उपज।"},
+ gram:{en:"Gram (Rabi)",hi:"चना (रबी)",sow:[10,11],harvest:[2,3],noteEn:"Needs less water; avoid excess irrigation at flowering.",noteHi:"कम पानी चाहिए; फूल अवस्था में अधिक सिंचाई न करें।"},
+ moong:{en:"Moong (Zaid/Kharif)",hi:"मूंग (ज़ायद/खरीफ़)",sow:[3,4],sow2:[6,7],harvest:[5,6],harvest2:[9,9],noteEn:"Short 60–70 day crop; fits between seasons.",noteHi:"60–70 दिन की छोटी फसल; मौसमों के बीच उपयुक्त।"}
+};
+var MONTHS_EN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var MONTHS_HI=["जन","फर","मार","अप्र","मई","जून","जुल","अग","सित","अक्ट","नव","दिस"];
+function monthName(m){ return state.lang==="hi"?MONTHS_HI[m-1]:MONTHS_EN[m-1]; }
+function inWindow(m,w){ if(!w) return false; return w[0]<=w[1] ? (m>=w[0]&&m<=w[1]) : (m>=w[0]||m<=w[1]); }
+function fmt1(n){ return n==null||!isFinite(n)?"—":Number(n).toLocaleString("en-IN",{maximumFractionDigits:1}); }
+function fmt2(n){ return n==null||!isFinite(n)?"—":Number(n).toLocaleString("en-IN",{maximumFractionDigits:2}); }
+
+function renderOnline(){
+  if(!$("mod-online")) return;
+  /* mandi selects (preserve values) */
+  var mdCrop=$("mdCrop"), keepCrop=mdCrop.value;
+  mdCrop.innerHTML=DATA.msp.map(function(m){return '<option value="'+esc(m.crop)+'">'+L(m.crop,m.hi)+"</option>";}).join("")+
+    '<option value="Other">'+L("Other crop","अन्य फसल")+"</option>";
+  if(keepCrop) mdCrop.value=keepCrop;
+  var mdState=$("mdState"), keepState=mdState.value;
+  mdState.innerHTML='<option value="">'+L("Select state…","राज्य चुनें…")+"</option>"+
+    INDIAN_STATES.map(function(st){return '<option value="'+esc(st)+'">'+esc(st)+"</option>";}).join("");
+  if(keepState) mdState.value=keepState;
+  renderMandiGuide(); renderMandiQuotes();
+  /* services */
+  $("svcGrid").innerHTML=SERVICES.map(function(sv){
+    return '<div class="svc"><span class="ic">'+(ICONS[sv.icon]||ICONS.online)+'</span>'+
+      "<h3>"+esc(sv.name)+"</h3><p>"+L(sv.en,sv.hi)+"</p>"+
+      '<div><b>'+L("Documents","दस्तावेज़")+":</b> "+L(sv.den,sv.dhi)+"</div>"+
+      '<div class="domain">'+esc(sv.domain)+"</div>"+
+      '<a class="btn small" target="_blank" rel="noopener" href="'+sv.url+'">'+L("Open official site ↗","आधिकारिक साइट खोलें ↗")+"</a></div>";
+  }).join("");
+  refreshIcons();
+  /* calculator crop selects */
+  ["npkCrop","seedCrop"].forEach(function(id){
+    var sel=$(id), keep=sel.value;
+    sel.innerHTML=Object.keys(CROP_DOSE).map(function(k){
+      return '<option value="'+k+'">'+L(CROP_DOSE[k].en,CROP_DOSE[k].hi)+"</option>";
+    }).join("");
+    if(keep&&CROP_DOSE[keep]) sel.value=keep;
+  });
+  if(!$("npkN").value) fillNpkDose();
+  if(!$("seedRate").value) fillSeedRate();
+  renderUnitOptions(); calcAllSmart();
+  /* calendar */
+  var cal=$("calCrop"), keepCal=cal.value;
+  cal.innerHTML=Object.keys(CROP_CAL).map(function(k){
+    return '<option value="'+k+'">'+L(CROP_CAL[k].en,CROP_CAL[k].hi)+"</option>";
+  }).join("");
+  if(keepCal&&CROP_CAL[keepCal]) cal.value=keepCal;
+  renderCalendar();
+  /* weather: re-render last result in current language */
+  if(lastWeather) renderWeatherLive();
+  else if(!$("wxLive").innerHTML.trim()){
+    $("wxLive").innerHTML=emptyBox("Search your district or use location — live temperature, rain chance, wind and 7-day forecast will appear here.","अपना ज़िला खोजें या लोकेशन इस्तेमाल करें — लाइव तापमान, बारिश संभावना, हवा व 7 दिन पूर्वानुमान यहाँ आएगा।");
+  }
+  labelize();
+}
+
+/* ----- Live weather (Open-Meteo) ----- */
+var lastWeather=null, wxPlaceChoices=[];
+function wxSkeleton(){
+  $("wxLive").innerHTML='<div class="skel" style="width:55%;min-height:44px"></div><div class="skel"></div><div class="skel" style="width:80%"></div>'+
+    '<p style="color:var(--muted);font-weight:600">'+L("Fetching live weather…","लाइव मौसम ला रहे हैं…")+"</p>";
+  $("wxAdvice").innerHTML=""; $("wxChartWrap").style.display="none";
+}
+function wxError(msg){
+  $("wxLive").innerHTML='<div class="warn">⚠ '+esc(msg)+"</div>"+
+    '<p style="color:var(--muted)">'+L("Check internet and try again, or check IMD official forecast:","इंटरनेट जाँचकर फिर कोशिश करें, या IMD आधिकारिक पूर्वानुमान देखें:")+
+    ' <a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener"><b>mausam.imd.gov.in</b></a></p>';
+  $("wxAdvice").innerHTML=""; $("wxChartWrap").style.display="none";
+}
+function fetchJSON(url){
+  var ctrl=("AbortController" in window)?new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
+  return fetch(url,ctrl?{signal:ctrl.signal}:undefined).then(function(r){
+    if(timer) clearTimeout(timer);
+    if(!r.ok) throw new Error("http-"+r.status);
+    return r.json();
+  },function(e){ if(timer) clearTimeout(timer); throw e; });
+}
+function searchWeatherPlace(){
+  var q=val("wxPlace").trim();
+  if(q.length<2){ markInvalid("wxPlace",L("Write district / town name, e.g. Sehore","ज़िला / शहर नाम लिखें, जैसे सीहोर")); return; }
+  if(!navigator.onLine){ wxError(L("You are offline. Live weather needs internet — your saved desks still work.","आप ऑफलाइन हैं। लाइव मौसम के लिए इंटरनेट चाहिए — सेव डेस्क फिर भी काम करेंगे।")); return; }
+  wxSkeleton(); $("wxPlaces").innerHTML="";
+  fetchJSON("https://geocoding-api.open-meteo.com/v1/search?name="+encodeURIComponent(q)+"&count=6&language=en&format=json")
+  .then(function(data){
+    var results=(data&&data.results)||[];
+    results.sort(function(a,b){ return (b.country_code==="IN"?1:0)-(a.country_code==="IN"?1:0); });
+    if(!results.length){ wxError(L("Place not found. Try district name spelling, e.g. Sehore, Indore, Patna.","जगह नहीं मिली। ज़िला नाम वर्तनी आज़माएँ, जैसे Sehore, Indore, Patna।")); return; }
+    wxPlaceChoices=results;
+    if(results.length===1){ pickWxPlace(0); return; }
+    $("wxLive").innerHTML='<p style="font-weight:700">'+L("Choose your place:","अपनी जगह चुनें:")+"</p>";
+    $("wxPlaces").innerHTML=results.map(function(r,i){
+      var label=[r.name,r.admin1,r.country].filter(Boolean).join(", ");
+      return '<button type="button" class="btn ghost place-btn" data-wxplace="'+i+'">📍 '+esc(label)+"</button>";
+    }).join("");
+    document.querySelectorAll("[data-wxplace]").forEach(function(b){
+      b.onclick=function(){ pickWxPlace(+b.getAttribute("data-wxplace")); };
+    });
+  })
+  .catch(function(){ wxError(L("Could not fetch weather (network / server). Please try again.","मौसम नहीं ला सके (नेटवर्क / सर्वर)। कृपया फिर कोशिश करें।")); });
+}
+function pickWxPlace(i){
+  var r=wxPlaceChoices[i]; if(!r) return;
+  $("wxPlaces").innerHTML="";
+  loadWeather(r.latitude,r.longitude,[r.name,r.admin1].filter(Boolean).join(", "));
+}
+function locateWeather(){
+  if(!navigator.onLine){ wxError(L("You are offline. Live weather needs internet.","आप ऑफलाइन हैं। लाइव मौसम के लिए इंटरनेट चाहिए।")); return; }
+  if(!navigator.geolocation){ wxError(L("Location is not available on this device. Search your district instead.","इस डिवाइस पर लोकेशन उपलब्ध नहीं। अपना ज़िला खोजें।")); return; }
+  wxSkeleton();
+  navigator.geolocation.getCurrentPosition(function(pos){
+    loadWeather(pos.coords.latitude,pos.coords.longitude,L("Your location","आपकी लोकेशन"));
+  },function(err){
+    var msg=err&&err.code===1
+      ? L("Location permission denied. No problem — type your district name above and search.","लोकेशन अनुमति नहीं मिली। कोई बात नहीं — ऊपर ज़िला नाम लिखकर खोजें।")
+      : L("Could not get location. Type your district name above and search.","लोकेशन नहीं मिली। ऊपर ज़िला नाम लिखकर खोजें।");
+    wxError(msg); var inp=$("wxPlace"); if(inp) inp.focus();
+  },{timeout:10000,maximumAge:600000});
+}
+function loadWeather(lat,lon,label){
+  wxSkeleton();
+  var url="https://api.open-meteo.com/v1/forecast?latitude="+encodeURIComponent(lat)+"&longitude="+encodeURIComponent(lon)+
+    "&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,precipitation"+
+    "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max"+
+    "&timezone=auto&forecast_days=7";
+  fetchJSON(url).then(function(data){
+    if(!data||!data.current||!data.daily) throw new Error("bad-data");
+    lastWeather={label:label,data:data,fetchedAt:new Date()};
+    renderWeatherLive();
+  }).catch(function(){
+    wxError(L("Could not fetch live weather (network / server). Please try again in a minute.","लाइव मौसम नहीं ला सके (नेटवर्क / सर्वर)। एक मिनट में फिर कोशिश करें।"));
+  });
+}
+function wxCondition(code){
+  var m={0:["☀️ Clear sky","☀️ साफ आसमान"],1:["🌤 Mostly clear","🌤 अधिकतर साफ"],2:["⛅ Partly cloudy","⛅ आंशिक बादल"],3:["☁️ Cloudy","☁️ बादल"],
+    45:["🌫 Fog","🌫 कोहरा"],48:["🌫 Fog","🌫 कोहरा"],51:["🌦 Light drizzle","🌦 हल्की बूंदाबांदी"],53:["🌦 Drizzle","🌦 बूंदाबांदी"],55:["🌧 Drizzle","🌧 बूंदाबांदी"],
+    61:["🌧 Light rain","🌧 हल्की बारिश"],63:["🌧 Rain","🌧 बारिश"],65:["🌧 Heavy rain","🌧 भारी बारिश"],
+    80:["🌦 Rain showers","🌦 बारिश की बौछार"],81:["🌧 Rain showers","🌧 बारिश की बौछार"],82:["⛈ Heavy showers","⛈ भारी बौछार"],
+    95:["⛈ Thunderstorm","⛈ आंधी-तूफान"],96:["⛈ Thunderstorm, hail possible","⛈ आंधी, ओले संभव"],99:["⛈ Thunderstorm, hail possible","⛈ आंधी, ओले संभव"]};
+  var v=m[code]||["🌦 Weather","🌦 मौसम"];
+  return L(v[0],v[1]);
+}
+var WX_ADVICE={
+ "no-spray-rain":["🚫 Do NOT spray pesticide/fertiliser in next 48 hours — rain chance is high, it will wash off.","🚫 अगले 48 घंटे कीटनाशक/खाद छिड़काव न करें — बारिश संभावना अधिक है, धुल जाएगा।"],
+ "harvest-rain":["🌾 Rain coming: if crop is ready, harvest early, thresh and cover grain with tarpaulin.","🌾 बारिश आ रही है: फसल तैयार हो तो जल्दी कटाई करें, मड़ाई कर तिरपाल से ढकें।"],
+ "spray-ok":["✅ Spray window looks OK (low rain chance, wind acceptable) — still follow label dose & safety.","✅ छिड़काव समय ठीक लगता है (बारिश संभावना कम, हवा ठीक) — फिर भी लेबल मात्रा व सुरक्षा मानें।"],
+ "wind":["💨 Strong wind expected — do not spray; drift wastes chemical and harms nearby crops.","💨 तेज हवा अपेक्षित — छिड़काव न करें; बहाव से दवा बर्बाद व पास फसल नुकसान।"],
+ "disease":["🦠 Humidity is very high — watch for fungal disease; ask KVK before spraying fungicide.","🦠 नमी बहुत अधिक है — फफूंद रोग देखें; फफूंदनाशक से पहले KVK पूछें।"],
+ "heat":["🔥 Heat ahead — irrigate in evening/night, give workers & animals shade and water.","🔥 गर्मी आगे — शाम/रात सिंचाई करें, मज़दूरों व पशुओं को छाया व पानी दें।"],
+ "frost":["❄️ Cold/frost risk this week — light irrigation before frost night / cover young plants; confirm for your crop.","❄️ इस सप्ताह ठंड/पाला जोखिम — पाला रात से पहले हल्की सिंचाई / छोटे पौधे ढकें; फसल अनुसार जाँचें।"],
+ "irrigate-dry":["💧 Very little rain in 7 days — plan irrigation at critical crop stage, save water with mulch/drip if possible.","💧 7 दिन में बहुत कम बारिश — महत्वपूर्ण अवस्था पर सिंचाई योजना बनाएँ, संभव हो तो मल्च/ड्रिप से पानी बचाएँ।"]
+};
+function renderWeatherLive(){
+  if(!lastWeather) return;
+  var d=lastWeather.data, c=d.current, daily=d.daily;
+  var when=lastWeather.fetchedAt.toLocaleString(state.lang==="hi"?"hi-IN":"en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  var days=daily.time.map(function(t,i){
+    var dt=new Date(t+"T00:00:00");
+    var dayName=dt.toLocaleDateString(state.lang==="hi"?"hi-IN":"en-IN",{weekday:"short"});
+    var prob=daily.precipitation_probability_max?daily.precipitation_probability_max[i]:null;
+    var mm=daily.precipitation_sum?daily.precipitation_sum[i]:null;
+    return '<div class="wx-day"><b>'+esc(dayName)+"</b><span>"+dt.getDate()+" "+monthName(dt.getMonth()+1)+"</span>"+
+      "<div>"+wxCondition(daily.weather_code[i]).split(" ")[0]+"</div>"+
+      "<b>"+Math.round(daily.temperature_2m_max[i])+"° / "+Math.round(daily.temperature_2m_min[i])+"°</b>"+
+      '<div class="rain">🌧 '+(prob!=null?Math.round(prob)+"%":"—")+"</div>"+
+      "<span>"+(mm!=null?fmt1(mm)+" mm":"")+"</span></div>";
+  }).join("");
+  $("wxLive").innerHTML=
+    '<div class="wx-now"><div>'+
+      '<div style="font-weight:800">📍 '+esc(lastWeather.label)+"</div>"+
+      '<div class="wx-temp">'+Math.round(c.temperature_2m)+'°C</div>'+
+      '<div style="font-weight:700;font-size:1.1rem">'+wxCondition(c.weather_code)+"</div>"+
+      '<div style="color:var(--muted)">'+L("Feels like","महसूस")+" "+Math.round(c.apparent_temperature)+"°C · "+
+      L("Updated","अपडेट")+" "+esc(when)+" · "+L("Source: Open-Meteo","स्रोत: Open-Meteo")+"</div></div>"+
+    "<div>"+
+      '<div class="kv"><span>💧 '+L("Humidity","नमी")+'</span><b>'+Math.round(c.relative_humidity_2m)+"%</b></div>"+
+      '<div class="kv"><span>💨 '+L("Wind","हवा")+'</span><b>'+fmt1(c.wind_speed_10m)+" km/h</b></div>"+
+      '<div class="kv"><span>🌧 '+L("Rain now","अभी बारिश")+'</span><b>'+fmt1(c.precipitation||0)+" mm</b></div>"+
+      '<div class="kv"><span>🌡 '+L("Today max / min","आज अधिकतम / न्यूनतम")+'</span><b>'+Math.round(daily.temperature_2m_max[0])+"° / "+Math.round(daily.temperature_2m_min[0])+"°C</b></div>"+
+    "</div></div>"+
+    '<div class="wx-days">'+days+"</div>";
+  var codes=weatherAdvice(daily,c);
+  $("wxAdvice").innerHTML=codes.length
+    ? "<h3 style='margin-top:18px'>"+L("Farm action advice","खेती कार्य सलाह")+"</h3>"+
+      codes.map(function(code){return '<div class="kv"><span>'+L(WX_ADVICE[code][0],WX_ADVICE[code][1])+"</span></div>";}).join("")+
+      '<div class="note">'+L("Advice is a simple rule from this forecast — confirm with IMD warning & KVK for your crop stage.","सलाह इस पूर्वानुमान से सरल नियम है — IMD चेतावनी व KVK से फसल अवस्था अनुसार जाँचें।")+"</div>"
+    : "";
+  var wrap=$("wxChartWrap"); wrap.style.display="";
+  var labels=daily.time.map(function(t){var dt=new Date(t+"T00:00:00");return dt.getDate()+" "+monthName(dt.getMonth()+1);});
+  makeChart("wxChart",{data:{labels:labels,datasets:[
+    {type:"line",label:L("Max °C","अधिकतम °C"),data:daily.temperature_2m_max,borderColor:"#f59e0b",backgroundColor:"#f59e0b",tension:.35,yAxisID:"y"},
+    {type:"line",label:L("Min °C","न्यूनतम °C"),data:daily.temperature_2m_min,borderColor:"#38bdf8",backgroundColor:"#38bdf8",tension:.35,yAxisID:"y"},
+    {type:"bar",label:L("Rain chance %","बारिश संभावना %"),data:daily.precipitation_probability_max||[],backgroundColor:"rgba(59,130,246,.45)",borderRadius:7,yAxisID:"y1"}
+  ]},options:{plugins:{legend:{position:"bottom"}},scales:{
+    y:{position:"left",title:{display:true,text:"°C"}},
+    y1:{position:"right",min:0,max:100,grid:{drawOnChartArea:false},title:{display:true,text:"%"}}}}});
+  if(typeof Chart==="undefined") wrap.style.display="none";
+}
+
+/* ----- Mandi helper ----- */
+function renderMandiGuide(){
+  var cropSel=$("mdCrop"); if(!cropSel) return;
+  var crop=cropSel.options[cropSel.selectedIndex]?cropSel.options[cropSel.selectedIndex].textContent:"";
+  var stateName=val("mdState"), district=val("mdDistrict").trim();
+  var phrase=(crop+" mandi price "+(district?district+" ":"")+(stateName||"India")+" today Agmarknet");
+  $("mdGuide").innerHTML='<div class="okbox" style="margin:4px 0 0"><b>'+L("How to check official price (2 minutes):","आधिकारिक भाव कैसे जाँचें (2 मिनट):")+"</b><br/>"+
+    "1. "+L("Open Agmarknet → select State","Agmarknet खोलें → राज्य चुनें")+(stateName?" <b>"+esc(stateName)+"</b>":"")+"<br/>"+
+    "2. "+L("Select district / market","ज़िला / मंडी चुनें")+(district?" <b>"+esc(district)+"</b>":"")+" → "+L("commodity","फसल")+" <b>"+esc(crop)+"</b><br/>"+
+    "3. "+L("See modal price + arrivals for latest date. Compare 2–3 nearby mandis, not only one.","ताज़ा तारीख़ का मोडल भाव + आवक देखें। सिर्फ़ एक नहीं, 2–3 पास मंडी तुलना करें।")+"<br/>"+
+    "4. "+L("Then enter real buyer quotes below — board price alone is not your net price.","फिर नीचे असली खरीदार भाव लिखें — बोर्ड भाव अकेला आपका शुद्ध भाव नहीं।")+
+    '<div style="margin-top:10px"><button type="button" class="btn ghost small" id="mdCopyPhrase">'+L("Copy search words","खोज शब्द कॉपी करें")+"</button> "+
+    '<span style="color:var(--muted)">“'+esc(phrase)+'”</span></div></div>';
+  var b=$("mdCopyPhrase"); if(b) b.onclick=function(){copyText(phrase);};
+}
+function renderMandiQuotes(){
+  var box=$("mdQuotes"); if(!box) return;
+  var prevNames=[], prevPrices=[];
+  box.querySelectorAll("[data-mdname]").forEach(function(inp){ prevNames[+inp.getAttribute("data-mdname")]=inp.value; });
+  box.querySelectorAll("[data-mdprice]").forEach(function(inp){ prevPrices[+inp.getAttribute("data-mdprice")]=inp.value; });
+  var defaultNames=[L("Village trader","गाँव व्यापारी"),L("Mandi","मंडी"),L("FPO / buyer","FPO / खरीदार"),L("Other buyer","अन्य खरीदार")];
+  var allDefaults=["Village trader","Mandi","FPO / buyer","Other buyer","गाँव व्यापारी","मंडी","FPO / खरीदार","अन्य खरीदार"];
+  box.innerHTML=defaultNames.map(function(n,i){
+    var name=(prevNames[i]&&allDefaults.indexOf(prevNames[i])<0)?prevNames[i]:n;
+    return '<div class="frow"><div class="field"><label>'+L("Buyer","खरीदार")+" "+(i+1)+'</label><input type="text" data-mdname="'+i+'" value="'+esc(name)+'" /></div>'+
+      '<div class="field"><label>'+L("Quote (₹/quintal)","भाव (₹/क्विंटल)")+'</label><input type="number" inputmode="decimal" min="0" data-mdprice="'+i+'" placeholder="e.g. 5600" value="'+esc(prevPrices[i]||"")+'" /></div></div>';
+  }).join("");
+  box.querySelectorAll("[data-mdname],[data-mdprice]").forEach(function(inp){
+    inp.addEventListener("input",calcMandiQuotes);
+  });
+  labelize();
+  calcMandiQuotes();
+}
+function calcMandiQuotes(){
+  var rows=[];
+  document.querySelectorAll("[data-mdprice]").forEach(function(inp){
+    var i=inp.getAttribute("data-mdprice");
+    var name=(document.querySelector('[data-mdname="'+i+'"]')||{}).value||("Buyer "+(+i+1));
+    var price=parseFloat(inp.value);
+    if(isFinite(price)&&price>0) rows.push({name:name,price:price});
+  });
+  var box=$("mdResult"), wrap=$("mdChartWrap");
+  if(!rows.length){
+    box.innerHTML=emptyBox("Enter 2–4 real quotes you got. Best quote and chart appear here.","मिले 2–4 असली भाव लिखें। सर्वश्रेष्ठ भाव व चार्ट यहाँ आएगा।");
+    if(wrap) wrap.style.display="none";
+    return;
+  }
+  rows.sort(function(a,b){return b.price-a.price;});
+  var top=rows[0], second=rows[1];
+  box.innerHTML=verdictBox("★ "+esc(top.name)+": "+inr(top.price)+"/q"+
+    (second?" — "+inr(top.price-second.price)+"/q "+L("more than next quote. Now subtract transport/commission in Fair Price Desk.","अगले भाव से ज़्यादा। अब सही भाव डेस्क में ट्रांसपोर्ट/कमीशन घटाएँ।"):""))+
+    rows.map(function(r){return '<div class="kv"><span>'+esc(r.name)+'</span><b>'+inr(r.price)+"/q</b></div>";}).join("");
+  if(wrap&&rows.length>1){
+    wrap.style.display="";
+    makeChart("mdChart",{type:"bar",data:{labels:rows.map(function(r){return r.name;}),
+      datasets:[{label:L("Quote ₹/quintal","भाव ₹/क्विंटल"),data:rows.map(function(r){return r.price;}),
+      backgroundColor:rows.map(function(_,i){return i===0?"#16a34a":"#f59e0b";}),borderRadius:9}]},
+      options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:function(v){return "₹"+Number(v).toLocaleString("en-IN");}}}}}});
+    if(typeof Chart==="undefined") wrap.style.display="none";
+  } else if(wrap) wrap.style.display="none";
+}
+
+/* ----- Smart calculators ----- */
+function fillNpkDose(){
+  var c=CROP_DOSE[val("npkCrop")]||CROP_DOSE.wheat;
+  $("npkN").value=c.n; $("npkP").value=c.p; $("npkK").value=c.k;
+}
+function fillSeedRate(){
+  var c=CROP_DOSE[val("seedCrop")]||CROP_DOSE.wheat;
+  $("seedRate").value=c.seed;
+}
+function resultBox(title,verdict,rows){
+  return "<h3 style='margin-top:16px'>"+title+"</h3>"+verdictBox(verdict)+rows;
+}
+function calcAllSmart(){
+  if(!$("npkResult")) return;
+  /* NPK */
+  var npk=npkCalc(num("npkAcres"),num("npkN"),num("npkP"),num("npkK"));
+  $("npkResult").innerHTML=!npk
+    ? emptyBox("Enter area (acre). Fertiliser bags appear here.","क्षेत्रफल (एकड़) लिखें। खाद बैग यहाँ आएँगे।")
+    : resultBox(L("Fertiliser needed","खाद चाहिए"),
+        L("DAP","DAP")+" "+fmt1(npk.dap)+" kg · "+L("Urea","यूरिया")+" "+fmt1(npk.urea)+" kg · "+L("MOP (potash)","MOP (पोटाश)")+" "+fmt1(npk.mop)+" kg",
+        '<div class="kv"><span>DAP (18:46:0)</span><b>'+fmt1(npk.dap)+" kg ≈ "+fmt2(npk.dapBags)+" "+L("bags (50 kg)","बैग (50 kg)")+"</b></div>"+
+        '<div class="kv"><span>'+L("Urea (46% N)","यूरिया (46% N)")+'</span><b>'+fmt1(npk.urea)+" kg ≈ "+fmt2(npk.ureaBags)+" "+L("bags (45 kg)","बैग (45 kg)")+"</b></div>"+
+        '<div class="kv"><span>MOP (60% K₂O)</span><b>'+fmt1(npk.mop)+" kg ≈ "+fmt2(npk.mopBags)+" "+L("bags (50 kg)","बैग (50 kg)")+"</b></div>"+
+        '<div class="kv"><span>'+L("Total nutrients N : P₂O₅ : K₂O","कुल पोषक N : P₂O₅ : K₂O")+'</span><b>'+fmt1(npk.N)+" : "+fmt1(npk.P)+" : "+fmt1(npk.K)+" kg</b></div>");
+  /* Seed */
+  var seed=seedCalc(num("seedAcres"),num("seedRate"),$("seedBuffer").checked);
+  $("seedResult").innerHTML=!seed
+    ? emptyBox("Enter area (acre). Seed quantity appears here.","क्षेत्रफल (एकड़) लिखें। बीज मात्रा यहाँ आएगी।")
+    : resultBox(L("Seed needed","बीज चाहिए"),fmt1(seed.total)+" kg "+L("seed to buy/keep ready","बीज खरीदें/तैयार रखें"),
+        '<div class="kv"><span>'+L("Base seed","मूल बीज")+'</span><b>'+fmt1(seed.base)+" kg</b></div>"+
+        ($("seedBuffer").checked?'<div class="kv"><span>'+L("With 10% extra","10% extra सहित")+'</span><b>'+fmt1(seed.total)+" kg</b></div>":""));
+  /* Spray */
+  var sp=sprayCalc(num("spDose"),num("spTank"),num("spWater"),num("spAcres"));
+  var unit=val("spUnit")==="g"?"gram":"ml";
+  $("spResult").innerHTML=!sp
+    ? emptyBox("Enter dose, tank size and area. Per-tank quantity appears here.","मात्रा, टंकी आकार व क्षेत्रफल लिखें। प्रति टंकी मात्रा यहाँ आएगी।")
+    : resultBox(L("Spray mixing","छिड़काव घोल"),
+        fmt1(sp.perTank)+" "+unit+" "+L("per tank","प्रति टंकी")+" · "+fmt1(sp.tanks)+" "+L("tanks total","टंकी कुल"),
+        '<div class="kv"><span>'+L("Chemical per tank","प्रति टंकी दवा")+'</span><b>'+fmt1(sp.perTank)+" "+unit+"</b></div>"+
+        '<div class="kv"><span>'+L("Total water","कुल पानी")+'</span><b>'+fmt1(sp.water)+" "+L("litre","लीटर")+"</b></div>"+
+        '<div class="kv"><span>'+L("Total chemical","कुल दवा")+'</span><b>'+fmt1(sp.totalChemical)+" "+unit+"</b></div>");
+  /* Drip */
+  var dr=dripCalc(num("drAcres"),num("drLph"),num("drRow"),num("drPlant"),num("drMm"));
+  $("drResult").innerHTML=!dr
+    ? emptyBox("Enter area and spacing. Water and running time appear here.","क्षेत्रफल व दूरी लिखें। पानी व चलने का समय यहाँ आएगा।")
+    : resultBox(L("Drip water & time","ड्रिप पानी व समय"),
+        fmt1(dr.hours)+" "+L("hours to give","घंटे में दें")+" "+fmt1(num("drMm"))+" mm · "+Math.round(dr.waterL).toLocaleString("en-IN")+" "+L("litre total","लीटर कुल"),
+        '<div class="kv"><span>'+L("Emitters (approx)","ड्रिपर (लगभग)")+'</span><b>'+Math.round(dr.emitters).toLocaleString("en-IN")+"</b></div>"+
+        '<div class="kv"><span>'+L("Flow","बहाव")+'</span><b>'+Math.round(dr.flowLph).toLocaleString("en-IN")+" "+L("litre/hour","लीटर/घंटा")+"</b></div>"+
+        '<div class="kv"><span>'+L("Water in 1 hour","1 घंटे में पानी")+'</span><b>'+Math.round(dr.flowLph).toLocaleString("en-IN")+" "+L("litre","लीटर")+"</b></div>");
+  /* Unit */
+  var cat=val("unCat"), from=val("unFrom"), to=val("unTo"), v=parseFloat(val("unVal"));
+  var conv=isFinite(v)?unitConvert(cat,v,from,to,parseFloat(val("unRegion"))):null;
+  var fromLabel=$("unFrom").options[$("unFrom").selectedIndex]?$("unFrom").options[$("unFrom").selectedIndex].textContent:from;
+  var toLabel=$("unTo").options[$("unTo").selectedIndex]?$("unTo").options[$("unTo").selectedIndex].textContent:to;
+  $("unResult").innerHTML=conv==null||!(v>0)
+    ? emptyBox("Enter a value. Converted answer appears here.","मान लिखें। बदला जवाब यहाँ आएगा।")
+    : resultBox(L("Converted","बदला गया"),fmt2(v)+" "+esc(fromLabel)+" = "+fmt2(conv)+" "+esc(toLabel),"");
+  /* Livestock */
+  var lv=livestockCalc(val("lvAnimal"),num("lvCount"),num("lvWeight"),num("lvMilk"));
+  $("lvResult").innerHTML=!lv
+    ? emptyBox("Enter animal count and weight. Feed estimate appears here.","पशु संख्या व वज़न लिखें। चारा अनुमान यहाँ आएगा।")
+    : resultBox(L("Daily feed estimate (all animals)","रोज़ चारा अनुमान (सभी पशु)"),
+        L("Dry matter","शुष्क पदार्थ")+" "+fmt1(lv.dmLow)+"–"+fmt1(lv.dmHigh)+" kg/"+L("day","दिन"),
+        '<div class="kv"><span>'+L("Concentrate (dana) approx","दाना लगभग")+'</span><b>'+fmt1(lv.concentrate)+" kg/"+L("day","दिन")+"</b></div>"+
+        '<div class="kv"><span>'+L("Green fodder approx","हरा चारा लगभग")+'</span><b>'+fmt1(lv.greenFodder)+" kg/"+L("day","दिन")+"</b></div>"+
+        '<div class="kv"><span>'+L("Dry fodder approx","सूखा चारा लगभग")+'</span><b>'+fmt1(lv.dryFodder)+" kg/"+L("day","दिन")+"</b></div>");
+}
+function renderUnitOptions(){
+  var cat=val("unCat")||"land";
+  var opts=cat==="land"
+    ? [["acre",L("Acre","एकड़")],["hectare",L("Hectare","हेक्टेयर")],["bigha",L("Bigha","बीघा")],["sqm",L("Sq. metre","वर्ग मीटर")],["sqft",L("Sq. foot","वर्ग फुट")]]
+    : [["quintal",L("Quintal (100 kg)","क्विंटल (100 kg)")],["kg","Kg"],["maund",L("Maund (40 kg)","मन (40 kg)")],["tonne",L("Tonne","टन")],["gram",L("Gram","ग्राम")]];
+  ["unFrom","unTo"].forEach(function(id,idx){
+    var sel=$(id), keep=sel.value;
+    sel.innerHTML=opts.map(function(o){return '<option value="'+o[0]+'">'+o[1]+"</option>";}).join("");
+    sel.value=opts.some(function(o){return o[0]===keep;})?keep:opts[idx===0?0:1][0];
+  });
+  $("unRegionRow").style.display=cat==="land"?"":"none";
+}
+
+/* ----- Crop calendar ----- */
+function renderCalendar(){
+  var c=CROP_CAL[val("calCrop")]||CROP_CAL.wheat;
+  var nowM=new Date().getMonth()+1;
+  var cells="";
+  for(var m=1;m<=12;m++){
+    var sow=inWindow(m,c.sow)||inWindow(m,c.sow2);
+    var har=inWindow(m,c.harvest)||inWindow(m,c.harvest2);
+    var cls=sow&&har?" both":sow?" sow":har?" harvest":"";
+    if(m===nowM) cls+=" now";
+    var tag=sow&&har?L("Sow + Harvest","बुवाई + कटाई"):sow?L("Sowing","बुवाई"):har?L("Harvest","कटाई"):(m===nowM?L("This month","यह महीना"):"");
+    cells+='<div class="cal-m'+cls+'">'+monthName(m)+(tag?"<small>"+tag+"</small>":"<small>·</small>")+"</div>";
+  }
+  function winText(w){ return w?(w[0]===w[1]?monthName(w[0]):monthName(w[0])+"–"+monthName(w[1])):""; }
+  var sowText=winText(c.sow)+(c.sow2?" · "+winText(c.sow2):"");
+  var harText=winText(c.harvest)+(c.harvest2?" · "+winText(c.harvest2):"");
+  $("calResult").innerHTML=
+    verdictBox(L(c.en,c.hi)+": "+L("Sow","बुवाई")+" "+sowText+" · "+L("Harvest","कटाई")+" "+harText)+
+    '<div class="cal-grid">'+cells+"</div>"+
+    '<div class="legend"><span><i style="background:var(--green-soft);border:1px solid var(--green2)"></i>'+L("Sowing window","बुवाई समय")+"</span>"+
+    '<span><i style="background:var(--amber-soft);border:1px solid var(--amber)"></i>'+L("Harvest window","कटाई समय")+"</span>"+
+    "<span>◎ "+L("Current month","वर्तमान महीना")+" ("+monthName(nowM)+")</span></div>"+
+    '<p style="color:var(--muted)">'+L(c.noteEn,c.noteHi)+"</p>";
+}
+
+/* ---------- Install app (PWA) + offline messaging ---------- */
+var deferredInstallPrompt=null;
+function isStandalone(){
+  return window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
+}
+function installGuideHTML(){
+  var ua=navigator.userAgent||"";
+  var ios=/iPhone|iPad|iPod/i.test(ua);
+  var android=/Android/i.test(ua);
+  var steps;
+  if(isStandalone()){
+    return '<div class="okbox">✓ '+L("Farmer Desk is already installed as an app on this device.","Farmer Desk इस डिवाइस पर ऐप की तरह पहले से इंस्टॉल है।")+"</div>";
+  }
+  if(ios){
+    steps=[
+      L("Open this page in <b>Safari</b> browser.","यह पेज <b>Safari</b> ब्राउज़र में खोलें।"),
+      L("Tap the <b>Share</b> button (square with arrow) at the bottom.","नीचे <b>Share</b> बटन (तीर वाला चौकोर) दबाएँ।"),
+      L("Tap <b>“Add to Home Screen”</b>, then <b>Add</b>.","<b>“Add to Home Screen”</b> दबाएँ, फिर <b>Add</b>।"),
+      L("Farmer Desk icon appears on home screen — one tap, like an app.","Farmer Desk आइकन होम स्क्रीन पर आएगा — एक टैप, ऐप की तरह।")
+    ];
+  } else if(android){
+    steps=[
+      L("Tap <b>Install now</b> below if it appears — done in one tap.","नीचे <b>अभी इंस्टॉल करें</b> दिखे तो दबाएँ — एक टैप में हो जाएगा।"),
+      L("If not, tap browser menu <b>⋮</b> (top right).","न दिखे तो ब्राउज़र मेनू <b>⋮</b> (ऊपर दाएँ) दबाएँ।"),
+      L("Tap <b>“Install app”</b> or <b>“Add to Home screen”</b>.","<b>“Install app”</b> या <b>“Add to Home screen”</b> दबाएँ।"),
+      L("Farmer Desk icon appears on home screen — one tap, like an app.","Farmer Desk आइकन होम स्क्रीन पर आएगा — एक टैप, ऐप की तरह।")
+    ];
+  } else {
+    steps=[
+      L("Tap <b>Install now</b> below if it appears.","नीचे <b>अभी इंस्टॉल करें</b> दिखे तो दबाएँ।"),
+      L("Or click the <b>install icon</b> in the browser address bar (Chrome/Edge).","या ब्राउज़र एड्रेस बार में <b>इंस्टॉल आइकन</b> क्लिक करें (Chrome/Edge)।"),
+      L("On phone: browser menu ⋮ → <b>Add to Home screen</b>.","फोन पर: ब्राउज़र मेनू ⋮ → <b>Add to Home screen</b>।")
+    ];
+  }
+  return '<ol class="install-steps">'+steps.map(function(st){return "<li>"+st+"</li>";}).join("")+"</ol>"+
+    '<div class="note">'+L("Offline: your saved payments, profiles and calculators work after the page loads. Live weather & official sites need internet. Take a backup file monthly (My Tracking).","ऑफलाइन: सेव पेमेंट, प्रोफ़ाइल व कैलकुलेटर पेज लोड बाद काम करते हैं। लाइव मौसम व आधिकारिक साइट के लिए इंटरनेट चाहिए। हर महीने बैकअप फाइल लें (मेरी ट्रैकिंग)।")+"</div>";
+}
+function renderInstallStatus(){
+  var el=$("installStatus"); if(!el) return;
+  el.textContent=isStandalone()
+    ? L("✓ App installed — you are using Farmer Desk as an app.","✓ ऐप इंस्टॉल — आप Farmer Desk ऐप की तरह इस्तेमाल कर रहे हैं।")
+    : L("📲 Install as app: one-tap home-screen icon, full-screen, works like an app.","📲 ऐप की तरह इंस्टॉल करें: एक-टैप होम-स्क्रीन आइकन, फुल-स्क्रीन, ऐप जैसा अनुभव।");
+  var guide=$("installGuide"); if(guide) guide.innerHTML=installGuideHTML();
+  var now=$("installNow"); if(now) now.style.display=deferredInstallPrompt&&!isStandalone()?"":"none";
+}
+function openInstall(){
+  renderInstallStatus();
+  $("installModal").classList.add("open");
+}
+var netBannerShown=false;
+function updateNetBanner(){
+  var b=$("netBanner"); if(!b) return;
+  if(navigator.onLine){ netBannerShown=false; b.classList.remove("show"); b.textContent=""; }
+  else if(netBannerShown){
+    b.textContent=L("📴 You are offline. Saved desks, calculators & tracking still work. Live weather and official sites need internet.",
+      "📴 आप ऑफलाइन हैं। सेव डेस्क, कैलकुलेटर व ट्रैकिंग फिर भी काम करेंगे। लाइव मौसम व आधिकारिक साइट के लिए इंटरनेट चाहिए।");
+    b.classList.add("show");
+  } else { b.classList.remove("show"); b.textContent=""; }
+}
+window.addEventListener("beforeinstallprompt",function(e){
+  e.preventDefault(); deferredInstallPrompt=e; renderInstallStatus();
+});
+window.addEventListener("appinstalled",function(){
+  deferredInstallPrompt=null; renderInstallStatus();
+  toast(L("Farmer Desk installed ✓","Farmer Desk इंस्टॉल ✓"));
+});
+window.addEventListener("online",function(){ updateNetBanner(); toast(L("Back online ✓ Live weather ready","ऑनलाइन वापस ✓ लाइव मौसम तैयार")); });
+window.addEventListener("offline",function(){ netBannerShown=true; updateNetBanner(); });
+/* PWA files live at hosting layer (GitHub Pages). Only probe there so the
+   sandboxed preview stays error-free when manifest.json / sw.js are absent. */
+(function initPWA(){
+  try{
+    var host=location.hostname||"";
+    var hosted=/(^|\.)github\.io$/.test(host)||host==="localhost"||host==="127.0.0.1";
+    if(!hosted||location.protocol.indexOf("http")!==0) return;
+    fetch("manifest.json",{method:"HEAD"}).then(function(r){
+      if(r.ok){
+        var link=document.createElement("link");
+        link.rel="manifest"; link.href="manifest.json";
+        document.head.appendChild(link);
+      }
+    }).catch(function(){});
+    if("serviceWorker" in navigator){
+      fetch("sw.js",{method:"HEAD"}).then(function(r){
+        if(r.ok) navigator.serviceWorker.register("sw.js").catch(function(){});
+      }).catch(function(){});
+    }
+  }catch(e){}
+})();
+
+
 /* ---------- Language ---------- */
 function applyLang(){
   document.documentElement.lang = state.lang==="hi" ? "hi" : "en";
@@ -2700,7 +3629,7 @@ function applyLang(){
   renderHome(); renderChecklists(); renderMsp(); renderOptions(true); calcFair(); labelize();
   calcProfit(); calcStore(); waMessage(); renderPayments();
   renderSchemeQs(); insDeadline(); renderClaims(); grievanceMsg();
-  renderInputRows(); calcInput(); calcCredit(); renderLabour(); renderLand(); renderWeather(); renderTrack(); labelize();
+  renderInputRows(); calcInput(); calcCredit(); renderLabour(); renderLand(); renderWeather(); renderTrack(); renderOnline(); renderInstallStatus(); updateNetBanner(); labelize();
   /* Hindi mode: no English placeholders / labels left behind */
   var phMap = {"e.g.":"उदाहरण","e.g":"उदाहरण"};
   document.querySelectorAll("[placeholder]").forEach(function(el){
@@ -2714,7 +3643,8 @@ function applyLang(){
         .replace("Patel Seeds","पटेल सीड्स").replace("AIC / SBI","AIC / SBI")
         .replace("Book harvest workers","कटाई मज़दूर बुक करें")
         .replace("Ramesh Kumar","रमेश कुमार").replace("Soybean sale / Seed / Diesel","सोयाबीन बिक्री / बीज / डीज़ल")
-        .replace("Mandi sale, 5 quintal","मंडी बिक्री, 5 क्विंटल").replace("Sharma, soybean, harvest","शर्मा, सोयाबीन, कटाई");
+        .replace("Mandi sale, 5 quintal","मंडी बिक्री, 5 क्विंटल").replace("Sharma, soybean, harvest","शर्मा, सोयाबीन, कटाई")
+        .replace("Sehore","सीहोर");
       el.setAttribute("placeholder", hi);
     } else el.setAttribute("placeholder", en);
   });
@@ -2722,6 +3652,7 @@ function applyLang(){
   if(ps){ ps.placeholder = L("Search: mandi, loan, insurance…","खोजें: मंडी, लोन, बीमा…"); ps.setAttribute("aria-label", L("Search your problem","अपनी समस्या खोजें")); }
   var sc=$("searchClear"); if(sc) sc.setAttribute("aria-label", L("Clear search","खोज साफ करें"));
   var lg=$("langGroup"); if(lg) lg.setAttribute("aria-label", L("Language","भाषा"));
+  var ib=$("installTopBtn"); if(ib){ ib.setAttribute("aria-label", L("Install app","ऐप इंस्टॉल करें")); ib.title=L("Install app","ऐप इंस्टॉल करें"); }
   var da=$("deleteAllBtn"); if(da){ da.setAttribute("aria-label", L("Delete all my data","मेरा सारा डेटा डिलीट करें")); da.title = L("Delete all my data","मेरा सारा डेटा डिलीट करें"); }
   document.querySelectorAll(".del").forEach(function(b){ b.setAttribute("aria-label", L("Delete","डिलीट करें")); });
   renderBottomNav();
@@ -2815,9 +3746,56 @@ $("miniVerdict").onclick = function(){
   if(miniTarget && $(miniTarget)) $(miniTarget).scrollIntoView({behavior:"smooth",block:"start"});
 };
 
+
+/* ---------- Online tools + install wiring ---------- */
+$("wxSearch").onclick = searchWeatherPlace;
+$("wxLocate").onclick = locateWeather;
+$("wxPlace").addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); searchWeatherPlace(); } });
+["mdCrop","mdState","mdDistrict"].forEach(function(id){
+  $(id).addEventListener("input",renderMandiGuide);
+  $(id).addEventListener("change",renderMandiGuide);
+});
+$("calcType").addEventListener("change",function(){
+  var t=val("calcType");
+  document.querySelectorAll(".calc-panel").forEach(function(pn){
+    pn.classList.toggle("on",pn.getAttribute("data-calc")===t);
+  });
+  calcAllSmart();
+});
+document.querySelectorAll(".calc-in").forEach(function(inp){
+  inp.addEventListener("input",calcAllSmart);
+  inp.addEventListener("change",calcAllSmart);
+});
+$("npkCrop").addEventListener("change",function(){ fillNpkDose(); calcAllSmart(); });
+$("seedCrop").addEventListener("change",function(){ fillSeedRate(); calcAllSmart(); });
+["spUnit","lvAnimal","unFrom","unTo","unRegion"].forEach(function(id){
+  $(id).addEventListener("change",calcAllSmart);
+});
+$("unCat").addEventListener("change",function(){ renderUnitOptions(); calcAllSmart(); });
+$("calCrop").addEventListener("change",renderCalendar);
+$("installBtn").onclick = openInstall;
+$("installTopBtn").onclick = openInstall;
+$("installClose").onclick = function(){ $("installModal").classList.remove("open"); };
+$("installModal").addEventListener("click",function(e){ if(e.target===$("installModal")) $("installModal").classList.remove("open"); });
+$("installNow").onclick = function(){
+  if(!deferredInstallPrompt){ renderInstallStatus(); return; }
+  deferredInstallPrompt["prompt"]();
+  deferredInstallPrompt.userChoice.then(function(choice){
+    if(choice&&choice.outcome==="accepted") toast(L("Installing Farmer Desk…","Farmer Desk इंस्टॉल हो रहा है…"));
+    deferredInstallPrompt=null; renderInstallStatus();
+    $("installModal").classList.remove("open");
+  }).catch(function(){});
+};
+window.addEventListener("load",function(){
+  setTimeout(function(){ var sp=$("splash"); if(sp) sp.classList.add("hide"); },180);
+});
+setTimeout(function(){ var sp=$("splash"); if(sp) sp.classList.add("hide"); },950);
+
 /* ---------- Init (starts empty, English default) ---------- */
 applyLang();
 renderBottomNav();
+premiumMotion(".hero");
+refreshIcons();
 </script>
 </body>
 </html>
