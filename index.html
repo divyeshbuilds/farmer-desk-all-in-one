@@ -4,6 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#166534" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d150e" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Farmer Desk" />
 <link rel="icon" href="data:," />
 <title>Farmer Desk All in One — Fair Price, Profit, Schemes, Insurance, Credit | किसान डेस्क</title>
 <meta name="description" content="Free farmer desk for India: mandi net price calculator after transport and commission, MSP 2026-27, crop profit calculator, store or sell, PM-KISAN and PMFBY checklist, KCC loan calculator, input cost, labour planner, land records. आज का मंडी भाव समझें, फसल बेचने का सही भाव निकालें, aaj ka mandi bhav, soyabean bhav, fasals bechne ka rate, kisan payment hisaab. No login, English and Hindi." />
@@ -16,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
 <style>
 :root{
-  --bg:#f2f6ef; --bg2:#e7efe0; --card:#ffffff; --card2:#f7faf4; --ink:#16241a; --muted:#5a6d5e;
+  --bg:#eef4e9; --bg2:#e2ecd8; --card:#ffffff; --card2:#f7faf4; --ink:#14231a; --muted:#46594b;
   --line:#d9e4d2; --green:#166534; --green2:#15803d; --green-soft:#dcf0dd; --amber:#b45309; --amber-soft:#fdeecb;
   --red:#b91c1c; --red-soft:#fde3e3; --blue:#1d4ed8; --blue-soft:#dbeafe;
   --shadow:0 10px 30px rgba(22,60,35,.10); --shadow-sm:0 2px 10px rgba(22,60,35,.08);
@@ -30,7 +36,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:auto}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind",system-ui,sans-serif;font-size:16.5px;line-height:1.55;
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.55;-webkit-tap-highlight-color:transparent;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
 h1,h2,h3{font-family:"Sora","Hind",sans-serif;line-height:1.18;margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -39,20 +45,20 @@ button{cursor:pointer}
 /* header */
 .topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px}
-.brand{display:flex;align-items:center;gap:9px;font-family:"Sora","Hind",sans-serif;font-weight:800;font-size:1.02rem;margin-right:auto}
+.brand{display:flex;align-items:center;gap:9px;font-family:"Sora","Hind",sans-serif;font-weight:800;font-size:1.02rem;margin-right:auto;white-space:nowrap}
 .brand .leaf{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--green2),var(--green));display:grid;place-items:center;color:#fff;flex:none}
 .lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm)}
-.lang button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-weight:700;min-height:38px;color:var(--muted)}
+.lang button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-weight:700;min-height:48px;min-width:64px;color:var(--muted)}
 .lang button.on{background:var(--green);color:#fff}
 @media (prefers-color-scheme:dark){.lang button.on{color:#0d150e}}
-.icon-btn{border:1px solid var(--line);background:var(--card);border-radius:999px;min-width:42px;min-height:42px;display:grid;place-items:center;color:var(--muted)}
+.icon-btn{border:1px solid var(--line);background:var(--card);border-radius:999px;min-width:48px;min-height:48px;display:grid;place-items:center;color:var(--muted)}
 /* hero */
 .hero{position:relative;overflow:hidden;border-radius:26px;margin:18px 0 16px;padding:30px 22px 24px;color:#f4fbf0;
   background:linear-gradient(155deg,#14532d 0%,#166534 52%,#3f6212 100%);box-shadow:var(--shadow)}
 .hero::after{content:"";position:absolute;inset:auto -10% -62% -10%;height:78%;border-radius:50%;
   background:repeating-radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.13) 0 2px,transparent 2px 26px);pointer-events:none}
 .hero .sun{position:absolute;right:22px;top:20px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#fde68a,#f59e0b);opacity:.95;box-shadow:0 0 40px rgba(245,158,11,.55)}
-.hero h1{font-size:clamp(1.75rem,6vw,2.9rem);max-width:16ch;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.85rem,6vw,3rem);max-width:19ch;position:relative;z-index:1;letter-spacing:-.01em}
 .hero p{position:relative;z-index:1;max-width:56ch;color:#d9eed2;margin:10px 0 16px;font-size:1.04rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
 .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:6px 13px;font-weight:600;font-size:.9rem}
@@ -64,7 +70,7 @@ button{cursor:pointer}
 .btn.amber{background:#f59e0b;color:#451a03}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .btn.ghost-light{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
-.btn.small{padding:9px 14px;min-height:42px;border-radius:11px;font-size:.95rem}
+.btn.small{padding:10px 15px;min-height:48px;border-radius:11px;font-size:.97rem}
 .btn.danger{background:var(--red-soft);color:var(--red);border:1px solid var(--red)}
 .btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
 /* saved strip */
@@ -86,8 +92,8 @@ button{cursor:pointer}
 .pcard.amber .ic{background:var(--amber-soft);color:var(--amber)}
 .pcard.blue .ic{background:var(--blue-soft);color:var(--blue)}
 .pcard.red .ic{background:var(--red-soft);color:var(--red)}
-.pcard h3{font-size:1.06rem}
-.pcard p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.45;flex:1}
+.pcard h3{font-size:1.12rem}
+.pcard p{margin:0;color:var(--muted);font-size:.96rem;line-height:1.48;flex:1}
 .pcard .go{font-weight:700;color:var(--green);font-size:.93rem}
 /* module */
 .module{display:none}
@@ -127,7 +133,7 @@ button{cursor:pointer}
 .okbox{background:var(--green-soft);border:1px solid var(--green2);border-radius:var(--r-sm);padding:11px 14px;margin-bottom:12px;font-weight:600}
 /* tabs */
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.tabs button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:10px 17px;font-weight:700;min-height:46px;color:var(--muted)}
+.tabs button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:11px 17px;font-weight:700;min-height:50px;color:var(--muted)}
 .tabs button.on{background:var(--green);border-color:var(--green);color:#fff}
 @media (prefers-color-scheme:dark){.tabs button.on{color:#0d150e}}
 .tabpane{display:none}.tabpane.on{display:block;animation:fade .2s ease}
@@ -136,7 +142,7 @@ button{cursor:pointer}
 .opt.best{border-color:var(--green2);box-shadow:0 0 0 3px var(--green-soft)}
 .opt-head{display:flex;align-items:center;gap:9px;margin-bottom:12px}
 .opt-head .rank{width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-weight:800;flex:none}
-.opt-head input{flex:1;border:0;background:transparent;font-weight:700;font-size:1.05rem;min-height:40px;outline:none;border-bottom:1.5px dashed var(--line)}
+.opt-head input{flex:1;min-width:0;border:0;background:transparent;font-weight:700;font-size:1.05rem;min-height:48px;outline:none;border-bottom:1.5px dashed var(--line)}
 .badge{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.82rem;font-weight:700;background:var(--green-soft);color:var(--green)}
 .badge.amber{background:var(--amber-soft);color:var(--amber)}
 .badge.red{background:var(--red-soft);color:var(--red)}
@@ -161,7 +167,7 @@ button{cursor:pointer}
 .entry b.t{display:block}
 .entry .sub{color:var(--muted);font-size:.9rem}
 .entry .amt{font-family:"Sora","Hind",sans-serif;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
-.del{border:1px solid var(--line);background:var(--card);border-radius:10px;min-width:40px;min-height:40px;color:var(--red);font-weight:700}
+.del{border:1px solid var(--line);background:var(--card);border-radius:10px;min-width:48px;min-height:48px;color:var(--red);font-weight:700}
 /* msp table */
 .msp{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
 @media(max-width:560px){.msp{grid-template-columns:1fr}}
@@ -184,13 +190,72 @@ details p{color:var(--muted);margin:0 0 14px}
 .modal .row .btn{flex:1}
 .toggle-row{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:var(--r-sm);padding:13px 14px;background:var(--card2);margin-bottom:13px;cursor:pointer;min-height:54px}
 .toggle-row input{width:23px;height:23px;accent-color:var(--green2);flex:none}
-@media print{.topbar,.back,.tabs,.btn,.lang,.icon-btn{display:none!important}.module{display:none}.module.open{display:block}body{background:#fff}}
+/* search + recent + verdict + bottom nav (mobile-first) */
+.searchbar{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:4px 8px 4px 16px;box-shadow:var(--shadow-sm);margin:0 0 14px}
+.searchbar svg{flex:none;color:var(--muted)}
+.searchbar input{flex:1;min-width:0;border:0;background:transparent;min-height:52px;font-size:17px;outline:none;color:var(--ink)}
+.searchbar input::placeholder{color:var(--muted)}
+.searchbar button{border:0;background:var(--green-soft);color:var(--green);border-radius:12px;min-width:48px;min-height:48px;font-weight:800;display:none}
+.searchbar.has button{display:block}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
+.steps .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;box-shadow:var(--shadow-sm)}
+.steps .n{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:8px}
+@media (prefers-color-scheme:dark){.steps .n{color:#0d150e}}
+.steps b{display:block;line-height:1.3}.steps span{color:var(--muted);font-size:.92rem}
+@media(max-width:640px){.steps{grid-template-columns:1fr}.steps .step{display:flex;gap:12px;align-items:flex-start}.steps .n{margin:0;flex:none}}
+.verdict{font-size:1.08rem;font-weight:700;line-height:1.45;background:var(--green-soft);border:1px solid var(--green2);border-radius:var(--r-sm);padding:13px 15px;margin-bottom:14px}
+.verdict.bad{background:var(--red-soft);border-color:var(--red)}
+.verdict.warnv{background:var(--amber-soft);border-color:var(--amber)}
+.field .err{display:none;color:var(--red);font-weight:700;font-size:.92rem;margin-top:6px}
+.field.invalid input,.field.invalid select{border-color:var(--red);box-shadow:0 0 0 3px var(--red-soft)}
+.field.invalid .err{display:block}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:8px}
+button:active,.pcard:active{transform:scale(.985)}
+.recent .entry{cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+.bottomnav{display:none}
+.miniverdict{display:none}
+@media(max-width:760px){
+  body{padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .wrap{padding:0 13px 30px}
+  .hero{padding:24px 18px 20px;margin:14px 0 14px;border-radius:22px}
+  .hero .sun{width:40px;height:40px;right:16px;top:16px}
+  .hero-cta .btn{flex:1 1 100%;min-height:56px;font-size:1.05rem}
+  .brand{font-size:.98rem}
+  .grid{grid-template-columns:1fr 1fr}
+  .pcard{min-height:172px;padding:16px 14px}
+  .card,.mod-head{padding:17px 15px}
+  .bottomnav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line);
+    padding:6px 6px calc(6px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .bottomnav button{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:.8rem;line-height:1.15;
+    min-height:56px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:4px 2px}
+  .bottomnav button.on{background:var(--green-soft);color:var(--green)}
+  .bottomnav svg{width:23px;height:23px}
+  .miniverdict{position:fixed;left:12px;right:12px;z-index:59;bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    background:var(--green);color:#fff;border:0;border-radius:16px;padding:13px 16px;font-weight:800;font-size:1rem;text-align:left;
+    box-shadow:var(--shadow);min-height:56px;width:calc(100% - 24px)}
+  .miniverdict.show{display:block}
+  @media (prefers-color-scheme:dark){.miniverdict{color:#0d150e}}
+  .toast{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .tabs{display:grid;grid-template-columns:1fr 1fr}
+  .tabs button{padding:10px 8px}
+}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.pcard{min-height:0}.lang button{padding:7px 9px;min-width:52px}.brand{font-size:.9rem;gap:7px}.brand .leaf{width:30px;height:30px}}
+@media print{
+  .topbar,.back,.tabs,.btn,.lang,.icon-btn,.bottomnav,.miniverdict,.searchbar,.hero-cta,.del{display:none!important}
+  body{background:#fff;color:#000;padding:0;font-size:12pt}
+  .module{display:none}.module.open{display:block}
+  .card,.mod-head,.opt,details{box-shadow:none;border-color:#999;break-inside:avoid}
+  .hero{background:#fff;color:#000;box-shadow:none;border:1px solid #999}
+  .hero p,.chip{color:#000}.chip{border-color:#999}
+  a{color:#000;text-decoration:none}
+}
 </style>
 </head>
 <body>
 <header class="topbar"><div class="topbar-in">
   <div class="brand"><span class="leaf" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></span><span data-en="Farmer Desk" data-hi="किसान डेस्क">Farmer Desk</span></div>
-  <div class="lang" role="group" aria-label="Language">
+  <div class="lang" role="group" id="langGroup" aria-label="Language">
     <button id="langEn" class="on" type="button">English</button>
     <button id="langHi" type="button">हिंदी</button>
   </div>
@@ -204,13 +269,12 @@ details p{color:var(--muted);margin:0 0 14px}
 <section id="home">
   <div class="hero">
     <div class="sun" aria-hidden="true"></div>
-    <h1 data-en="Every farmer problem. One free desk." data-hi="किसान की हर समस्या। एक मुफ़्त डेस्क।">Every farmer problem. One free desk.</h1>
-    <p data-en="Find the real price you will get after transport and commission, check schemes, insurance, loan and costs — in simple language, before you sell or sign anything." data-hi="ट्रांसपोर्ट और कमीशन के बाद असली भाव जानें, योजना, बीमा, लोन और खर्च जाँचें — आसान भाषा में, बेचने या साइन करने से पहले।">Find the real price you will get after transport and commission, check schemes, insurance, loan and costs — in simple language, before you sell or sign anything.</p>
+    <h1 data-en="Sell your crop at the right price." data-hi="अपनी फसल सही भाव पर बेचें।">Sell your crop at the right price.</h1>
+    <p data-en="See what you truly get after transport &amp; commission. Also check schemes, crop insurance, loan and costs — free, in simple language, before you sell or sign." data-hi="ट्रांसपोर्ट व कमीशन के बाद सच में कितना मिलेगा, देखें। योजना, फसल बीमा, लोन व खर्च भी जाँचें — मुफ़्त, आसान भाषा में, बेचने या साइन करने से पहले।">See what you truly get after transport &amp; commission. Also check schemes, crop insurance, loan and costs — free, in simple language, before you sell or sign.</p>
     <div class="chips">
       <span class="chip" data-en="100% Free" data-hi="100% मुफ़्त">100% Free</span>
       <span class="chip" data-en="No login" data-hi="लॉगिन नहीं">No login</span>
-      <span class="chip" data-en="No OTP, no bank details" data-hi="OTP नहीं, बैंक जानकारी नहीं">No OTP, no bank details</span>
-      <span class="chip" data-en="Data stays on your phone" data-hi="डेटा आपके फोन में ही रहता है">Data stays on your phone</span>
+      <span class="chip" data-en="No OTP · No bank details" data-hi="OTP नहीं · बैंक जानकारी नहीं">No OTP · No bank details</span>
     </div>
     <div class="hero-cta">
       <button class="btn amber" type="button" data-open="fair" data-en="Check my selling price →" data-hi="मेरा बेचने का भाव जाँचें →">Check my selling price →</button>
@@ -222,7 +286,14 @@ details p{color:var(--muted);margin:0 0 14px}
 
   <h2 class="sec-title" data-en="What is your problem today?" data-hi="आज आपकी समस्या क्या है?">What is your problem today?</h2>
   <p class="sec-sub" data-en="Tap one. Every desk works fully — no payment, no sign-up." data-hi="एक चुनें। हर डेस्क पूरा काम करता है — कोई पेमेंट नहीं, कोई साइन-अप नहीं।">Tap one. Every desk works fully — no payment, no sign-up.</p>
+  <div class="searchbar" id="searchBar">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+    <input id="problemSearch" type="search" inputmode="search" autocomplete="off" placeholder="Search: mandi, loan, insurance…" aria-label="Search your problem" />
+    <button type="button" id="searchClear" aria-label="Clear search">✕</button>
+  </div>
   <div class="grid" id="problemGrid"></div>
+  <div id="searchEmpty"></div>
+  <div id="recentBox"></div>
 
   <h2 class="sec-title" data-en="Help — simple answers" data-hi="मदद — आसान जवाब">Help — simple answers</h2>
   <p class="sec-sub" data-en="New here? Read this first. It takes one minute." data-hi="पहली बार आए हैं? पहले यह पढ़ें। एक मिनट लगेगा।">New here? Read this first. It takes one minute.</p>
@@ -231,6 +302,7 @@ details p{color:var(--muted);margin:0 0 14px}
   <div class="card" style="margin-top:18px">
     <h3 data-en="Your data, your control" data-hi="आपका डेटा, आपका नियंत्रण">Your data, your control</h3>
     <p style="color:var(--muted);margin:0 0 14px" data-en="Everything you type is saved only on this phone/browser so your lists are here when you return. Nothing is sent anywhere. Delete it all any time." data-hi="आप जो लिखते हैं वह सिर्फ़ इसी फोन/ब्राउज़र में सेव होता है ताकि आपकी लिस्ट वापस मिले। कुछ भी कहीं नहीं भेजा जाता। कभी भी सब डिलीट करें।">Everything you type is saved only on this phone/browser so your lists are here when you return. Nothing is sent anywhere. Delete it all any time.</p>
+    <p style="color:var(--muted);margin:0 0 14px" data-en="Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap." data-hi="सलाह: इस डेस्क को होम स्क्रीन पर रखें — ब्राउज़र मेनू (⋮) → “होम स्क्रीन पर जोड़ें”। फिर ऐप की तरह एक टैप में खुलेगा।">Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap.</p>
     <button class="btn danger small" type="button" id="deleteAllBtn2" data-en="Delete all my data" data-hi="मेरा सारा डेटा डिलीट करें">Delete all my data</button>
   </div>
   <p class="foot">
@@ -671,6 +743,8 @@ details p{color:var(--muted);margin:0 0 14px}
     </div>
   </div>
 </div>
+<button type="button" class="miniverdict" id="miniVerdict"></button>
+<nav class="bottomnav" id="bottomNav" aria-label="Quick actions"></nav>
 <div class="toast" id="toast" role="status"></div>
 <script type="application/json" id="farmerData">
 {"msp":[
@@ -774,6 +848,36 @@ function labelize(){
 }
 function disclaimer(){ return '<div class="note">' + L("Guidance only — confirm the latest price / rule locally or officially before you sell, travel or pay.","सिर्फ़ मार्गदर्शन — बेचने, जाने या पेमेंट से पहले ताज़ा भाव / नियम स्थानीय या आधिकारिक रूप से जाँचें।") + "</div>"; }
 function emptyBox(en,hi){ return '<div class="empty"><span class="e-ic">🌱</span>' + L(en,hi) + "</div>"; }
+function verdictBox(text, kind){ return '<div class="verdict '+(kind||"")+'">'+text+"</div>"; }
+var shareSeq = 0;
+function shareActions(text){
+  var id = "share"+(++shareSeq);
+  setTimeout(function(){
+    var c=$(id+"-copy"); if(c) c.onclick=function(){ copyText(text); };
+  },0);
+  return '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">' +
+    '<button class="btn small" type="button" id="'+id+'-copy">'+L("Copy result","परिणाम कॉपी करें")+"</button>" +
+    '<a class="btn small amber" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(text)+'">'+L("Share on WhatsApp","WhatsApp पर भेजें")+"</a></div>";
+}
+var miniTarget = null;
+function setMini(text, targetId){
+  var m=$("miniVerdict"); if(!m) return;
+  if(!text){ m.classList.remove("show"); m.textContent=""; miniTarget=null; return; }
+  m.textContent = text + "  ↓"; miniTarget = targetId; m.classList.add("show");
+}
+function markInvalid(id, msg){
+  var el=$(id); if(!el) return;
+  var f=el.closest(".field"); if(!f) return;
+  f.classList.add("invalid");
+  var err=f.querySelector(".err");
+  if(!err){ err=document.createElement("span"); err.className="err"; f.appendChild(err); }
+  err.textContent=msg;
+  el.addEventListener("input",function h(){ f.classList.remove("invalid"); el.removeEventListener("input",h); });
+  el.focus({preventScroll:false});
+}
+function clearInvalid(scope){
+  (scope||document).querySelectorAll(".field.invalid").forEach(function(f){ f.classList.remove("invalid"); });
+}
 
 /* ---------- icons ---------- */
 var ICONS = {
@@ -785,6 +889,16 @@ var ICONS = {
  credit:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>',
  labour:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5M16 5.5a3.2 3.2 0 0 1 0 5.8M17.5 15.3c1.7.7 2.7 2.2 3 4.7"/></svg>',
  land:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2ZM9 4v14M15 6v14"/></svg>'
+};
+var SEARCH_KEYS = {
+ fair:"mandi bhav price sell bechna rate commission transport profit munafa store godown whatsapp buyer kharidar payment paisa msp soyabean soybean gehun dhan",
+ weather:"weather mausam rain barish imd forecast aandhi heat loo frost pala",
+ scheme:"scheme yojana pm-kisan pmkisan subsidy sarkari government eligibility patra",
+ input:"input seed beej khad fertiliser pesticide dealer dawa cost kharcha fake nakli",
+ insurance:"insurance bima pmfby claim dava fasal nuksan hail ola",
+ credit:"loan karz kcc bank credit interest byaj moneylender sahukar emi",
+ labour:"labour mazdoor mazdoori workers irrigation sinchai pani water reminder",
+ land:"land zameen record khatauni mutation namantaran patwari tehsil registry"
 };
 var PROBLEMS = [
  {id:"fair", cls:"", icon:"fair", en:"Fair Price — sell right", hi:"सही भाव — सही बेचें",
@@ -812,16 +926,57 @@ var FAQS = [
  ["Hindi me chalega?","हिंदी में चलेगा?","Yes — tap हिंदी at the top. Every screen, checklist and WhatsApp message changes to simple Hindi. English stays one tap away.","हाँ — ऊपर हिंदी दबाएँ। हर स्क्रीन, चेकलिस्ट और WhatsApp संदेश आसान हिंदी में बदल जाएगा। English एक टैप दूर रहेगा।"]
 ];
 function renderHome(){
-  $("problemGrid").innerHTML = PROBLEMS.map(function(p){
+  var q = ($("problemSearch") ? $("problemSearch").value : "").trim().toLowerCase();
+  var list = PROBLEMS.filter(function(p){
+    if(!q) return true;
+    var hay = (p.en+" "+p.hi+" "+p.den+" "+p.dhi+" "+(SEARCH_KEYS[p.id]||"")).toLowerCase();
+    return q.split(/\s+/).every(function(w){ return hay.indexOf(w)>-1; });
+  });
+  $("problemGrid").innerHTML = list.map(function(p){
     return '<button type="button" class="pcard '+p.cls+'" data-open="'+p.id+'"><span class="ic">'+ICONS[p.icon]+'</span><h3>'+L(p.en,p.hi)+'</h3><p>'+L(p.den,p.dhi)+'</p><span class="go">'+L("Open desk →","डेस्क खोलें →")+"</span></button>";
   }).join("");
+  $("searchEmpty").innerHTML = list.length ? "" :
+    '<div class="empty" style="margin-bottom:14px"><span class="e-ic">🔍</span>' +
+    L("No desk matches that word. Try: price, loan, insurance, scheme…","इस शब्द से कोई डेस्क नहीं मिला। आज़माएँ: भाव, लोन, बीमा, योजना…") + "</div>";
+  renderRecent();
   $("faq").innerHTML = FAQS.map(function(f){
     return "<details><summary>"+L(f[0],f[1])+"</summary><p>"+L(f[2],f[3])+"</p></details>";
   }).join("");
   renderSaved();
   bindOpenButtons();
 }
+function renderRecent(){
+  var box=$("recentBox"); if(!box) return;
+  var items=[];
+  state.payments.slice(0,2).forEach(function(x){ items.push({mod:"fair",t:L("Payment","पेमेंट")+": "+x.buyer,s:inr(Math.max(0,x.total-x.received))+" "+L("pending","बाकी")}); });
+  state.claims.slice(0,2).forEach(function(x){ items.push({mod:"insurance",t:L("Claim","दावा")+": "+x.crop,s:claimStatusLabel(x.status)}); });
+  state.reminders.slice(0,2).forEach(function(x){ items.push({mod:"labour",t:"🔔 "+x.text,s:x.date?fmtDate(x.date):""}); });
+  state.labour.slice(0,1).forEach(function(x){ items.push({mod:"labour",t:L("Labour","मज़दूरी")+": "+x.op,s:inr(x.workers*x.days*x.wage)}); });
+  items=items.slice(0,4);
+  box.innerHTML = items.length ?
+    '<h2 class="sec-title">'+L("Your recent entries","आपकी हाल की एंट्री")+'</h2><p class="sec-sub">'+L("Tap to continue where you left off.","जहाँ छोड़ा था, वहाँ से जारी रखने के लिए दबाएँ।")+'</p><div class="recent">' +
+    items.map(function(it){ return '<button type="button" class="entry" data-open="'+it.mod+'"><span class="grow"><b class="t">'+esc(it.t)+'</b><span class="sub">'+esc(it.s)+'</span></span><span class="go" style="color:var(--green);font-weight:800">→</span></button>'; }).join("") + "</div>" : "";
+  bindOpenButtons();
+}
+function claimStatusLabel(st){
+  var m={"Informed":["Informed","सूचना दी"],"Survey done":["Survey done","सर्वे हो गया"],"Approved":["Approved","मंज़ूर"],"Money received":["Money received","पैसा मिला"],"Rejected / stuck":["Rejected / stuck","अस्वीकृत / अटका"]};
+  return m[st] ? L(m[st][0],m[st][1]) : st;
+}
 function renderSaved(){
+  var hasData = state.payments.length||state.claims.length||state.labour.length||state.irrigation.length||state.reminders.length||Object.keys(state.checks).some(function(k){return state.checks[k];});
+  if(!hasData){
+    $("savedStrip").className="steps";
+    var steps=[
+      [L("Tap your problem","अपनी समस्या चुनें"),L("Price, scheme, loan — one tap below.","भाव, योजना, लोन — नीचे एक टैप।")],
+      [L("Write simple numbers","आसान नंबर लिखें"),L("Quantity and price. No account, no OTP.","मात्रा और भाव। खाता नहीं, OTP नहीं।")],
+      [L("See clear answer in ₹","₹ में साफ जवाब देखें"),L("Who pays more, what to do next.","कौन ज़्यादा देता है, आगे क्या करें।")]
+    ];
+    $("savedStrip").innerHTML = steps.map(function(st,i){
+      return '<div class="step"><span class="n">'+(i+1)+'</span><span><b>'+st[0]+'</b><span>'+st[1]+"</span></span></div>";
+    }).join("");
+    return;
+  }
+  $("savedStrip").className="saved";
   var pending = state.payments.reduce(function(s,p){return s+Math.max(0,(p.total||0)-(p.received||0));},0);
   var ticks = Object.keys(state.checks).filter(function(k){return state.checks[k];}).length;
   var stats = [
@@ -839,17 +994,44 @@ function bindOpenButtons(){
     b.onclick = function(){ openModule(b.getAttribute("data-open")); };
   });
 }
+var currentModule = null;
 function openModule(id){
+  currentModule = id; setMini(null);
   $("home").style.display = "none";
   document.querySelectorAll(".module").forEach(function(m){ m.classList.remove("open"); });
   var m = $("mod-"+id); if(m) m.classList.add("open");
+  renderBottomNav();
   window.scrollTo({top:0,behavior:"auto"});
 }
 function goHome(){
+  currentModule = null; setMini(null);
   document.querySelectorAll(".module").forEach(function(m){ m.classList.remove("open"); });
   $("home").style.display = "";
-  renderSaved();
+  renderSaved(); renderRecent(); renderBottomNav();
   window.scrollTo({top:0,behavior:"auto"});
+}
+function renderBottomNav(){
+  var nav=$("bottomNav"); if(!nav) return;
+  nav.setAttribute("aria-label", L("Quick actions","त्वरित कार्य"));
+  var items=[
+    ["home",L("Home","होम"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 11 12 4l8 7M6 9.5V20h12V9.5"/></svg>'],
+    ["fair",L("Price","भाव"),ICONS.fair],
+    ["scheme",L("Schemes","योजना"),ICONS.scheme],
+    ["insurance",L("Insurance","बीमा"),ICONS.insurance],
+    ["more",L("All desks","सभी डेस्क"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>']
+  ];
+  nav.innerHTML = items.map(function(it){
+    var on = (it[0]==="home" && !currentModule) || it[0]===currentModule;
+    return '<button type="button" class="'+(on?"on":"")+'" data-nav="'+it[0]+'">'+it[2]+"<span>"+it[1]+"</span></button>";
+  }).join("");
+  nav.querySelectorAll("[data-nav]").forEach(function(b){
+    b.onclick=function(){
+      var id=b.getAttribute("data-nav");
+      if(id==="home") goHome();
+      else if(id==="more"){ goHome(); setTimeout(function(){ var g=$("problemSearch"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"}); },60); }
+      else openModule(id);
+    };
+  });
 }
 document.querySelectorAll("[data-home]").forEach(function(b){ b.onclick = goHome; });
 document.querySelectorAll(".tabs button").forEach(function(b){
@@ -954,7 +1136,7 @@ function renderOptions(keep){
   for(var i=0;i<optCount;i++){
     var d = OPT_DEFAULTS[i] || {nameEn:"Buyer "+(i+1), nameHi:"खरीदार "+(i+1)};
     html += '<div class="opt" id="optCard'+i+'"><div class="opt-head"><span class="rank">'+(i+1)+'</span>' +
-      '<input type="text" data-optname="'+i+'" value="'+esc(old[i]&&old[i].name ? old[i].name : L(d.nameEn,d.nameHi))+'" aria-label="Buyer name" />' +
+      '<input type="text" data-optname="'+i+'" value="'+esc(old[i]&&old[i].name && old[i].name!==d.nameEn && old[i].name!==d.nameHi ? old[i].name : L(d.nameEn,d.nameHi))+'" aria-label="'+L("Buyer name","खरीदार का नाम")+'" />' +
       (optCount>2 ? '<button type="button" class="del" data-delopt="'+i+'" aria-label="Remove">✕</button>' : "") + "</div>" +
       '<div class="frow">' +
       optField(i,"price","Price offered (₹/quintal)","दिया भाव (₹/क्विंटल)","e.g. 5600") +
@@ -1019,8 +1201,8 @@ function calcFair(){
     } else note.innerHTML = "";
   });
   var box = $("fairResult");
-  if(!(qty>0)){ box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>"+emptyBox("Enter quantity (quintal) and each buyer's price. Result appears here instantly.","मात्रा (क्विंटल) और हर खरीदार का भाव लिखें। परिणाम यहाँ तुरंत आएगा।")+disclaimer(); lastFairText=""; return; }
-  if(!valid.length){ box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>"+emptyBox("Now enter the price each buyer offers (₹/quintal). Add transport and commission if they apply.","अब हर खरीदार का भाव (₹/क्विंटल) लिखें। ट्रांसपोर्ट व कमीशन लागू हो तो जोड़ें।")+disclaimer(); lastFairText=""; return; }
+  if(!(qty>0)){ setMini(null); box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>"+emptyBox("Enter quantity (quintal) and each buyer's price. Result appears here instantly.","मात्रा (क्विंटल) और हर खरीदार का भाव लिखें। परिणाम यहाँ तुरंत आएगा।")+disclaimer(); lastFairText=""; return; }
+  if(!valid.length){ setMini(null); box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>"+emptyBox("Now enter the price each buyer offers (₹/quintal). Add transport and commission if they apply.","अब हर खरीदार का भाव (₹/क्विंटल) लिखें। ट्रांसपोर्ट व कमीशन लागू हो तो जोड़ें।")+disclaimer(); lastFairText=""; return; }
   var sorted = opts.map(function(o,i){ return {o:o, net:nets[i]}; }).filter(function(x){return x.net!=null;}).sort(function(a,b){return b.net-a.net;});
   var top = sorted[0], second = sorted[1];
   var gain = second ? (top.net-second.net)*qty : 0;
@@ -1037,7 +1219,12 @@ function calcFair(){
       '<div class="kv"><span>'+L("If payment delays 15 more days","पेमेंट 15 दिन और देर हो तो")+'</span><b class="neg">−'+inr(delay15)+'</b></div>' +
       '<div class="kv"><span>'+L("If moisture cut is 2% more","नमी कटौती 2% ज़्यादा हो तो")+'</span><b class="neg">−'+inr(cut2)+"</b></div>";
   }
-  box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>" +
+  var verdict = second
+    ? (close ? L("Both buyers are almost equal — choose on payment speed and trust.","दोनों खरीदार लगभग बराबर हैं — पेमेंट गति व भरोसे पर चुनें।")
+             : L("Sell to","इन्हें बेचें")+": "+esc(top.o.name)+" — "+inr(gain)+" "+L("more in your hand.","ज़्यादा आपके हाथ में।"))
+    : L("You truly get","आपको सच में मिलेगा")+" "+inr(top.net)+"/"+L("quintal","क्विंटल")+" "+L("from","से")+" "+esc(top.o.name)+". "+L("Add one more buyer to compare.","तुलना के लिए एक और खरीदार जोड़ें।");
+  if(currentModule==="fair") setMini("★ "+top.o.name+": "+inr(top.net*qty), "fairResult");
+  box.innerHTML = "<h3>"+L("Your result","आपका परिणाम")+"</h3>" + verdictBox(verdict, close?"warnv":"") +
     '<div class="big-label">'+L("Best buyer","सर्वश्रेष्ठ खरीदार")+": "+esc(top.o.name)+"</div>" +
     '<div class="big-num">'+inr(top.net*qty)+lakh(top.net*qty)+"</div>" +
     '<div style="color:var(--muted);font-weight:600">'+inr(top.net)+" "+L("per quintal ×","प्रति क्विंटल ×")+" "+qty+" q</div>" +
@@ -1088,7 +1275,11 @@ function calcProfit(){
   if(!(c.qty>0) || !(c.price>0)){ box.innerHTML="<h3>"+L("Your profit","आपका लाभ")+"</h3>"+emptyBox("Enter harvest (quintal) and selling price. Add your costs — profit appears here.","पैदावार (क्विंटल) व भाव लिखें। खर्च जोड़ें — लाभ यहाँ आएगा।")+disclaimer(); return; }
   var r = profitCalc(c);
   var good = r.profit>=0;
-  box.innerHTML = "<h3>"+L("Your profit","आपका लाभ")+"</h3>" +
+  var pVerdict = good
+    ? L("This crop earned you","इस फसल से आपको लाभ")+" "+inr(r.profit)+(r.perAcre!=null?" ("+inr(r.perAcre)+"/"+L("acre","एकड़")+")":"")+"."
+    : L("This crop lost","इस फसल में नुकसान")+" "+inr(Math.abs(r.profit))+". "+(r.costPerQ!=null?L("You needed at least","आपको कम से कम चाहिए था")+" "+inr(r.costPerQ)+"/q.":"");
+  if(currentModule==="fair") setMini((good?"★ ":"⚠ ")+L("Profit","लाभ")+": "+inr(r.profit), "profitResult");
+  box.innerHTML = "<h3>"+L("Your profit","आपका लाभ")+"</h3>" + verdictBox(pVerdict, good?"":"bad") +
     '<div class="big-label">'+(good?L("Net profit","शुद्ध लाभ"):L("Net loss","शुद्ध नुकसान"))+(c.familyOn?L(" (family labour counted)"," (परिवार मेहनत सहित)"):"")+"</div>" +
     '<div class="big-num" style="color:'+(good?"var(--green)":"var(--red)")+'">'+inr(r.profit)+lakh(r.profit)+"</div>" +
     '<div class="kv"><span>'+L("Total sale income","कुल बिक्री आय")+'</span><b>'+inr(r.revenue)+"</b></div>" +
@@ -1098,6 +1289,7 @@ function calcProfit(){
     (r.costPerQ!=null?'<div class="kv"><span>'+L("Your cost to grow 1 quintal","1 क्विंटल उगाने की लागत")+'</span><b>'+inr(r.costPerQ)+"</b></div>":"") +
     (r.marginPct!=null?'<div class="kv"><span>'+L("Margin on sale","बिक्री पर मार्जिन")+'</span><b>'+r.marginPct.toFixed(1)+"%</b></div>":"") +
     (r.costPerQ!=null?'<div class="note">'+L("Selling below","इससे नीचे बेचना")+" <b>"+inr(r.costPerQ)+"/q</b> "+L("means loss on this crop. Use Fair Price comparison before accepting any quote.","मतलब इस फसल पर नुकसान। कोई भाव स्वीकारने से पहले सही भाव तुलना करें।")+"</div>":"") +
+    shareActions(L("🌾 Farmer Desk — Net Profit","🌾 किसान डेस्क — शुद्ध लाभ")+"\n"+pVerdict+"\n"+L("Sale","बिक्री")+": "+inr(r.revenue)+" · "+L("Cost","खर्च")+": "+inr(r.cost)+(r.costPerQ!=null?"\n"+L("Cost to grow 1 quintal","1 क्विंटल लागत")+": "+inr(r.costPerQ):"")) +
     disclaimer();
 }
 function calcStore(){
@@ -1105,7 +1297,9 @@ function calcStore(){
   var box = $("storeResult");
   var r = storeBreakEven(s);
   if(!r){ box.innerHTML="<h3>"+L("Break-even price","बराबर भाव")+"</h3>"+emptyBox("Enter today's price, storage cost and months. We show the future price you NEED — no false forecast.","आज का भाव, भंडारण खर्च व महीने लिखें। हम दिखाएँगे भविष्य में कितना भाव चाहिए — नकली पूर्वानुमान नहीं।")+disclaimer(); return; }
-  box.innerHTML = "<h3>"+L("Break-even price","बराबर भाव")+"</h3>" +
+  var sVerdict = L("Store only if you honestly expect price above","तभी रखें जब सच में भाव इससे ऊपर लगे")+": "+inr(r.needed)+"/q ("+L("rise of","बढ़त")+" "+r.risePct.toFixed(1)+"% "+L("in","में")+" "+s.months+" "+L("months","महीने")+").";
+  if(currentModule==="fair") setMini("★ "+L("Store break-even","रखने का बराबर भाव")+": "+inr(r.needed)+"/q", "storeResult");
+  box.innerHTML = "<h3>"+L("Break-even price","बराबर भाव")+"</h3>" + verdictBox(sVerdict,"warnv") +
     '<div class="big-label">'+L("After","बाद में")+" "+s.months+" "+L("months, price must reach at least","महीने, भाव कम से कम पहुँचना चाहिए")+"</div>" +
     '<div class="big-num">'+inr(r.needed)+'<span style="font-size:1rem;color:var(--muted)"> /'+L("quintal","क्विंटल")+"</span></div>" +
     '<div class="kv"><span>'+L("Price today","आज का भाव")+'</span><b>'+inr(s.price)+"/q</b></div>" +
@@ -1113,6 +1307,7 @@ function calcStore(){
     '<div class="kv"><span>'+L("Storage + other + interest cost","भंडारण + अन्य + ब्याज खर्च")+'</span><b>'+inr(r.carryPerQ)+"/q</b></div>" +
     (s.qty>0?'<div class="kv"><span>'+L("Total carrying cost","कुल रखने का खर्च")+'</span><b>'+inr(r.totalCarry)+"</b></div>":"") +
     '<div class="note">'+L("If you honestly expect a rise bigger than","अगर आपको सच में इससे ज़्यादा बढ़त लगती है")+" "+r.risePct.toFixed(1)+"% "+L("and quality will hold, storing can pay. If not, selling now protects you. This is break-even maths, not a price prediction.","और गुणवत्ता बनी रहेगी, तो रखना फायदेमंद हो सकता है। नहीं तो अभी बेचना सुरक्षित है। यह बराबर हिसाब है, भाव भविष्यवाणी नहीं।")+"</div>" +
+    shareActions(L("🌾 Farmer Desk — Store or Sell","🌾 किसान डेस्क — रखें या बेचें")+"\n"+sVerdict+"\n"+L("Today","आज")+": "+inr(s.price)+"/q") +
     disclaimer();
 }
 
@@ -1193,7 +1388,8 @@ function schemeCard(title, status, why, docs, where){
 }
 function checkSchemes(){
   var a = {}; SCHEME_QS.forEach(function(q){ a[q[0]] = val("sq-"+q[0]); });
-  if(SCHEME_QS.some(function(q){ return !a[q[0]]; })){ toast(L("Please answer all 7 questions","कृपया सभी 7 सवालों के जवाब दें")); return; }
+  var missing = SCHEME_QS.filter(function(q){ return !a[q[0]]; });
+  if(missing.length){ markInvalid("sq-"+missing[0][0], L("Please answer this question","कृपया इस सवाल का जवाब दें")); toast(L("Please answer all 7 questions","कृपया सभी 7 सवालों के जवाब दें")); return; }
   var cards = [];
   var pmk = (a.land==="yes" && a.tax!=="yes" && a.govt!=="yes") ? (a.records==="yes"?"likely":"check") : "no";
   cards.push(schemeCard("PM-KISAN — ₹6,000/"+L("year","वर्ष"), pmk,
@@ -1222,7 +1418,9 @@ function checkSchemes(){
     L("Aadhaar, bank account, land record (usually)","आधार, बैंक खाता, ज़मीन रिकॉर्ड (आमतौर पर)"),
     L("State agriculture portal / CSC / agriculture office.","राज्य कृषि पोर्टल / CSC / कृषि कार्यालय।")));
   $("schemeResult").dataset.done="1";
-  $("schemeResult").innerHTML = "<h3>"+L("Your schemes","आपकी योजनाएँ")+"</h3>" + cards.join("") + disclaimer();
+  var scVerdict = L("Start with the green “likely eligible” schemes below. Carry documents, apply only at official places, never pay any agent.","नीचे हरी “संभवतः पात्र” योजनाओं से शुरू करें। दस्तावेज़ ले जाएँ, सिर्फ़ आधिकारिक जगह आवेदन करें, किसी एजेंट को पैसा न दें।");
+  $("schemeResult").innerHTML = "<h3>"+L("Your schemes","आपकी योजनाएँ")+"</h3>" + verdictBox(scVerdict) + cards.join("") +
+    shareActions(L("🌾 Farmer Desk — My Schemes","🌾 किसान डेस्क — मेरी योजनाएँ")+"\n"+scVerdict+"\nPM-KISAN · PMFBY · KCC · "+L("Soil Health Card","मृदा स्वास्थ्य कार्ड")) + disclaimer();
 }
 
 /* ---------- Insurance ---------- */
@@ -1244,7 +1442,7 @@ function insDeadline(){
 function renderClaims(){
   $("claimList").innerHTML = state.claims.length ? state.claims.map(function(c,i){
     return '<div class="entry"><div class="grow"><b class="t">'+esc(c.crop)+"</b>" +
-      '<span class="sub">'+esc(c.insurer||"")+"</span><br/><span class='badge "+(c.status==="Money received"?"":c.status==="Rejected / stuck"?"red":"amber")+"'>"+esc(c.status)+"</span></div>" +
+      '<span class="sub">'+esc(c.insurer||"")+"</span><br/><span class='badge "+(c.status==="Money received"?"":c.status==="Rejected / stuck"?"red":"amber")+"'>"+esc(claimStatusLabel(c.status))+"</span></div>" +
       '<span class="amt">'+(c.amount?inr(c.amount):"")+'</span><button type="button" class="del" data-claimdel="'+i+'" aria-label="Delete">✕</button></div>';
   }).join("") : emptyBox("No claims yet. Add your claim above to track it.","अभी कोई दावा नहीं। ऊपर दावा जोड़कर ट्रैक करें।");
   document.querySelectorAll("[data-claimdel]").forEach(function(b){ b.onclick=function(){ state.claims.splice(+b.getAttribute("data-claimdel"),1); save(); renderClaims(); renderSaved(); }; });
@@ -1290,13 +1488,15 @@ function calcInput(){
   var box = $("inputResult");
   if(!(grand>0)){ box.innerHTML="<h3>"+L("Your input cost","आपकी लागत")+"</h3>"+emptyBox("Enter quantity and price for seed, fertiliser etc. Cost per acre appears here.","बीज, खाद आदि की मात्रा व भाव लिखें। प्रति एकड़ लागत यहाँ आएगी।")+disclaimer(); }
   else{
-    box.innerHTML = "<h3>"+L("Your input cost","आपकी लागत")+"</h3>" +
+    var iVerdict = L("Your inputs cost","आपकी लागत")+" "+inr(grand)+(acres>0?" — "+inr(grand/acres)+"/"+L("acre","एकड़"):"")+". "+L("Take a proper bill from the dealer.","डीलर से सही बिल लें।");
+    box.innerHTML = "<h3>"+L("Your input cost","आपकी लागत")+"</h3>" + verdictBox(iVerdict) +
       '<div class="big-label">'+L("Total input cost","कुल लागत")+"</div>" +
       '<div class="big-num">'+inr(grand)+lakh(grand)+"</div>" +
       rows.filter(function(r){return r.total>0;}).map(function(r){
         return '<div class="kv"><span>'+r.label+'</span><b>'+inr(r.total)+(acres>0?" · "+inr(r.total/acres)+"/"+L("acre","एकड़"):"")+"</b></div>";
       }).join("") +
       (acres>0?'<div class="kv"><span><b>'+L("Total per acre","प्रति एकड़ कुल")+'</b></span><b>'+inr(grand/acres)+"</b></div>":'<div class="note">'+L("Enter land (acre) to also see cost per acre.","प्रति एकड़ लागत के लिए ज़मीन (एकड़) लिखें।")+"</div>") +
+      shareActions(L("🌾 Farmer Desk — Input Cost","🌾 किसान डेस्क — लागत")+"\n"+iVerdict) +
       disclaimer();
   }
   var aTotal = num("dAItems")+num("dATrans"), bTotal = num("dBItems")+num("dBTrans");
@@ -1318,7 +1518,11 @@ function calcCredit(){
   var bank = emiCalc(amt, bankRate, months);
   if(!bank){ box.innerHTML="<h3>"+L("True loan cost","लोन की असली लागत")+"</h3>"+emptyBox("Enter loan amount and months. Monthly payment and total interest appear here.","लोन राशि व महीने लिखें। मासिक किस्त व कुल ब्याज यहाँ आएगा।")+disclaimer(); return; }
   var ml = mlMonthly>0 ? emiCalc(amt, mlMonthly*12, months) : null;
-  box.innerHTML = "<h3>"+L("True loan cost","लोन की असली लागत")+"</h3>" +
+  var cVerdict = ml
+    ? L("Bank saves you","बैंक से आपकी बचत")+" "+inr(ml.interest-bank.interest)+" "+L("vs moneylender on this loan.","साहूकार की तुलना में, इसी लोन पर।")
+    : L("Bank loan interest is","बैंक लोन ब्याज है")+" "+inr(bank.interest)+" "+L("in total. Add moneylender rate to compare.","कुल। तुलना के लिए साहूकार दर जोड़ें।");
+  if(currentModule==="credit") setMini("★ "+L("Monthly","मासिक")+": "+inr(bank.emi), "creditResult");
+  box.innerHTML = "<h3>"+L("True loan cost","लोन की असली लागत")+"</h3>" + verdictBox(cVerdict) +
     '<div class="big-label">'+L("Bank / KCC monthly payment","बैंक / KCC मासिक किस्त")+" ("+bankRate+"%/"+L("year","वर्ष")+")</div>" +
     '<div class="big-num">'+inr(bank.emi)+"</div>" +
     '<div class="kv"><span>'+L("Total you repay","कुल चुकाएँगे")+'</span><b>'+inr(bank.total)+"</b></div>" +
@@ -1327,6 +1531,7 @@ function calcCredit(){
       '<div class="kv"><span>'+L("Total interest (moneylender)","कुल ब्याज (साहूकार)")+'</span><b class="neg">'+inr(ml.interest)+"</b></div>" +
       '<div class="warn">⚠ '+L("Moneylender costs you","साहूकार आपको")+" <b>"+inr(ml.interest-bank.interest)+"</b> "+L("extra interest on the same loan. Bank paperwork is worth it.","अतिरिक्त ब्याज लेता है, वही लोन पर। बैंक कागज़ी काम इसके लायक है।")+"</div>"
       : '<div class="note">'+L("Add a moneylender monthly rate to see the true difference.","साहूकार मासिक दर जोड़ें, असली फर्क देखें।")+"</div>") +
+    shareActions(L("🌾 Farmer Desk — Loan Cost","🌾 किसान डेस्क — लोन लागत")+"\n"+cVerdict+"\n"+L("Monthly payment","मासिक किस्त")+": "+inr(bank.emi)+" · "+L("Total interest","कुल ब्याज")+": "+inr(bank.interest)) +
     disclaimer();
 }
 
@@ -1351,13 +1556,17 @@ function renderLabour(){
   var labDays = state.labour.reduce(function(s,e){return s+e.workers*e.days;},0);
   var irrTotal = state.irrigation.reduce(function(s,e){return s+e.cost;},0);
   var irrHours = state.irrigation.reduce(function(s,e){return s+e.hours;},0);
-  $("labourSummary").innerHTML = "<h3>"+L("Season summary","मौसम सारांश")+"</h3>" +
+  var lVerdict = (labTotal+irrTotal)>0
+    ? L("Labour + irrigation so far:","अब तक मज़दूरी + सिंचाई:")+" "+inr(labTotal+irrTotal)+"."
+    : L("Add labour or irrigation above — season total will show here.","ऊपर मज़दूरी या सिंचाई जोड़ें — मौसम कुल यहाँ दिखेगा।");
+  $("labourSummary").innerHTML = "<h3>"+L("Season summary","मौसम सारांश")+"</h3>" + verdictBox(lVerdict) +
     '<div class="kv"><span>'+L("Total labour cost","कुल मज़दूरी लागत")+'</span><b>'+inr(labTotal)+"</b></div>" +
     '<div class="kv"><span>'+L("Total worker-days","कुल मज़दूर-दिन")+'</span><b>'+labDays+"</b></div>" +
     '<div class="kv"><span>'+L("Total irrigation cost","कुल सिंचाई लागत")+'</span><b>'+inr(irrTotal)+"</b></div>" +
     '<div class="kv"><span>'+L("Total irrigation hours","कुल सिंचाई घंटे")+'</span><b>'+irrHours+"</b></div>" +
     '<div class="kv"><span><b>'+L("Labour + irrigation","मज़दूरी + सिंचाई")+'</b></span><b>'+inr(labTotal+irrTotal)+"</b></div>" +
-    '<div class="note">'+L("Use these totals in Net Profit (Fair Price desk) for your true season profit.","असली मौसम लाभ के लिए ये कुल शुद्ध लाभ (सही भाव डेस्क) में इस्तेमाल करें।")+"</div>";
+    '<div class="note">'+L("Use these totals in Net Profit (Fair Price desk) for your true season profit.","असली मौसम लाभ के लिए ये कुल शुद्ध लाभ (सही भाव डेस्क) में इस्तेमाल करें।")+"</div>" +
+    ((labTotal+irrTotal)>0 ? shareActions(L("🌾 Farmer Desk — Labour + Irrigation","🌾 किसान डेस्क — मज़दूरी + सिंचाई")+"\n"+lVerdict+"\n"+L("Labour","मज़दूरी")+": "+inr(labTotal)+" · "+L("Irrigation","सिंचाई")+": "+inr(irrTotal)) : "");
   [["data-labdel","labour"],["data-irrdel","irrigation"],["data-remdel","reminders"]].forEach(function(pair){
     document.querySelectorAll("["+pair[0]+"]").forEach(function(b){
       b.onclick=function(){ state[pair[1]].splice(+b.getAttribute(pair[0]),1); save(); renderLabour(); renderSaved(); };
@@ -1436,6 +1645,28 @@ function applyLang(){
   calcProfit(); calcStore(); waMessage(); renderPayments();
   renderSchemeQs(); insDeadline(); renderClaims(); grievanceMsg();
   renderInputRows(); calcInput(); calcCredit(); renderLabour(); renderLand(); renderWeather(); labelize();
+  /* Hindi mode: no English placeholders / labels left behind */
+  var phMap = {"e.g.":"उदाहरण","e.g":"उदाहरण"};
+  document.querySelectorAll("[placeholder]").forEach(function(el){
+    if(!el.dataset.phEn) el.dataset.phEn = el.getAttribute("placeholder");
+    var en = el.dataset.phEn;
+    if(state.lang==="hi"){
+      var hi = en.replace(/e\.g\.?/g,"उदाहरण")
+        .replace("Ramesh","रमेश").replace("Sehore, MP","सीहोर, MP").replace("Soybean","सोयाबीन")
+        .replace("dry, cleaned","सूखा, साफ").replace("Sharma Traders","शर्मा ट्रेडर्स")
+        .replace("Soybean 20 q","सोयाबीन 20 क्विंटल").replace("Gupta Agro","गुप्ता एग्रो")
+        .replace("Patel Seeds","पटेल सीड्स").replace("AIC / SBI","AIC / SBI")
+        .replace("Book harvest workers","कटाई मज़दूर बुक करें");
+      el.setAttribute("placeholder", hi);
+    } else el.setAttribute("placeholder", en);
+  });
+  var ps=$("problemSearch");
+  if(ps){ ps.placeholder = L("Search: mandi, loan, insurance…","खोजें: मंडी, लोन, बीमा…"); ps.setAttribute("aria-label", L("Search your problem","अपनी समस्या खोजें")); }
+  var sc=$("searchClear"); if(sc) sc.setAttribute("aria-label", L("Clear search","खोज साफ करें"));
+  var lg=$("langGroup"); if(lg) lg.setAttribute("aria-label", L("Language","भाषा"));
+  var da=$("deleteAllBtn"); if(da){ da.setAttribute("aria-label", L("Delete all my data","मेरा सारा डेटा डिलीट करें")); da.title = L("Delete all my data","मेरा सारा डेटा डिलीट करें"); }
+  document.querySelectorAll(".del").forEach(function(b){ b.setAttribute("aria-label", L("Delete","डिलीट करें")); });
+  renderBottomNav();
 }
 $("langEn").onclick = function(){ state.lang="en"; save(); applyLang(); };
 $("langHi").onclick = function(){ state.lang="hi"; save(); applyLang(); };
@@ -1451,7 +1682,8 @@ $("pfFamilyOn").addEventListener("change", calcProfit);
 $("waCopy").onclick = function(){ copyText($("waMsg").value); };
 $("payAdd").onclick = function(){
   var buyer = val("payBuyer").trim(), total = num("payTotal");
-  if(!buyer || !(total>0)){ toast(L("Enter buyer name and total amount","खरीदार नाम व कुल राशि लिखें")); return; }
+  if(!buyer){ markInvalid("payBuyer", L("Write the buyer's name","खरीदार का नाम लिखें")); return; }
+  if(!(total>0)){ markInvalid("payTotal", L("Write total amount in ₹, e.g. 108000","कुल राशि ₹ में लिखें, जैसे 108000")); return; }
   state.payments.unshift({buyer:buyer, note:val("payNote").trim(), total:total, received:Math.min(num("payReceived"), total), due:val("payDue")});
   save(); renderPayments(); renderSaved();
   ["payBuyer","payNote","payTotal","payReceived","payDue"].forEach(function(id){ $(id).value=""; });
@@ -1461,7 +1693,7 @@ $("schemeCheck").onclick = checkSchemes;
 ["insDate","insTime"].forEach(function(id){ $(id).addEventListener("change", insDeadline); $(id).addEventListener("input", insDeadline); });
 $("claimAdd").onclick = function(){
   var crop = val("claimCrop").trim();
-  if(!crop){ toast(L("Enter crop name","फसल नाम लिखें")); return; }
+  if(!crop){ markInvalid("claimCrop", L("Write crop name, e.g. Soybean","फसल नाम लिखें, जैसे सोयाबीन")); return; }
   state.claims.unshift({crop:crop, insurer:val("claimInsurer").trim(), amount:num("claimAmt"), status:val("claimStatus")});
   save(); renderClaims(); renderSaved();
   ["claimCrop","claimInsurer","claimAmt"].forEach(function(id){ $(id).value=""; });
@@ -1473,21 +1705,23 @@ $("grCopy").onclick = function(){ copyText($("grMsg").value); };
 ["crAmt","crMonths","crBankRate","crMlRate"].forEach(function(id){ $(id).addEventListener("input", calcCredit); });
 $("labAdd").onclick = function(){
   var workers=num("labWorkers"), days=num("labDays"), wage=num("labWage");
-  if(!(workers>0)||!(days>0)||!(wage>0)){ toast(L("Enter workers, days and wage","मज़दूर, दिन व मज़दूरी लिखें")); return; }
+  if(!(workers>0)){ markInvalid("labWorkers", L("How many workers? e.g. 6","कितने मज़दूर? जैसे 6")); return; }
+  if(!(days>0)){ markInvalid("labDays", L("How many days? e.g. 3","कितने दिन? जैसे 3")); return; }
+  if(!(wage>0)){ markInvalid("labWage", L("Wage per day in ₹, e.g. 400","प्रति दिन मज़दूरी ₹ में, जैसे 400")); return; }
   var opSel=$("labOp"); var op=opSel.options[opSel.selectedIndex].textContent;
   state.labour.unshift({op:op, date:val("labDate"), workers:workers, days:days, wage:wage});
   save(); renderLabour(); renderSaved(); toast(L("Labour added ✓","मज़दूरी जुड़ गई ✓"));
 };
 $("irrAdd").onclick = function(){
   var hours=num("irrHours"), cost=num("irrCost");
-  if(!(hours>0)&&!(cost>0)){ toast(L("Enter hours or cost","घंटे या खर्च लिखें")); return; }
+  if(!(hours>0)&&!(cost>0)){ markInvalid("irrHours", L("Write hours or cost","घंटे या खर्च लिखें")); return; }
   var sSel=$("irrSource"); var source=sSel.options[sSel.selectedIndex].textContent;
   state.irrigation.unshift({source:source, date:val("irrDate"), hours:hours, cost:cost});
   save(); renderLabour(); renderSaved(); toast(L("Irrigation added ✓","सिंचाई जुड़ गई ✓"));
 };
 $("remAdd").onclick = function(){
   var text=val("remText").trim();
-  if(!text){ toast(L("Write the reminder","रिमाइंडर लिखें")); return; }
+  if(!text){ markInvalid("remText", L("Write the reminder","रिमाइंडर लिखें")); return; }
   state.reminders.unshift({text:text, date:val("remDate")});
   save(); renderLabour(); $("remText").value=""; $("remDate").value="";
   toast(L("Reminder added ✓","रिमाइंडर जुड़ गया ✓"));
@@ -1511,8 +1745,21 @@ $("deleteConfirm").onclick = function(){
   goHome();
 };
 
+/* ---------- Search / mini verdict ---------- */
+$("problemSearch").addEventListener("input", function(){
+  $("searchBar").classList.toggle("has", !!this.value.trim());
+  renderHome();
+});
+$("searchClear").onclick = function(){
+  $("problemSearch").value=""; $("searchBar").classList.remove("has"); renderHome(); $("problemSearch").focus();
+};
+$("miniVerdict").onclick = function(){
+  if(miniTarget && $(miniTarget)) $(miniTarget).scrollIntoView({behavior:"smooth",block:"start"});
+};
+
 /* ---------- Init (starts empty, English default) ---------- */
 applyLang();
+renderBottomNav();
 </script>
 </body>
 </html>
