@@ -4,15 +4,15 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#166534" />
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d150e" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#3730a3" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070d1a" />
 <meta name="mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Farmer Desk" />
 <meta name="application-name" content="Farmer Desk" />
 <meta name="format-detection" content="telephone=no" />
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23166534'/%3E%3Cpath d='M90 148V84M90 96C90 62 64 40 34 36c2 38 22 60 56 60Zm0-14c0-30 20-50 52-54-2 36-20 54-52 54Z' stroke='white' stroke-width='11' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%233730a3'/%3E%3Cpath d='M90 148V84M90 96C90 62 64 40 34 36c2 38 22 60 56 60Zm0-14c0-30 20-50 52-54-2 36-20 54-52 54Z' stroke='white' stroke-width='11' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="icon" href="data:," />
 <title>Farmer Desk SaaS — Dashboard, Season Pipeline, Buyer CRM, Fair Price, Schemes | किसान डेस्क</title>
 <meta name="description" content="Free farmer desk for India: mandi net price calculator after transport and commission, MSP 2026-27, crop profit calculator, store or sell, PM-KISAN and PMFBY checklist, KCC loan calculator, input cost, labour planner, land records. आज का मंडी भाव समझें, फसल बेचने का सही भाव निकालें, aaj ka mandi bhav, soyabean bhav, fasals bechne ka rate, kisan payment hisaab. No login, English and Hindi." />
@@ -22,19 +22,22 @@
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+<script>(function(){var mq=window.matchMedia("(prefers-color-scheme: dark)");function t(){document.documentElement.setAttribute("data-bs-theme",mq.matches?"dark":"light");}t();if(mq.addEventListener)mq.addEventListener("change",t);})();</script>
 <style>
 :root{
-  --bg:#eef4e9; --bg2:#e2ecd8; --card:#ffffff; --card2:#f7faf4; --ink:#14231a; --muted:#46594b;
-  --line:#d9e4d2; --green:#166534; --green2:#15803d; --green-soft:#dcf0dd; --amber:#b45309; --amber-soft:#fdeecb;
-  --red:#b91c1c; --red-soft:#fde3e3; --blue:#1d4ed8; --blue-soft:#dbeafe;
-  --shadow:0 10px 30px rgba(22,60,35,.10); --shadow-sm:0 2px 10px rgba(22,60,35,.08);
+  --bg:#f4f6fa; --bg2:#e8edf5; --card:#ffffff; --card2:#f8fafc; --ink:#0f172a; --muted:#526176;
+  --line:#dbe2ee; --green:#3730a3; --green2:#4f46e5; --green-soft:#e0e7ff; --amber:#b45309; --amber-soft:#fef3c7;
+  --red:#b91c1c; --red-soft:#fee2e2; --blue:#0369a1; --blue-soft:#e0f2fe;
+  --shadow:0 10px 30px rgba(15,23,42,.09); --shadow-sm:0 2px 10px rgba(15,23,42,.07);
   --r:18px; --r-sm:12px;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0d150e;--bg2:#12200f;--card:#16211a;--card2:#1a2a1f;--ink:#eef6ec;--muted:#a7bca9;
-  --line:#2a3d2e;--green:#4ade80;--green2:#22c55e;--green-soft:#17351f;--amber:#fbbf24;--amber-soft:#3a2c07;
-  --red:#f87171;--red-soft:#3d1515;--blue:#93c5fd;--blue-soft:#16283f;
+  :root{--bg:#070d1a;--bg2:#0b1426;--card:#101a2e;--card2:#14213a;--ink:#f1f5f9;--muted:#a8b3c7;
+  --line:#24344f;--green:#a5b4fc;--green2:#818cf8;--green-soft:#23204d;--amber:#fbbf24;--amber-soft:#3a2a07;
+  --red:#fca5a5;--red-soft:#3f1518;--blue:#7dd3fc;--blue-soft:#0c2a3f;
   --shadow:0 10px 30px rgba(0,0,0,.45);--shadow-sm:0 2px 10px rgba(0,0,0,.4);}
 }
 *{box-sizing:border-box}
@@ -53,22 +56,21 @@ button{cursor:pointer}
 .lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px;box-shadow:var(--shadow-sm)}
 .lang button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-weight:700;min-height:48px;min-width:64px;color:var(--muted)}
 .lang button.on{background:var(--green);color:#fff}
-@media (prefers-color-scheme:dark){.lang button.on{color:#0d150e}}
+@media (prefers-color-scheme:dark){.lang button.on{color:#070d1a}}
 .icon-btn{border:1px solid var(--line);background:var(--card);border-radius:999px;min-width:48px;min-height:48px;display:grid;place-items:center;color:var(--muted)}
 /* hero */
-.hero{position:relative;overflow:hidden;border-radius:26px;margin:18px 0 16px;padding:30px 22px 24px;color:#f4fbf0;
-  background:linear-gradient(155deg,#14532d 0%,#166534 52%,#3f6212 100%);box-shadow:var(--shadow)}
-.hero::after{content:"";position:absolute;inset:auto -10% -62% -10%;height:78%;border-radius:50%;
-  background:repeating-radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.13) 0 2px,transparent 2px 26px);pointer-events:none}
-.hero .sun{position:absolute;right:22px;top:20px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#fde68a,#f59e0b);opacity:.95;box-shadow:0 0 40px rgba(245,158,11,.55)}
+.hero{position:relative;overflow:hidden;border-radius:26px;margin:18px 0 16px;padding:30px 22px 24px;color:#f8fafc;
+  background:linear-gradient(150deg,#0b1226 0%,#172554 58%,#312e81 100%);box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(115deg,transparent 35%,#000 100%);pointer-events:none}
+.hero .sun{position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.34),rgba(99,102,241,.18) 45%,transparent 68%);opacity:1;box-shadow:none;pointer-events:none}
 .hero h1{font-size:clamp(1.85rem,6vw,3rem);max-width:19ch;position:relative;z-index:1;letter-spacing:-.01em}
-.hero p{position:relative;z-index:1;max-width:56ch;color:#d9eed2;margin:10px 0 16px;font-size:1.04rem}
+.hero p{position:relative;z-index:1;max-width:56ch;color:#dbeafe;margin:10px 0 16px;font-size:1.04rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px;position:relative;z-index:1}
 .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:6px 13px;font-weight:600;font-size:.9rem}
 .hero-cta{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 20px;
   font-weight:700;min-height:50px;background:var(--green);color:#fff;text-decoration:none;transition:transform .15s,box-shadow .15s;box-shadow:var(--shadow-sm)}
-@media (prefers-color-scheme:dark){.btn{color:#0d150e}}
+@media (prefers-color-scheme:dark){.btn{color:#070d1a}}
 .btn:hover{transform:translateY(-1px)}
 .btn.amber{background:#f59e0b;color:#451a03}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
@@ -138,7 +140,7 @@ button{cursor:pointer}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 .tabs button{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:11px 17px;font-weight:700;min-height:50px;color:var(--muted)}
 .tabs button.on{background:var(--green);border-color:var(--green);color:#fff}
-@media (prefers-color-scheme:dark){.tabs button.on{color:#0d150e}}
+@media (prefers-color-scheme:dark){.tabs button.on{color:#070d1a}}
 .tabpane{display:none}.tabpane.on{display:block;animation:fade .2s ease}
 /* option cards */
 .opt{border:1.5px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:13px;background:var(--card2)}
@@ -153,11 +155,11 @@ button{cursor:pointer}
 .opt-net{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px;padding-top:11px;border-top:1px dashed var(--line)}
 .opt-net b{font-family:"Sora","Hind",sans-serif;font-size:1.45rem;color:var(--green);font-variant-numeric:tabular-nums}
 .bar{height:9px;border-radius:99px;background:var(--bg2);overflow:hidden;margin-top:8px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#65a30d);border-radius:99px;transition:width .4s ease}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#6366f1);border-radius:99px;transition:width .4s ease}
 /* checklist */
 .check{margin-bottom:6px}
 .progress{height:10px;background:var(--bg2);border-radius:99px;overflow:hidden;margin:8px 0 14px}
-.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#65a30d);width:0;transition:width .35s ease}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#6366f1);width:0;transition:width .35s ease}
 .check label{display:flex;gap:12px;align-items:flex-start;padding:12px 13px;border:1px solid var(--line);border-radius:var(--r-sm);margin-bottom:9px;background:var(--card2);cursor:pointer;min-height:52px}
 .check input[type=checkbox]{width:23px;height:23px;flex:none;margin-top:2px;accent-color:var(--green2)}
 .check label.done{opacity:.72}
@@ -186,7 +188,7 @@ details p{color:var(--muted);margin:0 0 14px}
 .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,80px);
   background:var(--ink);color:var(--bg);padding:13px 22px;border-radius:999px;font-weight:700;z-index:90;transition:transform .3s,opacity .3s;opacity:0;visibility:hidden;pointer-events:none;box-shadow:var(--shadow);max-width:92vw;text-align:center}
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
-.modal{position:fixed;inset:0;background:rgba(10,20,12,.55);display:none;place-items:center;z-index:80;padding:18px}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,.58);display:none;place-items:center;z-index:80;padding:18px}
 .modal.open{display:grid}
 .modal .box{background:var(--card);border-radius:var(--r);padding:24px;max-width:420px;width:100%;box-shadow:var(--shadow)}
 .modal .row{display:flex;gap:10px;margin-top:18px}
@@ -203,7 +205,7 @@ details p{color:var(--muted);margin:0 0 14px}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px}
 .steps .step{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px;box-shadow:var(--shadow-sm)}
 .steps .n{width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:800;margin-bottom:8px}
-@media (prefers-color-scheme:dark){.steps .n{color:#0d150e}}
+@media (prefers-color-scheme:dark){.steps .n{color:#070d1a}}
 .steps b{display:block;line-height:1.3}.steps span{color:var(--muted);font-size:.92rem}
 @media(max-width:640px){.steps{grid-template-columns:1fr}.steps .step{display:flex;gap:12px;align-items:flex-start}.steps .n{margin:0;flex:none}}
 .verdict{font-size:1.08rem;font-weight:700;line-height:1.45;background:var(--green-soft);border:1px solid var(--green2);border-radius:var(--r-sm);padding:13px 15px;margin-bottom:14px}
@@ -238,14 +240,14 @@ button:active,.pcard:active{transform:scale(.985)}
     background:var(--green);color:#fff;border:0;border-radius:16px;padding:13px 16px;font-weight:800;font-size:1rem;text-align:left;
     box-shadow:var(--shadow);min-height:56px;width:calc(100% - 24px)}
   .miniverdict.show{display:block}
-  @media (prefers-color-scheme:dark){.miniverdict{color:#0d150e}}
+  @media (prefers-color-scheme:dark){.miniverdict{color:#070d1a}}
   .toast{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .tabs{display:grid;grid-template-columns:1fr 1fr}
   .tabs button{padding:10px 8px}
 }
 @media(max-width:380px){.grid{grid-template-columns:1fr}.pcard{min-height:0}.lang button{padding:7px 9px;min-width:52px}.brand{font-size:.9rem;gap:7px}.brand .leaf{width:30px;height:30px}}
 /* tracking centre: profiles, reminders, ledger, backup */
-.profilebar{display:flex;align-items:center;gap:12px;background:var(--card);border:1.5px solid var(--green2);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow-sm);margin:0 0 12px;flex-wrap:wrap}
+.profilebar{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow-sm);margin:0 0 12px;flex-wrap:wrap}
 .profilebar .avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(140deg,var(--green2),var(--green));color:#fff;display:grid;place-items:center;font-family:"Sora","Hind",sans-serif;font-weight:800;font-size:1.25rem;flex:none}
 .profilebar .grow{flex:1;min-width:160px}
 .profilebar b{font-size:1.12rem;display:block;line-height:1.25}
@@ -292,29 +294,29 @@ button:active,.pcard:active{transform:scale(.985)}
 }
 
 /* ===== Premium online / app layer ===== */
-:root{--gold:#f59e0b;--teal:#0f766e;--glass:rgba(255,255,255,.72);--ring:0 0 0 3px var(--green-soft)}
-@media (prefers-color-scheme:dark){:root{--glass:rgba(22,33,26,.78)}}
+:root{--gold:#f59e0b;--teal:#0369a1;--glass:rgba(255,255,255,.72);--ring:0 0 0 3px var(--green-soft)}
+@media (prefers-color-scheme:dark){:root{--glass:rgba(16,26,46,.82)}}
 body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(--green2) 18%,transparent),transparent 60%),radial-gradient(700px 380px at -10% 240px,color-mix(in srgb,var(--gold) 12%,transparent),transparent 60%),var(--bg)}
 .topbar{background:var(--glass);backdrop-filter:blur(16px) saturate(1.4)}
-.hero{background:linear-gradient(150deg,#052e16 0%,#14532d 38%,#166534 62%,#4d7c0f 100%);border:1px solid rgba(255,255,255,.18)}
+.hero{background:linear-gradient(150deg,#0b1226 0%,#172554 38%,#3730a3 62%,#4338ca 100%);border:1px solid rgba(255,255,255,.18)}
 .hero h1{font-weight:800;text-wrap:balance}
 .chip{backdrop-filter:blur(6px)}
 .btn{border-radius:15px}
-.btn:hover{box-shadow:0 8px 22px rgba(22,101,52,.28)}
+.btn:hover{box-shadow:0 8px 22px rgba(79,70,229,.25)}
 .pcard{border-radius:20px;background:linear-gradient(180deg,var(--card),var(--card2));position:relative;overflow:hidden}
-.pcard::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--green2),#84cc16,var(--gold));opacity:0;transition:opacity .2s}
+.pcard::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--green2),#818cf8,var(--gold));opacity:0;transition:opacity .2s}
 .pcard:hover::before,.pcard:focus-visible::before{opacity:1}
 .pcard .ic{width:50px;height:50px;border-radius:16px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
 .card,.mod-head{border-radius:20px}
 .mod-head{background:linear-gradient(135deg,var(--card),var(--card2));border-top:4px solid var(--green2)}
 .big-num{letter-spacing:-.02em}
 .saved .stat,.steps .step{background:linear-gradient(180deg,var(--card),var(--card2))}
-.online-hero{border-radius:22px;padding:22px;color:#f0fdf4;background:linear-gradient(140deg,#082f2e,#14532d 55%,#3f6212);box-shadow:var(--shadow);margin-bottom:14px;position:relative;overflow:hidden}
+.online-hero{border-radius:22px;padding:22px;color:#f8fafc;background:linear-gradient(140deg,#0f172a,#172554 55%,#312e81);box-shadow:var(--shadow);margin-bottom:14px;position:relative;overflow:hidden}
 .online-hero::after{content:"";position:absolute;right:-70px;top:-90px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,.5),transparent 65%)}
 .online-hero h3{font-size:1.35rem;position:relative;z-index:1}
-.online-hero p{color:#d1fae5;position:relative;z-index:1;max-width:62ch}
-.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite;vertical-align:middle;margin-right:7px}
-@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.online-hero p{color:#dbeafe;position:relative;z-index:1;max-width:62ch}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#818cf8;box-shadow:0 0 0 3px rgba(129,140,248,.18);vertical-align:middle;margin-right:7px}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(129,140,248,0)}100%{box-shadow:0 0 0 0 rgba(129,140,248,0)}}
 .netbanner{display:none;border:1.5px solid var(--amber);background:var(--amber-soft);border-radius:14px;padding:12px 15px;font-weight:700;margin:0 0 14px}
 .netbanner.show{display:block}
 .wx-now{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;align-items:stretch}
@@ -346,16 +348,6 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 .cal-m.now{box-shadow:var(--ring)}
 .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:.92rem}
 .legend i{width:14px;height:14px;border-radius:4px;display:inline-block;vertical-align:-2px;margin-right:5px}
-#splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:linear-gradient(160deg,#052e16,#166534 60%,#3f6212);color:#f0fdf4;transition:opacity .45s,visibility .45s;animation:splashHide .4s ease 1.15s forwards}
-#splash.hide{opacity:0;visibility:hidden;pointer-events:none}
-@keyframes splashHide{to{opacity:0;visibility:hidden}}
-.splash-in{text-align:center;padding:24px}
-.splash-leaf{width:86px;height:86px;margin:0 auto 16px;border-radius:26px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;animation:splashPop .7s cubic-bezier(.2,1.4,.4,1)}
-@keyframes splashPop{from{transform:scale(.7);opacity:0}}
-.splash-in h1{font-size:2rem}.splash-in p{color:#d1fae5;margin:8px 0 0}
-.splash-bar{width:150px;height:5px;border-radius:99px;background:rgba(255,255,255,.25);margin:20px auto 0;overflow:hidden}
-.splash-bar i{display:block;height:100%;width:45%;border-radius:99px;background:#fbbf24;animation:splashLoad 1s ease-in-out infinite alternate}
-@keyframes splashLoad{to{transform:translateX(125px)}}
 .install-steps{margin:0;padding-left:22px;color:var(--muted)}
 .install-steps li{margin:9px 0}.install-steps b{color:var(--ink)}
 @media(max-width:760px){
@@ -367,30 +359,30 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
  .chart-wrap{height:230px}
 }
 @media(max-width:520px){#installTopBtn{display:none}}
-@media print{#splash,.netbanner,.chart-wrap{display:none!important}}
+@media print{.netbanner,.chart-wrap{display:none!important}}
 
 /* ===== SaaS Workspace layer ===== */
-:root{--side:#0b2e1a;--side2:#11402a;--gold2:#fbbf24}
+:root{--side:#0a1120;--side2:#111c33;--gold2:#fbbf24}
 #sidebar{display:none}
 @media(min-width:1100px){
   body{padding-left:248px}
   #sidebar{display:flex;flex-direction:column;position:fixed;left:0;top:0;bottom:0;width:248px;z-index:70;
-    background:linear-gradient(180deg,var(--side),var(--side2) 70%,#14532d);color:#e7f6e9;padding:20px 14px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));overflow-y:auto}
+    background:linear-gradient(180deg,var(--side),var(--side2) 70%,#172554);color:#e2e8f0;padding:20px 14px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));overflow-y:auto}
   .wrap{max-width:1180px}
 }
 .side-brand{display:flex;gap:10px;align-items:center;padding:2px 8px 16px;border-bottom:1px solid rgba(255,255,255,.16)}
 .side-brand .leaf{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
 .side-brand b{font-family:"Sora","Hind",sans-serif;font-size:1.06rem;line-height:1.15;display:block}
-.side-brand span{color:#b7dcc0;font-size:.82rem}
+.side-brand span{color:#a5b4fc;font-size:.82rem}
 .side-ws{margin:16px 0 6px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:11px 12px}
-.side-ws label{font-size:.78rem;font-weight:700;color:#b7dcc0;display:block;margin-bottom:6px}
-.side-ws select{width:100%;border:0;border-radius:10px;padding:10px;min-height:46px;font-weight:700;background:#fff;color:#14231a}
+.side-ws label{font-size:.78rem;font-weight:700;color:#a5b4fc;display:block;margin-bottom:6px}
+.side-ws select{width:100%;border:0;border-radius:10px;padding:10px;min-height:46px;font-weight:700;background:#fff;color:#0f172a}
 .side-nav{display:flex;flex-direction:column;gap:3px;margin-top:12px}
-.side-nav button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#d9eed2;text-align:left;
+.side-nav button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#dbeafe;text-align:left;
   padding:11px 12px;border-radius:12px;font-weight:700;min-height:48px;font-size:.98rem}
 .side-nav button svg{width:21px;height:21px;flex:none}
 .side-nav button:hover{background:rgba(255,255,255,.10)}
-.side-nav button.on{background:#fff;color:#14532d}
+.side-nav button.on{background:#fff;color:#172554}
 .side-plan{margin-top:auto;background:linear-gradient(140deg,rgba(251,191,36,.22),rgba(255,255,255,.08));border:1px solid rgba(251,191,36,.45);border-radius:14px;padding:13px}
 .side-plan b{display:block}.side-plan span{color:#fde68a;font-size:.88rem}
 .side-plan button{margin-top:9px;width:100%}
@@ -450,7 +442,7 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 .kcard .moves button{flex:1;border:1px solid var(--line);background:var(--card2);border-radius:9px;min-height:44px;font-weight:800;color:var(--green)}
 .kcard .moves button:disabled{opacity:.35}
 .pbar{height:8px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:9px}
-.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#84cc16)}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#818cf8)}
 /* crm / tables */
 .crm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .buyer{border:1px solid var(--line);border-radius:16px;padding:16px;background:linear-gradient(180deg,var(--card),var(--card2))}
@@ -461,7 +453,7 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 .credits th{color:var(--muted);font-size:.88rem}
 @media(max-width:640px){.credits thead{display:none}.credits tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}.credits td{display:block;border:0;padding:2px 0}}
 /* palette + notifications */
-.palette{position:fixed;inset:0;background:rgba(8,20,12,.58);z-index:120;display:none;padding:7vh 14px 14px}
+.palette{position:fixed;inset:0;background:rgba(2,6,23,.58);z-index:120;display:none;padding:7vh 14px 14px}
 .palette.open{display:block}
 .palette-box{max-width:640px;margin:0 auto;background:var(--card);border-radius:20px;box-shadow:var(--shadow);overflow:hidden;animation:fade .18s ease}
 .palette-box input{width:100%;border:0;border-bottom:1px solid var(--line);padding:18px;font-size:18px;min-height:60px;outline:none;background:var(--card);color:var(--ink)}
@@ -506,15 +498,328 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 }
 @media(max-width:380px){.lang button{min-width:50px;padding:7px 7px;font-size:.94rem}}
 html,body{overflow-x:clip}
-#splash{max-width:100vw}
+
+/* ===== Professional SaaS palette polish: navy / slate / indigo ===== */
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--bg2) 55%,var(--bg)),var(--bg) 340px)}
+h1,h2,h3{letter-spacing:-.018em}
+.card,.dash-card,.mod-head,.kpi,.buyer,.kcol,.svc,.plan{box-shadow:0 1px 2px rgba(15,23,42,.05),0 10px 28px rgba(15,23,42,.055)}
+.pcard{box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,23,42,.09)}
+.btn{box-shadow:0 1px 2px rgba(15,23,42,.14)}
+.btn:hover{box-shadow:0 6px 18px rgba(79,70,229,.24)}
+.btn.amber{background:#f59e0b;color:#451a03}
+.hero{border:1px solid rgba(165,180,252,.28)}
+.chip{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.22)}
+.mod-head{border-top:3px solid var(--green2)}
+.kpi::after{opacity:.55}
+.side-nav button.on{background:#eef2ff;color:#312e81}
+.side-ws select{background:#f8fafc;color:#0f172a}
+.empty .e-ic{color:var(--green2)}
+@media (prefers-color-scheme:dark){
+  .card,.dash-card,.mod-head,.kpi,.buyer,.kcol,.svc,.plan{box-shadow:0 1px 2px rgba(0,0,0,.28),0 14px 34px rgba(0,0,0,.24)}
+  .side-nav button.on{background:#23204d;color:#e0e7ff}
+  .brand .leaf,.profilebar .avatar{color:#0b1226}
+}
+
+/* ===== Mobile app recreate (phone-first; desktop unchanged) ===== */
+.more-sheet{display:none}
+@media(max-width:820px){
+  :root{--mobile-top:calc(66px + env(safe-area-inset-top,0px));--mobile-nav:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  html{scroll-padding-top:calc(var(--mobile-top) + 76px)}
+  body{font-size:16.5px;line-height:1.52;padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .wrap{padding:0 12px 34px}
+  h1,h2,h3,.card,.dash-card,.entry,.buyer,.kcard,.palette-list button,.credits td{overflow-wrap:anywhere}
+  .card,.dash-card,.mod-head,.online-hero,.profilebar,.alertstrip{border-radius:20px}
+  .card,.dash-card{padding:16px 15px;margin-bottom:12px}
+  .btn{min-height:52px;padding:12px 16px;border-radius:15px}
+  .btn.small{min-height:50px;padding:10px 13px}
+  button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent}
+  input,select,textarea{font-size:16px!important}
+  .note a,.libstat a,.foot a{display:inline-flex;align-items:center;min-height:48px;padding:2px 5px;vertical-align:middle}
+
+  /* compact app bar: every control is a real 48px thumb target */
+  .topbar{padding-top:env(safe-area-inset-top,0px)}
+  .topbar-in{min-height:66px;padding:8px 10px;gap:7px}
+  .brand{gap:0;margin-right:0}
+  .brand .leaf{width:40px;height:40px;border-radius:13px}
+  .brand>span:last-child{display:none}
+  .top-actions{margin-left:auto;gap:7px}
+  .search-pill{min-width:48px;min-height:48px;padding:0 12px;justify-content:center}
+  .search-pill span,.search-pill kbd{display:none}
+  .icon-btn{min-width:48px;min-height:48px}
+  .lang{padding:3px;flex:none}
+  .lang button{min-width:52px;min-height:48px;padding:7px 10px}
+  #installTopBtn,#deleteAllBtn{display:none}
+
+  /* home: dashboard and actions arrive sooner */
+  .hero{margin:12px 0;padding:20px 17px 17px;border-radius:24px}
+  .hero .sun{width:38px;height:38px;right:15px;top:15px}
+  .hero h1{font-size:clamp(1.78rem,8.4vw,2.25rem);max-width:15ch}
+  .hero p{font-size:.99rem;line-height:1.5;margin:9px 0 12px}
+  .chips{gap:7px}
+  .chip{padding:6px 10px;font-size:.84rem;line-height:1.25}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+  .hero-cta .btn:first-child{grid-column:1/-1;min-height:56px;font-size:1.03rem}
+  .hero-cta .btn{min-height:52px;padding:10px 9px}
+  .profilebar{padding:13px 14px;gap:11px}
+  .profilebar .avatar{width:46px;height:46px}
+  .profilebar .grow{min-width:0}
+  .profilebar .btn{flex:1 1 100%}
+  .dash-head{align-items:flex-start}
+  .dash-head h2{font-size:1.38rem}
+  .dash-head .btn{width:100%}
+  .kpis{grid-template-columns:1fr 1fr;gap:9px}
+  .kpi{padding:14px 13px;border-radius:17px;min-width:0}
+  .kpi .kv2{font-size:1.42rem;overflow-wrap:anywhere}
+  .quick{grid-template-columns:1fr 1fr;gap:9px}
+  .quick button{min-height:58px;padding:11px 9px}
+  .onboard li{gap:9px}
+  .onboard button{min-width:58px}
+  .saved{grid-template-columns:1fr 1fr;gap:9px}
+  .steps{gap:9px}
+  .sec-title{font-size:1.28rem;margin-top:20px}
+  .searchbar{border-radius:17px;padding-left:14px}
+  .searchbar input{min-height:54px}
+  .searchbar button{min-width:48px;min-height:48px}
+
+  /* problem desks become full-width app list rows */
+  .grid{grid-template-columns:1fr;gap:10px}
+  .pcard{display:grid;grid-template-columns:52px minmax(0,1fr) 24px;grid-template-areas:"ic title go" "ic desc go";column-gap:12px;row-gap:3px;align-items:center;min-height:96px;padding:14px;border-radius:19px}
+  .pcard .ic{grid-area:ic;width:52px;height:52px;border-radius:16px}
+  .pcard h3{grid-area:title;font-size:1.06rem;line-height:1.28}
+  .pcard p{grid-area:desc;font-size:.93rem;line-height:1.42}
+  .pcard .go{grid-area:go;font-size:0;text-align:center}
+  .pcard .go::after{content:"›";font-size:2rem;line-height:1;color:var(--muted)}
+
+  /* module chrome no longer eats the first screen */
+  .back{margin:12px 0 10px;min-height:48px}
+  .mod-head{padding:15px 16px;margin-bottom:10px}
+  .mod-head h2{font-size:1.34rem;line-height:1.25}
+  .mod-head .why{font-size:.96rem;line-height:1.48;margin-top:6px}
+  .example{padding:10px 12px;font-size:.93rem;line-height:1.48;margin-top:10px}
+  .online-hero{padding:17px 16px;margin-bottom:10px}
+  .online-hero h3{font-size:1.28rem}
+  .online-hero p{font-size:.97rem;line-height:1.5}
+  .tabs{position:sticky;top:calc(var(--mobile-top) + 6px);z-index:35;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:0 0 12px;padding:6px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(14px) saturate(1.3);box-shadow:var(--shadow-sm)}
+  .tabs button{min-height:50px;padding:7px 5px;border-radius:13px;font-size:.88rem;line-height:1.22;overflow-wrap:anywhere}
+  .cols,.dash-cols,.svc-grid,.plans{grid-template-columns:1fr}
+  .result{position:static}
+
+  /* one-column forms and thumb-sized actions */
+  .frow{grid-template-columns:1fr;gap:0}
+  .toolbar{grid-template-columns:1fr;gap:10px}
+  .toolbar .field:first-child{grid-column:auto}
+  .field{margin-bottom:12px}
+  .field input,.field select,.field textarea{min-height:54px;padding:13px 14px;border-radius:14px;min-width:0}
+  .field textarea{min-height:112px}
+  .btnrow{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .btnrow .btn{width:100%;min-height:52px}
+  .btnrow .btn:only-child{grid-column:1/-1}
+  .btnrow .btn:nth-child(3):last-child{grid-column:1/-1}
+  #snAdd,#byAdd,#tkAdd,#dcAdd{width:100%;min-height:56px}
+  .check label,.toggle-row{min-height:58px;padding:13px}
+  .check input[type=checkbox],.toggle-row input{width:27px;height:27px;margin-top:1px}
+  .entry{flex-wrap:wrap;padding:14px}
+  .entry .grow{min-width:min(220px,100%)}
+  .entry .amt{white-space:normal;overflow-wrap:anywhere}
+  .entry .acts{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .entry .acts .btn{width:100%}
+  .del{min-width:50px;min-height:50px}
+  .kv{align-items:flex-start}
+  .kv>*{min-width:0;overflow-wrap:anywhere}
+  .kv b{max-width:58%}
+  .opt{padding:15px}
+  .opt-head{align-items:stretch}
+  .opt-net{align-items:flex-start;flex-wrap:wrap}
+  .msp{grid-template-columns:1fr}
+  .wx-days{grid-template-columns:repeat(2,1fr)}
+  .cal-grid{grid-template-columns:repeat(3,1fr)}
+  .profile-row .grow{min-width:0}
+  .profile-row .btn{flex:1 1 100%}
+
+  /* pipeline: one readable stage at a time, labelled status buttons */
+  .kanban{grid-template-columns:1fr;gap:10px}
+  .kcol{min-height:0;padding:13px;border-radius:18px}
+  .kcol .empty{padding:12px!important}
+  .kcard{padding:14px;border-radius:16px}
+  .kcard .moves{display:grid;grid-template-columns:1fr .72fr 1fr;gap:8px}
+  .kcard .moves button{min-height:52px;border-radius:13px;padding:8px 6px}
+  .crm-grid{grid-template-columns:1fr}
+  .buyer{padding:16px;border-radius:18px}
+  .buyer .btnrow{grid-template-columns:1fr 1fr}
+
+  /* charts, calendar and map stay inside the phone */
+  .chart-wrap{height:232px;max-width:100%}
+  .chart-wrap.small{height:214px}
+  .echart{height:238px;max-width:100%}
+  #farmMap{height:min(54dvh,320px);min-height:250px;border-radius:18px}
+  .leaflet-touch .leaflet-bar a{width:48px;height:48px;line-height:48px}
+  #fullCal{font-size:.9rem;min-width:0}
+  #fullCal .fc-toolbar{display:grid;grid-template-columns:1fr;justify-items:stretch;gap:8px}
+  #fullCal .fc-toolbar-chunk{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}
+  #fullCal .fc-button{min-height:48px;padding:9px 13px;border-radius:12px}
+  #fullCal .fc-toolbar-title{font-size:1.16rem;text-align:center}
+  #fullCal .fc-list-event-title,#fullCal .fc-event-title{white-space:normal;overflow-wrap:anywhere}
+  #fullCal .fc-daygrid-day-number{min-width:34px;min-height:34px;display:grid;place-items:center}
+  .credits thead{display:none}
+  .credits,.credits tbody,.credits tr,.credits td{display:block;width:100%}
+  .credits tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .credits td{border:0;padding:2px 0;overflow-wrap:anywhere}
+  .credits td:first-child{font-size:1rem}
+  .sqlbox{min-height:170px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem}
+
+  /* floating thumb-zone navigation */
+  .bottomnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:10px;right:10px;bottom:max(10px,calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 8px));z-index:65;padding:6px;border:1px solid var(--line);border-radius:23px;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(16px) saturate(1.35);box-shadow:0 14px 38px rgba(15,23,42,.22)}
+  .bottomnav button{min-height:60px;padding:5px 1px;border-radius:17px;font-size:clamp(.68rem,3.35vw,.78rem);letter-spacing:-.025em;line-height:1.12;gap:2px;white-space:nowrap}
+  .bottomnav button.on{background:var(--green-soft);color:var(--green)}
+  .bottomnav svg{width:23px;height:23px;flex:none}
+  .miniverdict{left:12px;right:12px;width:auto;bottom:calc(var(--mobile-nav) + 8px);min-height:58px;border-radius:17px}
+  .toast{bottom:calc(var(--mobile-nav) + 76px);width:max-content;max-width:calc(100vw - 28px)}
+
+  /* dialogs and search become bottom sheets */
+  .modal{place-items:end center;padding:0}
+  .modal .box{width:100%;max-width:none!important;max-height:92dvh;overflow:auto;border-radius:26px 26px 0 0;padding:22px 18px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .modal .row{position:sticky;bottom:calc(-18px - max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px -2px 0;padding:12px 2px calc(2px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--card)}
+  .modal .row .btn{min-height:54px;width:100%}
+  .palette{padding:0;display:none}
+  .palette.open{display:flex;align-items:flex-end}
+  .palette-box{width:100%;max-height:94dvh;border-radius:26px 26px 0 0;display:flex;flex-direction:column}
+  .palette-box input{min-height:62px;padding:17px 18px}
+  .palette-list{max-height:none;overflow:auto;padding:9px 9px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .palette-list button{min-height:62px;padding:13px 12px}
+  .notif-list{max-height:62dvh}
+
+  /* all-desks bottom sheet (mobile sidebar) */
+  .more-sheet{position:fixed;inset:0;z-index:75;background:rgba(2,6,23,.58);align-items:flex-end}
+  .more-sheet.open{display:flex}
+  .more-box{width:100%;max-height:92dvh;overflow:auto;background:var(--card);border-radius:28px 28px 0 0;padding:10px 16px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));box-shadow:var(--shadow)}
+  .more-handle{width:48px;height:5px;border-radius:99px;background:var(--line);margin:2px auto 14px}
+  .more-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .more-head h2{font-size:1.32rem;flex:1;min-width:0}
+  .more-close{min-width:50px;min-height:50px;border:1px solid var(--line);border-radius:999px;background:var(--card2);font-weight:800}
+  .more-ws{display:grid;gap:6px;margin-bottom:16px}
+  .more-ws label{font-weight:700;color:var(--muted);font-size:.92rem}
+  .more-ws select{width:100%;min-height:54px;border:1.5px solid var(--line);border-radius:14px;background:var(--card2);padding:12px;font-weight:700}
+  .more-sec{font-family:"Sora","Hind",sans-serif;font-size:.96rem;margin:17px 0 9px;color:var(--muted)}
+  .more-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .more-grid button{display:flex;align-items:center;gap:9px;min-height:60px;text-align:left;border:1px solid var(--line);border-radius:16px;background:var(--card2);color:var(--ink);padding:11px 12px;font-weight:750;line-height:1.25}
+  .more-grid button svg{width:22px;height:22px;flex:none;color:var(--green)}
+  .more-grid button.on{background:var(--green-soft);border-color:var(--green2);color:var(--green)}
+  .more-plan{margin-top:16px;border:1px solid var(--amber);background:var(--amber-soft);border-radius:16px;padding:13px 14px}
+  .more-plan b,.more-plan span{display:block}
+  .more-plan span{color:var(--muted);font-size:.92rem}
+  body.sheet-open{overflow:hidden}
+}
+@media(max-width:380px){
+  .wrap{padding-left:10px;padding-right:10px}
+  .topbar-in{padding-left:8px;padding-right:8px;gap:6px}
+  .brand .leaf{width:38px;height:38px}
+  .lang button{min-width:50px;padding-left:8px;padding-right:8px}
+  .hero h1{font-size:1.72rem}
+  .kpis{gap:8px}
+  .kpi{padding:13px 11px}
+  .tabs button{font-size:.86rem}
+  .bottomnav{left:7px;right:7px}
+  .more-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .more-grid button{padding:10px;font-size:.94rem}
+}
+@media(max-width:340px){
+  .more-grid{grid-template-columns:1fr}
+  .btnrow{grid-template-columns:1fr}
+  .btnrow .btn:nth-child(3):last-child{grid-column:auto}
+}
+@media print{.more-sheet{display:none!important}}
+
+/* ===== Bootstrap 5.3.3 (twbs/bootstrap, MIT) — themed navy/slate/indigo/amber, no green, no default blue =====
+   Loaded before this stylesheet, so Farmer Desk rules win. If the CDN is blocked every rule below is
+   harmless and the built-in sheet / FAQ / toast / form styles keep working on their own. */
+:root{
+  --bs-primary:#4338ca;--bs-primary-rgb:67,56,202;--bs-success:#4338ca;--bs-success-rgb:67,56,202;
+  --bs-warning:#b45309;--bs-warning-rgb:180,83,9;--bs-danger:#b91c1c;--bs-danger-rgb:185,28,28;
+  --bs-body-font-family:"Hind",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --bs-body-bg:var(--bg);--bs-body-color:var(--ink);--bs-border-color:var(--line);
+  --bs-link-color:#4338ca;--bs-link-color-rgb:67,56,202;--bs-link-hover-color:#3730a3;--bs-link-hover-color-rgb:55,48,163;
+  --bs-border-radius:14px;--bs-focus-ring-color:rgba(79,70,229,.30);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bs-link-color:#a5b4fc;--bs-link-color-rgb:165,180,252;--bs-link-hover-color:#c7d2fe;--bs-link-hover-color-rgb:199,210,254;
+  --bs-warning:#fbbf24;--bs-warning-rgb:251,191,36;--bs-danger:#fca5a5;--bs-danger-rgb:252,165,165}
+}
+a{color:var(--bs-link-color)}a:hover{color:var(--bs-link-hover-color)}
+h4,h5,h6{font-family:"Sora","Hind",sans-serif;letter-spacing:-.015em}
+/* neutralise Bootstrap component defaults that collide with existing class names */
+.card{display:block}
+.modal .row{margin-left:0;margin-right:0}
+.modal{z-index:1055}.palette{z-index:1060}
+.btn{--bs-btn-bg:var(--green);--bs-btn-border-color:transparent;--bs-btn-color:#fff;
+  --bs-btn-hover-bg:var(--green2);--bs-btn-hover-border-color:transparent;--bs-btn-hover-color:#fff;
+  --bs-btn-active-bg:var(--green);--bs-btn-active-border-color:transparent;--bs-btn-active-color:#fff;
+  --bs-btn-disabled-bg:var(--green);--bs-btn-disabled-border-color:transparent;--bs-btn-disabled-color:#fff;
+  --bs-btn-focus-shadow-rgb:79,70,229;font-size:inherit}
+@media (prefers-color-scheme:dark){.btn{--bs-btn-color:#070d1a;--bs-btn-hover-color:#070d1a;--bs-btn-active-color:#070d1a;--bs-btn-disabled-color:#070d1a}}
+.btn.amber{--bs-btn-bg:#f59e0b;--bs-btn-hover-bg:#d97706;--bs-btn-active-bg:#b45309;--bs-btn-disabled-bg:#f59e0b;
+  --bs-btn-color:#451a03;--bs-btn-hover-color:#451a03;--bs-btn-active-color:#fff7ed;--bs-btn-disabled-color:#451a03;--bs-btn-focus-shadow-rgb:245,158,11}
+.btn.ghost{--bs-btn-bg:var(--card);--bs-btn-border-color:var(--line);--bs-btn-color:var(--ink);
+  --bs-btn-hover-bg:var(--card2);--bs-btn-hover-border-color:var(--green2);--bs-btn-hover-color:var(--ink);
+  --bs-btn-active-bg:var(--green-soft);--bs-btn-active-color:var(--ink);--bs-btn-disabled-bg:var(--card);--bs-btn-disabled-color:var(--muted)}
+.btn.ghost-light{--bs-btn-bg:rgba(255,255,255,.14);--bs-btn-border-color:rgba(255,255,255,.4);--bs-btn-color:#fff;
+  --bs-btn-hover-bg:rgba(255,255,255,.24);--bs-btn-hover-border-color:rgba(255,255,255,.55);--bs-btn-hover-color:#fff;
+  --bs-btn-active-bg:rgba(255,255,255,.3);--bs-btn-active-color:#fff}
+.btn.danger{--bs-btn-bg:var(--red-soft);--bs-btn-border-color:var(--red);--bs-btn-color:var(--red);
+  --bs-btn-hover-bg:var(--red-soft);--bs-btn-hover-border-color:var(--red);--bs-btn-hover-color:var(--red);
+  --bs-btn-active-bg:var(--red-soft);--bs-btn-active-color:var(--red);--bs-btn-focus-shadow-rgb:185,28,28}
+.badge{white-space:normal;line-height:1.35;text-align:left}
+.progress{display:block;overflow:hidden}
+.progress .progress-bar,.bar .progress-bar,.pbar .progress-bar{background:linear-gradient(90deg,var(--green2),#818cf8)}
+/* alerts (netbanner / warn / okbox / verdict) */
+.alert{border-radius:14px;border-width:1.5px}
+.alert-primary{--bs-alert-bg:var(--green-soft);--bs-alert-color:var(--ink);--bs-alert-border-color:var(--green2)}
+.alert-warning{--bs-alert-bg:var(--amber-soft);--bs-alert-color:var(--ink);--bs-alert-border-color:var(--amber)}
+.alert-danger{--bs-alert-bg:var(--red-soft);--bs-alert-color:var(--ink);--bs-alert-border-color:var(--red)}
+/* form controls */
+.form-control,.form-select{background-color:var(--card2);color:var(--ink);border:1.5px solid var(--line);border-radius:14px;min-height:50px;font-size:16px}
+.form-control:focus,.form-select:focus{background-color:var(--card2);color:var(--ink);border-color:var(--green2);box-shadow:0 0 0 .25rem var(--green-soft)}
+.form-control::placeholder{color:var(--muted)}
+textarea.sqlbox.form-control{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.84rem}
+.form-check-input{background-color:var(--card);border:1.5px solid var(--line)}
+.form-check-input:checked{background-color:var(--green2);border-color:var(--green2)}
+.form-check-input:focus{border-color:var(--green2);box-shadow:0 0 0 .25rem var(--green-soft)}
+/* toast (Bootstrap Toast API, custom pill look + fallback) */
+.toast{--bs-toast-bg:var(--ink);--bs-toast-color:var(--bg);--bs-toast-border-width:0;--bs-toast-border-radius:999px;
+  --bs-toast-max-width:min(92vw,560px);--bs-toast-font-size:1rem;width:max-content;max-width:min(92vw,560px);z-index:1090}
+.toast .toast-body{padding:0;font-weight:700}
+/* FAQ accordion (converted from native <details> only when Bootstrap JS is present) */
+.faq-accordion{--bs-accordion-bg:var(--card);--bs-accordion-color:var(--ink);--bs-accordion-border-color:var(--line);
+  --bs-accordion-btn-bg:var(--card);--bs-accordion-btn-color:var(--ink);--bs-accordion-active-bg:var(--green-soft);
+  --bs-accordion-active-color:var(--green);--bs-accordion-btn-focus-border-color:var(--green2);
+  --bs-accordion-btn-focus-box-shadow:0 0 0 .25rem var(--green-soft);--bs-accordion-border-radius:16px;--bs-accordion-inner-border-radius:16px}
+.faq-accordion .accordion-item{margin-bottom:10px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.faq-accordion .accordion-header{margin:0}
+.faq-accordion .accordion-button{display:flex;align-items:center;width:100%;text-align:left;background:var(--card);color:var(--ink);
+  border:0;font-family:"Hind",system-ui,sans-serif;font-weight:700;font-size:1.02rem;line-height:1.4;min-height:56px;padding:15px 16px;box-shadow:none}
+.faq-accordion .accordion-button:not(.collapsed){background:var(--green-soft);color:var(--green);box-shadow:none}
+.faq-accordion .accordion-body{color:var(--muted);padding:6px 16px 16px;line-height:1.55}
+.accordion-collapse.collapse:not(.show){display:none}
+/* All-desks offcanvas bottom sheet (Bootstrap Offcanvas; custom .more-sheet remains the fallback) */
+.fd-offcanvas{--bs-offcanvas-bg:var(--card);--bs-offcanvas-color:var(--ink);--bs-offcanvas-border-color:var(--line);
+  position:fixed;left:0;right:0;bottom:0;z-index:1045;visibility:hidden;transform:translateY(100%);
+  transition:transform .3s ease,visibility .3s;background:var(--card);color:var(--ink);
+  border-top:1px solid var(--line);border-radius:28px 28px 0 0;box-shadow:var(--shadow);outline:0}
+.fd-offcanvas.show,.fd-offcanvas.showing{visibility:visible;transform:none}
+.offcanvas-bottom.fd-offcanvas{height:auto;max-height:92dvh}
+.fd-offcanvas-body{overflow-y:auto;max-height:92dvh;padding:10px 16px calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.fd-offcanvas .more-box{max-height:none;overflow:visible;padding:0;background:transparent;border-radius:0;box-shadow:none}
+.offcanvas-backdrop{position:fixed;inset:0;z-index:1040;background:rgba(2,6,23,.58);transition:opacity .25s}
+.offcanvas-backdrop.fade:not(.show){opacity:0}
+.fd-desk-grid button{display:flex;align-items:center;gap:9px;min-height:60px;text-align:left;border:1px solid var(--line);
+  border-radius:16px;background:var(--card2);color:var(--ink);padding:11px 12px;font-weight:750;line-height:1.25}
+.fd-desk-grid button svg{width:22px;height:22px;flex:none;color:var(--green)}
+.fd-desk-grid button.on{background:var(--green-soft);border-color:var(--green2);color:var(--green)}
+@media (prefers-reduced-motion:reduce){.fd-offcanvas,.offcanvas-backdrop{transition:none}}
+@media print{.fd-offcanvas,.offcanvas-backdrop{display:none!important}.accordion-collapse{display:block!important;height:auto!important}}
 </style>
 </head>
 <body>
-<div id="splash" aria-hidden="true"><div class="splash-in">
-  <div class="splash-leaf"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></div>
-  <h1>Farmer Desk</h1><p>किसान डेस्क · Fair price · Live weather · Schemes</p>
-  <div class="splash-bar"><i></i></div>
-</div></div>
 <header class="topbar"><div class="topbar-in">
   <div class="brand"><span class="leaf" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></span><span data-en="Farmer Desk" data-hi="किसान डेस्क">Farmer Desk</span></div>
   <div class="lang" role="group" id="langGroup" aria-label="Language">
@@ -1366,9 +1671,7 @@ html,body{overflow-x:clip}
 </div>
 <button type="button" class="miniverdict" id="miniVerdict"></button>
 <nav class="bottomnav" id="bottomNav" aria-label="Quick actions"></nav>
-<div class="toast" id="toast" role="status"></div>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<div class="toast align-items-center border-0" id="toast" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body" id="toastBody"></div></div></div>
 <script type="application/json" id="farmerData">
 {"msp":[
 {"crop":"Paddy (common)","hi":"धान (सामान्य)","season":"Kharif 2026-27","seasonHi":"खरीफ़ 2026-27","price":2441},
@@ -1736,7 +2039,7 @@ function inr2(n){ if(n==null||!isFinite(n)) return "—"; return "₹" + n.toLoc
 function lakh(n){ if(Math.abs(n)>=100000) return " (" + (n/100000).toLocaleString("en-IN",{maximumFractionDigits:2}) + " " + L("lakh","लाख") + ")"; return ""; }
 function fmtDate(d){ if(!d) return ""; var dt=new Date(d+"T00:00:00"); return isNaN(dt)?d:dt.toLocaleDateString(state.lang==="hi"?"hi-IN":"en-IN",{day:"numeric",month:"short",year:"numeric"}); }
 var toastTimer=null;
-function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2600); }
+function toast(msg){ var t=$("toast"),b=$("toastBody"); if(b)b.textContent=msg; else t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.classList.remove("show");},2600); }
 function copyText(text, okMsg){
   function done(){ toast(okMsg || L("Copied ✓","कॉपी हो गया ✓")); }
   if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done,function(){fallback();}); }
@@ -1751,7 +2054,7 @@ function labelize(){
   });
 }
 function disclaimer(){ return '<div class="note">' + L("Guidance only — confirm the latest price / rule locally or officially before you sell, travel or pay.","सिर्फ़ मार्गदर्शन — बेचने, जाने या पेमेंट से पहले ताज़ा भाव / नियम स्थानीय या आधिकारिक रूप से जाँचें।") + "</div>"; }
-function emptyBox(en,hi){ return '<div class="empty"><span class="e-ic">🌱</span>' + L(en,hi) + "</div>"; }
+function emptyBox(en,hi){ return '<div class="empty"><span class="e-ic">◆</span>' + L(en,hi) + "</div>"; }
 function verdictBox(text, kind){ return '<div class="verdict '+(kind||"")+'">'+text+"</div>"; }
 var shareSeq = 0;
 function shareActions(text){
@@ -1784,32 +2087,74 @@ function clearInvalid(scope){
 }
 
 
-/* ---------- Premium libraries: Chart.js / GSAP / Lucide (graceful fallback) ---------- */
-var chartRegistry={};
+/* ---------- Efficiency helpers + lazy Chart.js (graceful fallback) ---------- */
+function debounce(fn,wait){
+  var timer=null;
+  return function(){
+    var args=arguments,self=this;
+    clearTimeout(timer);
+    timer=setTimeout(function(){ fn.apply(self,args); },wait||120);
+  };
+}
+var calcFairD=debounce(function(){calcFair();},70),
+    calcProfitD=debounce(function(){calcProfit();},70),
+    calcStoreD=debounce(function(){calcStore();},70),
+    calcInputD=debounce(function(){calcInput();},70),
+    calcCreditD=debounce(function(){calcCredit();},70),
+    calcMandiQuotesD=debounce(function(){calcMandiQuotes();},100),
+    calcAllSmartD=debounce(function(){calcAllSmart();},80),
+    renderEntriesD=debounce(function(){renderEntries();},130),
+    renderHomeD=debounce(function(){renderHome();},120);
+var chartRegistry={}, chartJsPromise=null;
+function loadChartJs(){
+  if(window.Chart) return Promise.resolve(window.Chart);
+  if(chartJsPromise) return chartJsPromise;
+  chartJsPromise=new Promise(function(resolve,reject){
+    var sc=document.createElement("script");
+    sc.src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js";
+    sc.async=true;
+    sc.onload=function(){ window.Chart?resolve(window.Chart):reject(new Error("Chart.js loaded without global")); };
+    sc.onerror=function(){ chartJsPromise=null; reject(new Error("Chart.js failed to load")); };
+    document.head.appendChild(sc);
+  });
+  return chartJsPromise;
+}
 function makeChart(id, config){
   var el=$(id); if(!el) return null;
-  if(typeof Chart==="undefined"){ var w=el.parentElement; if(w) w.style.display="none"; return null; }
-  try{
-    if(chartRegistry[id]) chartRegistry[id].destroy();
-    Chart.defaults.font.family='"Hind",system-ui,sans-serif';
-    Chart.defaults.color=getComputedStyle(document.documentElement).getPropertyValue("--muted").trim()||"#46594b";
-    config.options=config.options||{};
-    config.options.responsive=true; config.options.maintainAspectRatio=false;
-    config.options.animation=window.matchMedia("(prefers-reduced-motion: reduce)").matches?false:{duration:650};
-    chartRegistry[id]=new Chart(el.getContext("2d"),config);
-    return chartRegistry[id];
-  }catch(e){ return null; }
+  var wrap=el.parentElement;
+  function draw(){
+    var node=$(id);
+    if(!node||!document.body.contains(node)) return;
+    loadChartJs().then(function(Chart){
+      if(!document.body.contains(node)) return;
+      try{
+        if(chartRegistry[id]) chartRegistry[id].destroy();
+        Chart.defaults.font.family='"Hind",system-ui,sans-serif';
+        Chart.defaults.color=getComputedStyle(document.documentElement).getPropertyValue("--muted").trim()||"#526176";
+        config.options=config.options||{};
+        config.options.responsive=true; config.options.maintainAspectRatio=false;
+        config.options.animation=(window.innerWidth<=820||window.matchMedia("(prefers-reduced-motion: reduce)").matches)?false:{duration:420};
+        chartRegistry[id]=new Chart(node.getContext("2d"),config);
+      }catch(e){}
+    }).catch(function(){ if(wrap) wrap.style.display="none"; });
+  }
+  /* Only download Chart.js when a chart is actually near the screen. */
+  if("IntersectionObserver" in window && wrap){
+    var io=new IntersectionObserver(function(entries){
+      if(entries.some(function(e){return e.isIntersecting;})){ io.disconnect(); draw(); }
+    },{rootMargin:"240px"});
+    io.observe(wrap);
+  }else draw();
+  return null;
 }
-function premiumMotion(sel){
-  if(typeof gsap==="undefined") return;
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  try{ gsap.fromTo(sel,{opacity:0,y:14},{opacity:1,y:0,duration:.5,stagger:.06,ease:"power2.out",clearProps:"opacity,transform"}); }catch(e){}
+function premiumMotion(){
+  /* Intentionally no animation library: CSS fade is enough, mobile stays fast. */
 }
 function refreshIcons(){
   if(typeof lucide!=="undefined"&&lucide.createIcons){ try{ lucide.createIcons(); }catch(e){} }
 }
 function animateCounters(scope){
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if(window.innerWidth<=820||window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   (scope||document).querySelectorAll("[data-count]").forEach(function(el){
     var target=parseFloat(el.getAttribute("data-count")); if(!isFinite(target)) return;
     var prefix=el.getAttribute("data-prefix")||"", t0=null;
@@ -1997,6 +2342,13 @@ function renderBottomNav(){
   });
 }
 document.querySelectorAll("[data-home]").forEach(function(b){ b.onclick = goHome; });
+function scrollMobilePane(el){
+  if(!el || window.innerWidth>820) return;
+  requestAnimationFrame(function(){
+    var y=el.getBoundingClientRect().top+window.scrollY-196;
+    window.scrollTo({top:Math.max(0,y),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  });
+}
 document.querySelectorAll(".tabs button").forEach(function(b){
   b.onclick = function(){
     var pane = b.getAttribute("data-tab");
@@ -2004,6 +2356,7 @@ document.querySelectorAll(".tabs button").forEach(function(b){
     var mod = b.closest(".module");
     if(mod) mod.querySelectorAll(".tabpane").forEach(function(pn){ pn.classList.toggle("on", pn.id===pane); });
     premiumMotion("#"+pane+" .card");
+    scrollMobilePane($(pane));
   };
 });
 
@@ -2117,7 +2470,7 @@ function renderOptions(keep){
   }
   $("optList").innerHTML = html;
   if(keep){ old.forEach(function(o,i){ if(i<optCount){ document.querySelectorAll('[data-opt="'+i+'"]').forEach(function(inp){ var f=inp.getAttribute("data-field"); if(o[f]) inp.value=o[f]; }); } }); }
-  document.querySelectorAll("[data-opt],[data-optname]").forEach(function(inp){ inp.addEventListener("input", calcFair); });
+  document.querySelectorAll("[data-opt],[data-optname]").forEach(function(inp){ inp.addEventListener("input", calcFairD); });
   document.querySelectorAll("[data-delopt]").forEach(function(b){
     b.onclick = function(){
       var idx = +b.getAttribute("data-delopt"); var cur = readOptions(); cur.splice(idx,1); optCount--;
@@ -2210,7 +2563,7 @@ function calcFair(){
   if(sorted.length>1) makeChart("fairChart",{type:"bar",
     data:{labels:sorted.map(function(x){return x.o.name;}),datasets:[{label:L("Net ₹/quintal","शुद्ध ₹/क्विंटल"),
       data:sorted.map(function(x){return Math.round(x.net);}),
-      backgroundColor:sorted.map(function(_,i){return i===0?"#16a34a":"#f59e0b";}),borderRadius:9}]},
+      backgroundColor:sorted.map(function(_,i){return i===0?"#4f46e5":"#f59e0b";}),borderRadius:9}]},
     options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:function(v){return "₹"+v.toLocaleString("en-IN");}}}}}});
   $("fairCopy").onclick = function(){ copyText(lastFairText); };
   $("fairWa").href = "https://wa.me/?text=" + encodeURIComponent(lastFairText);
@@ -2447,7 +2800,7 @@ function renderInputRows(){
       '<div class="field"><label>'+L("Price per unit (₹)","प्रति यूनिट भाव (₹)")+'</label><input type="number" inputmode="decimal" min="0" id="in-price-'+it[0]+'" placeholder="0" /></div></div>';
   }).join("");
   INPUT_ITEMS.forEach(function(it){
-    ["in-qty-","in-price-"].forEach(function(p){ var el=$(p+it[0]); if(keepVals[p+it[0]]) el.value=keepVals[p+it[0]]; el.addEventListener("input", calcInput); });
+    ["in-qty-","in-price-"].forEach(function(p){ var el=$(p+it[0]); if(keepVals[p+it[0]]) el.value=keepVals[p+it[0]]; el.addEventListener("input", calcInputD); });
   });
 }
 function calcInput(){
@@ -2601,7 +2954,7 @@ function wxActions(){
   var stage = val("wxStage"), type = val("wxType");
   var items = (WX[stage] && WX[stage][type]) || [];
   $("wxActions").innerHTML = items.length ?
-    items.map(function(it){ return '<div class="kv"><span>✅ '+L(it[0],it[1])+"</span></div>"; }).join("") +
+    items.map(function(it){ return '<div class="kv"><span>✓ '+L(it[0],it[1])+"</span></div>"; }).join("") +
     '<div class="note">'+L("General guidance only — confirm crop-specific advice with your KVK / agriculture office and the IMD district forecast.","सामान्य मार्गदर्शन — फसल-विशेष सलाह KVK / कृषि कार्यालय व IMD ज़िला पूर्वानुमान से जाँचें।")+"</div>"
     : emptyBox("Select crop stage and weather.","फसल अवस्था व मौसम चुनें।");
 }
@@ -2823,9 +3176,14 @@ function renderEntries(){
     if(sort==="date") return (a.date||"9999")<(b.date||"9999")?-1:1;
     return b.createdAt-a.createdAt;
   });
+  var limit=window.__entryLimit||80;
   box.innerHTML=(list.length
-    ? '<p style="color:var(--muted);margin:0 0 12px"><b>'+list.length+"</b> "+L("entries","एंट्री")+"</p>"+list.map(function(e){return entryRowHTML(e,true);}).join("")
+    ? '<p style="color:var(--muted);margin:0 0 12px"><b>'+list.length+"</b> "+L("entries","एंट्री")+"</p>"+
+      list.slice(0,limit).map(function(e){return entryRowHTML(e,true);}).join("")+
+      (list.length>limit?'<button type="button" class="btn ghost" id="entryMore" style="width:100%">'+L("Show more entries","और एंट्री दिखाएँ")+" ("+(list.length-limit)+" "+L("more","और")+')</button>':"")
     : emptyBox("No entries match. Add payments, claims, labour or ledger entries in the desks — or clear the search.","कोई एंट्री नहीं मिली। डेस्क में पेमेंट, दावे, मज़दूरी या खाता एंट्री जोड़ें — या खोज साफ करें।"));
+  var more=$("entryMore");
+  if(more) more.onclick=function(){ window.__entryLimit=limit+80; renderEntries(); };
 }
 function renderLedger(){
   var season=$("ledgerSeason")?$("ledgerSeason").value:state.currentSeason;
@@ -2856,7 +3214,7 @@ function renderLedger(){
     var cst=keys.map(function(k){return seasonTotals(state,k).cost;});
     makeChart("ledgerChart",{type:"bar",
       data:{labels:keys.map(seasonLabel),datasets:[
-        {label:L("Income ₹","आय ₹"),data:inc,backgroundColor:"#16a34a",borderRadius:8},
+        {label:L("Income ₹","आय ₹"),data:inc,backgroundColor:"#4f46e5",borderRadius:8},
         {label:L("Cost ₹","खर्च ₹"),data:cst,backgroundColor:"#f59e0b",borderRadius:8}]},
       options:{plugins:{legend:{position:"bottom"}},scales:{y:{ticks:{callback:function(v){return "₹"+Number(v).toLocaleString("en-IN");}}}}}});
   })();
@@ -2865,7 +3223,7 @@ function renderLedger(){
     var rows=state.ledger.filter(function(e){return season==="all"||e.season===season;})
       .slice().sort(function(a,b){return (b.date||"")<(a.date||"")?-1:1;});
     listBox.innerHTML=rows.length?rows.map(function(e){
-      return '<div class="entry"><div class="grow"><b class="t">'+(e.type==="income"?"🟢 ":"🔴 ")+esc(e.category)+"</b>"+
+      return '<div class="entry"><div class="grow"><b class="t">'+(e.type==="income"?"🔵 ":"🔴 ")+esc(e.category)+"</b>"+
         '<span class="sub">'+(e.type==="income"?L("Income","आय"):L("Cost","खर्च"))+(e.date?" · "+fmtDate(e.date):"")+" · "+esc(seasonLabel(e.season))+(e.note?" · "+esc(e.note):"")+"</span>"+
         '<div class="acts"><button type="button" class="btn ghost small" data-editentry="ledger:'+esc(e.id)+'">✏️ '+L("Edit","बदलें")+"</button>"+
         '<button type="button" class="btn ghost small" data-delentry="ledger:'+esc(e.id)+'">'+L("Delete","डिलीट करें")+"</button></div></div>"+
@@ -3154,7 +3512,7 @@ function csvRows(kind){
     var rep=reportHTML(); if($("reportPreview"))$("reportPreview").innerHTML=rep;
     if($("printArea"))$("printArea").innerHTML='<div class="report">'+rep+"</div>"; };
   ["entrySearch","entryType","entrySeason","entrySort"].forEach(function(id){
-    $(id).addEventListener("input",renderEntries); $(id).addEventListener("change",renderEntries);
+    $(id).addEventListener("input",renderEntriesD); $(id).addEventListener("change",renderEntries);
   });
   $("icsDownload").onclick=function(){
     var items=buildReminders(state,todayStr()).filter(function(r){return r.date;});
@@ -3221,9 +3579,9 @@ function csvRows(kind){
     renderTrack();
     var doc="<!doctype html><html lang=\""+(state.lang==="hi"?"hi":"en")+"\"><head><meta charset=\"utf-8\">"+
       "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Farmer Desk — Season Report</title>"+
-      "<style>body{font-family:system-ui,sans-serif;color:#14231a;max-width:760px;margin:24px auto;padding:0 18px;line-height:1.55}"+
+      "<style>body{font-family:system-ui,sans-serif;color:#0f172a;max-width:760px;margin:24px auto;padding:0 18px;line-height:1.55}"+
       ".kv{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed #bbb}"+
-      ".note{background:#f2f6ee;border:1px solid #cbd8c2;border-radius:10px;padding:10px 13px;margin-top:14px;font-size:.9rem}"+
+      ".note{background:#f1f5f9;border:1px solid #cbd5e1;border-radius:10px;padding:10px 13px;margin-top:14px;font-size:.9rem}"+
       "h3{margin:18px 0 8px}@media print{body{margin:0}}</style></head><body>"+
       reportHTML()+
       "<p style=\"color:#555;font-size:.9rem\">"+L("To print or save as PDF: open this file in your browser → menu → Print.","छापने या PDF सेव करने के लिए: यह फाइल ब्राउज़र में खोलें → मेनू → Print।")+"</p>"+
@@ -3444,7 +3802,7 @@ function wxCondition(code){
 var WX_ADVICE={
  "no-spray-rain":["🚫 Do NOT spray pesticide/fertiliser in next 48 hours — rain chance is high, it will wash off.","🚫 अगले 48 घंटे कीटनाशक/खाद छिड़काव न करें — बारिश संभावना अधिक है, धुल जाएगा।"],
  "harvest-rain":["🌾 Rain coming: if crop is ready, harvest early, thresh and cover grain with tarpaulin.","🌾 बारिश आ रही है: फसल तैयार हो तो जल्दी कटाई करें, मड़ाई कर तिरपाल से ढकें।"],
- "spray-ok":["✅ Spray window looks OK (low rain chance, wind acceptable) — still follow label dose & safety.","✅ छिड़काव समय ठीक लगता है (बारिश संभावना कम, हवा ठीक) — फिर भी लेबल मात्रा व सुरक्षा मानें।"],
+ "spray-ok":["✓ Spray window looks OK (low rain chance, wind acceptable) — still follow label dose & safety.","✓ छिड़काव समय ठीक लगता है (बारिश संभावना कम, हवा ठीक) — फिर भी लेबल मात्रा व सुरक्षा मानें।"],
  "wind":["💨 Strong wind expected — do not spray; drift wastes chemical and harms nearby crops.","💨 तेज हवा अपेक्षित — छिड़काव न करें; बहाव से दवा बर्बाद व पास फसल नुकसान।"],
  "disease":["🦠 Humidity is very high — watch for fungal disease; ask KVK before spraying fungicide.","🦠 नमी बहुत अधिक है — फफूंद रोग देखें; फफूंदनाशक से पहले KVK पूछें।"],
  "heat":["🔥 Heat ahead — irrigate in evening/night, give workers & animals shade and water.","🔥 गर्मी आगे — शाम/रात सिंचाई करें, मज़दूरों व पशुओं को छाया व पानी दें।"],
@@ -3526,7 +3884,7 @@ function renderMandiQuotes(){
       '<div class="field"><label>'+L("Quote (₹/quintal)","भाव (₹/क्विंटल)")+'</label><input type="number" inputmode="decimal" min="0" data-mdprice="'+i+'" placeholder="e.g. 5600" value="'+esc(prevPrices[i]||"")+'" /></div></div>';
   }).join("");
   box.querySelectorAll("[data-mdname],[data-mdprice]").forEach(function(inp){
-    inp.addEventListener("input",calcMandiQuotes);
+    inp.addEventListener("input",calcMandiQuotesD);
   });
   labelize();
   calcMandiQuotes();
@@ -3554,7 +3912,7 @@ function calcMandiQuotes(){
     wrap.style.display="";
     makeChart("mdChart",{type:"bar",data:{labels:rows.map(function(r){return r.name;}),
       datasets:[{label:L("Quote ₹/quintal","भाव ₹/क्विंटल"),data:rows.map(function(r){return r.price;}),
-      backgroundColor:rows.map(function(_,i){return i===0?"#16a34a":"#f59e0b";}),borderRadius:9}]},
+      backgroundColor:rows.map(function(_,i){return i===0?"#4f46e5":"#f59e0b";}),borderRadius:9}]},
       options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:function(v){return "₹"+Number(v).toLocaleString("en-IN");}}}}}});
     if(typeof Chart==="undefined") wrap.style.display="none";
   } else if(wrap) wrap.style.display="none";
@@ -3801,12 +4159,12 @@ $("langEn").onclick = function(){ state.lang="en"; save(); applyLang(); };
 $("langHi").onclick = function(){ state.lang="hi"; save(); applyLang(); };
 
 /* ---------- Wire events ---------- */
-["fairQty","fairRate"].forEach(function(id){ $(id).addEventListener("input", calcFair); });
+["fairQty","fairRate"].forEach(function(id){ $(id).addEventListener("input", calcFairD); });
 $("fairCrop").addEventListener("change", function(){ renderMspCard(); calcFair(); });
 $("addOpt").onclick = function(){ if(optCount<4){ optCount++; renderOptions(true); calcFair(); } };
-["pfAcres","pfQty","pfPrice","pfSeed","pfFert","pfPest","pfLabour","pfMachine","pfIrrig","pfTransport","pfRent","pfInterest","pfOther","pfFamilyDays","pfFamilyWage"].forEach(function(id){ $(id).addEventListener("input", calcProfit); });
+["pfAcres","pfQty","pfPrice","pfSeed","pfFert","pfPest","pfLabour","pfMachine","pfIrrig","pfTransport","pfRent","pfInterest","pfOther","pfFamilyDays","pfFamilyWage"].forEach(function(id){ $(id).addEventListener("input", calcProfitD); });
 $("pfFamilyOn").addEventListener("change", calcProfit);
-["stQty","stPrice","stRent","stMonths","stShrink","stRate","stOther"].forEach(function(id){ $(id).addEventListener("input", calcStore); });
+["stQty","stPrice","stRent","stMonths","stShrink","stRate","stOther"].forEach(function(id){ $(id).addEventListener("input", calcStoreD); });
 ["waName","waVillage","waCrop","waQty","waGrade","waDate","waBasis","waPay"].forEach(function(id){ $(id).addEventListener("input", waMessage); $(id).addEventListener("change", waMessage); });
 $("waCopy").onclick = function(){ copyText($("waMsg").value); };
 $("payAdd").onclick = function(){
@@ -3830,8 +4188,8 @@ $("claimAdd").onclick = function(){
 };
 ["grName","grVillage","grCrop","grProblem"].forEach(function(id){ $(id).addEventListener("input", grievanceMsg); $(id).addEventListener("change", grievanceMsg); });
 $("grCopy").onclick = function(){ copyText($("grMsg").value); };
-["inAcres","dAName","dBName","dAItems","dBItems","dATrans","dBTrans"].forEach(function(id){ $(id).addEventListener("input", calcInput); });
-["crAmt","crMonths","crBankRate","crMlRate"].forEach(function(id){ $(id).addEventListener("input", calcCredit); });
+["inAcres","dAName","dBName","dAItems","dBItems","dATrans","dBTrans"].forEach(function(id){ $(id).addEventListener("input", calcInputD); });
+["crAmt","crMonths","crBankRate","crMlRate"].forEach(function(id){ $(id).addEventListener("input", calcCreditD); });
 $("labAdd").onclick = function(){
   var workers=num("labWorkers"), days=num("labDays"), wage=num("labWage");
   if(!(workers>0)){ markInvalid("labWorkers", L("How many workers? e.g. 6","कितने मज़दूर? जैसे 6")); return; }
@@ -3875,10 +4233,10 @@ $("deleteConfirm").onclick = function(){
 };
 
 /* ---------- Search / mini verdict ---------- */
-$("problemSearch").addEventListener("input", function(){
+$("problemSearch").addEventListener("input", debounce(function(){
   $("searchBar").classList.toggle("has", !!this.value.trim());
   renderHome();
-});
+},120));
 $("searchClear").onclick = function(){
   $("problemSearch").value=""; $("searchBar").classList.remove("has"); renderHome(); $("problemSearch").focus();
 };
@@ -3892,7 +4250,7 @@ $("wxSearch").onclick = searchWeatherPlace;
 $("wxLocate").onclick = locateWeather;
 $("wxPlace").addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); searchWeatherPlace(); } });
 ["mdCrop","mdState","mdDistrict"].forEach(function(id){
-  $(id).addEventListener("input",renderMandiGuide);
+  $(id).addEventListener("input",debounce(renderMandiGuide,120));
   $(id).addEventListener("change",renderMandiGuide);
 });
 $("calcType").addEventListener("change",function(){
@@ -3903,7 +4261,7 @@ $("calcType").addEventListener("change",function(){
   calcAllSmart();
 });
 document.querySelectorAll(".calc-in").forEach(function(inp){
-  inp.addEventListener("input",calcAllSmart);
+  inp.addEventListener("input",calcAllSmartD);
   inp.addEventListener("change",calcAllSmart);
 });
 $("npkCrop").addEventListener("change",function(){ fillNpkDose(); calcAllSmart(); });
@@ -3926,10 +4284,6 @@ $("installNow").onclick = function(){
     $("installModal").classList.remove("open");
   }).catch(function(){});
 };
-window.addEventListener("load",function(){
-  setTimeout(function(){ var sp=$("splash"); if(sp) sp.classList.add("hide"); },180);
-});
-setTimeout(function(){ var sp=$("splash"); if(sp) sp.classList.add("hide"); },950);
 
 /* ---------- Init (starts empty, English default) ---------- */
 applyLang();
@@ -3958,7 +4312,6 @@ var LIBS={
   echarts:{url:"https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js",global:"echarts"},
   leaflet:{url:"https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js",global:"L",css:"https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"},
   fullcalendar:{url:"https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js",global:"FullCalendar"},
-  dayjs:{url:"https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js",global:"dayjs"},
   supabase:{url:"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.js",global:"supabase"},
   turf:{url:"https://cdn.jsdelivr.net/npm/@turf/turf@7.1.0/turf.min.js",global:"turf"}
 };
@@ -3981,7 +4334,6 @@ function loadLib(name){
 function relDay(dateStr){
   if(!dateStr) return "";
   var d=daysBetween(todayStr(),dateStr); if(d==null) return fmtDate(dateStr);
-  if(window.dayjs){ /* Day.js powers relative labels when loaded */ }
   if(d<0) return Math.abs(d)+" "+L("day(s) overdue","दिन बीत गए");
   if(d===0) return L("Today","आज");
   if(d===1) return L("Tomorrow","कल");
@@ -4034,6 +4386,7 @@ function kpiHTML(){
   }).join("")+"</div>";
 }
 function cashflowData(){
+  if(window.__cashflowCache) return window.__cashflowCache;
   var by={};
   state.ledger.forEach(function(e){
     var m=(e.date||"").slice(0,7); if(!/^\d{4}-\d{2}$/.test(m)) return;
@@ -4041,7 +4394,8 @@ function cashflowData(){
     if(e.type==="income") by[m].income+=e.amount||0; else by[m].cost+=e.amount||0;
   });
   var months=Object.keys(by).sort().slice(-8);
-  return {months:months,income:months.map(function(m){return by[m].income;}),cost:months.map(function(m){return by[m].cost;})};
+  window.__cashflowCache={months:months,income:months.map(function(m){return by[m].income;}),cost:months.map(function(m){return by[m].cost;})};
+  return window.__cashflowCache;
 }
 var echartInst=null;
 function renderCashflow(elId){
@@ -4053,20 +4407,30 @@ function renderCashflow(elId){
     el.className=""; return;
   }
   el.className="echart";
+  if("IntersectionObserver" in window && !el.dataset.chartSeen){
+    var rect=el.getBoundingClientRect();
+    if(rect.bottom<-240||rect.top>window.innerHeight+240){
+      var io=new IntersectionObserver(function(entries){
+        if(entries.some(function(e){return e.isIntersecting;})){ io.disconnect(); el.dataset.chartSeen="1"; renderCashflow(elId); }
+      },{rootMargin:"240px"});
+      io.observe(el); return;
+    }
+  }
   loadLib("echarts").then(function(echarts){
     if(!document.body.contains(el)) return;
     if(echartInst) echartInst.dispose();
     echartInst=echarts.init(el);
     echartInst.setOption({
+      animation:window.innerWidth>820,
       tooltip:{trigger:"axis",valueFormatter:function(v){return inr(v);}},
       legend:{data:[L("Income","आय"),L("Cost","खर्च")]},
       grid:{left:8,right:14,top:42,bottom:4,containLabel:true},
       xAxis:{type:"category",data:d.months},
       yAxis:{type:"value",axisLabel:{formatter:function(v){return "₹"+(v>=1000?Math.round(v/100)/10+"k":v);}}},
       series:[
-        {name:L("Income","आय"),type:"bar",data:d.income,itemStyle:{color:"#16a34a",borderRadius:[6,6,0,0]}},
+        {name:L("Income","आय"),type:"bar",data:d.income,itemStyle:{color:"#4f46e5",borderRadius:[6,6,0,0]}},
         {name:L("Cost","खर्च"),type:"bar",data:d.cost,itemStyle:{color:"#d97706",borderRadius:[6,6,0,0]}},
-        {name:L("Net","शुद्ध"),type:"line",smooth:true,data:d.months.map(function(m,i){return d.income[i]-d.cost[i];}),itemStyle:{color:"#1d4ed8"}}
+        {name:L("Net","शुद्ध"),type:"line",smooth:true,data:d.months.map(function(m,i){return d.income[i]-d.cost[i];}),itemStyle:{color:"#0369a1"}}
       ]
     });
   }).catch(function(){
@@ -4117,7 +4481,7 @@ function renderDashHome(){
             (s.done?"":'<button type="button" class="btn ghost small" data-saas-go="'+s.act+'" data-saas-tab="'+(s.tab||"")+'">'+L("Do it","करें")+"</button>")+"</li>";
         }).join("")+"</ul></div>"+
       '<div class="dash-card"><h3>'+L("Quick actions","त्वरित कार्य")+'</h3><div class="quick">'+
-        [["pipeline","🌱 "+L("Season pipeline","मौसम पाइपलाइन")],["buyers","🤝 "+L("Buyer CRM","खरीदार CRM")],
+        [["pipeline","◆ "+L("Season pipeline","मौसम पाइपलाइन")],["buyers","🤝 "+L("Buyer CRM","खरीदार CRM")],
          ["calendar","📅 "+L("Calendar & map","कैलेंडर व नक्शा")],["reports","📊 "+L("Reports & data","रिपोर्ट व डेटा")]]
         .map(function(q){return '<button type="button" data-saas-open="'+q[0]+'">'+q[1]+"</button>";}).join("")+
       "</div></div>"+
@@ -4162,7 +4526,7 @@ function renderSaas(){
     }).join("")+"</div>"+
     '<div id="saasPane"></div>';
   root.querySelectorAll("[data-saas-tabbtn]").forEach(function(b){
-    b.onclick=function(){ saasTab=b.getAttribute("data-saas-tabbtn"); renderSaas(); };
+    b.onclick=function(){ saasTab=b.getAttribute("data-saas-tabbtn"); renderSaas(); scrollMobilePane($("saasPane")); };
   });
   ({dash:saasDash,pipeline:saasPipeline,buyers:saasBuyers,calendar:saasCalendar,reports:saasReports,cloud:saasCloud}[saasTab]||saasDash)();
   labelize();
@@ -4211,9 +4575,9 @@ function saasPipeline(){
           return '<div class="kcard" draggable="true" data-kcard="'+esc(s.id)+'"><b>'+esc(s.crop||"—")+'</b><span class="sub">'+
             esc(seasonLabel(s.season))+(s.acres?" · "+s.acres+" "+L("acre","एकड़"):"")+(s.due?"<br/>📅 "+esc(fmtDate(s.due))+" · "+esc(relDay(s.due)):"")+
             (s.note?"<br/>"+esc(s.note):"")+'</span><div class="pbar"><i style="width:'+Math.round(((s.stage||0)+1)/STAGES.length*100)+'%"></i></div>'+
-            '<div class="moves"><button type="button" data-kmove="-1" data-kid="'+esc(s.id)+'" '+(i===0?"disabled":"")+' aria-label="Back">◀</button>'+
+            '<div class="moves"><button type="button" data-kmove="-1" data-kid="'+esc(s.id)+'" '+(i===0?"disabled":"")+' aria-label="'+L("Move back","पीछे करें")+'">◀ '+L("Back","पीछे")+'</button>'+
             '<button type="button" data-kdel="'+esc(s.id)+'" aria-label="'+L("Delete","डिलीट")+'">🗑</button>'+
-            '<button type="button" data-kmove="1" data-kid="'+esc(s.id)+'" '+(i===STAGES.length-1?"disabled":"")+' aria-label="Next">▶</button></div></div>';
+            '<button type="button" data-kmove="1" data-kid="'+esc(s.id)+'" '+(i===STAGES.length-1?"disabled":"")+' aria-label="'+L("Move next","आगे करें")+'">'+L("Next","आगे")+' ▶</button></div></div>';
         }).join(""):'<div class="empty" style="padding:14px 8px">'+L("Empty","खाली")+"</div>")+
       "</div>";
     }).join("")+"</div>";
@@ -4264,6 +4628,7 @@ function buyerStats(name){
 function saasBuyers(){
   var pane=$("saasPane");
   var sorted=state.buyers.slice().sort(function(a,b){return (b.quote||0)-(a.quote||0);});
+  var buyerLimit=window.__buyerLimit||60;
   pane.innerHTML=
     '<div class="card"><h3>'+L("Add buyer / quote","खरीदार / भाव जोड़ें")+"</h3>"+
     '<div class="frow">'+
@@ -4275,7 +4640,7 @@ function saasBuyers(){
     '<div class="field"><label>'+L("Quantity they want (quintal)","चाही गई मात्रा (क्विंटल)")+'</label><input id="byQty" type="number" inputmode="decimal" min="0"></div></div>'+
     '<div class="field"><label>'+L("Note — payment days, commission, quality…","नोट — पेमेंट दिन, कमीशन, गुणवत्ता…")+'</label><input id="byNote" type="text"></div>'+
     '<button type="button" class="btn" id="byAdd">'+L("+ Save buyer","+ खरीदार सेव करें")+"</button></div>"+
-    (sorted.length?'<div class="crm-grid">'+sorted.map(function(b,i){
+    (sorted.length?'<div class="crm-grid">'+sorted.slice(0,buyerLimit).map(function(b,i){
       var st=buyerStats(b.name);
       var phone=(b.phone||"").replace(/\D/g,"");
       return '<div class="buyer"><h4>'+esc(b.name)+(i===0&&b.quote?' <span class="badge">'+L("Best quote","सबसे अच्छा भाव")+"</span>":"")+"</h4>"+
@@ -4288,7 +4653,8 @@ function saasBuyers(){
         (phone.length>=10?'<a class="btn small amber" target="_blank" rel="noopener" href="https://wa.me/'+(phone.length===10?"91"+phone:phone)+'?text='+encodeURIComponent(L("Namaste, regarding "+(b.crop||"crop")+" sale — your quote was ₹"+(b.quote||"")+"/quintal. Please confirm final rate and payment day.","नमस्ते, "+(b.crop||"फसल")+" बिक्री बारे — आपका भाव ₹"+(b.quote||"")+"/क्विंटल था। कृपया अंतिम भाव व पेमेंट दिन बताएँ।"))+'">WhatsApp</a>':"")+
         '<button type="button" class="btn ghost small" data-byfair="'+esc(b.id)+'">'+L("Check net price →","शुद्ध भाव जाँचें →")+"</button>"+
         '<button type="button" class="btn danger small" data-bydel="'+esc(b.id)+'">🗑</button></div></div>';
-    }).join("")+"</div>"
+    }).join("")+"</div>"+
+    (sorted.length>buyerLimit?'<button type="button" class="btn ghost" id="buyerMore" style="width:100%;margin-top:12px">'+L("Show more buyers","और खरीदार दिखाएँ")+" ("+(sorted.length-buyerLimit)+" "+L("more","और")+')</button>':"")
     :'<div class="card">'+emptyBox("No buyers yet. Save every quote you get — mandi, trader, FPO — then compare truly in Fair Price Desk.","अभी खरीदार नहीं। मिला हर भाव सेव करें — मंडी, व्यापारी, FPO — फिर सही भाव डेस्क में सच तुलना करें।")+"</div>");
   $("byAdd").onclick=function(){
     var name=val("byName").trim();
@@ -4298,6 +4664,8 @@ function saasBuyers(){
     logActivity("Buyer saved: "+name+(num("byQuote")?" @ "+inr(num("byQuote"))+"/q":""),"खरीदार सेव: "+name+(num("byQuote")?" @ "+inr(num("byQuote"))+"/क्विंटल":""));
     save(); renderSaas(); toast(L("Buyer saved ✓","खरीदार सेव ✓"));
   };
+  var buyerMore=$("buyerMore");
+  if(buyerMore) buyerMore.onclick=function(){ window.__buyerLimit=buyerLimit+60; renderSaas(); };
   pane.querySelectorAll("[data-bydel]").forEach(function(b){
     b.onclick=function(){
       var id=b.getAttribute("data-bydel");
@@ -4326,13 +4694,13 @@ function calendarEvents(){
   ensureSaas();
   var ev=[];
   buildReminders(state,todayStr()).filter(function(r){return r.date;}).forEach(function(r){
-    ev.push({title:kindLabel(r.kind)+": "+r.title,start:r.date,color:r.daysLeft<0?"#b91c1c":"#166534"});
+    ev.push({title:kindLabel(r.kind)+": "+r.title,start:r.date,color:r.daysLeft<0?"#b91c1c":"#3730a3"});
   });
   state.tasks.filter(function(t){return t.due;}).forEach(function(t){
     ev.push({title:"✓ "+t.text,start:t.due,color:t.done?"#6b7280":"#b45309"});
   });
   state.seasons.filter(function(s){return s.due;}).forEach(function(s){
-    ev.push({title:"🌱 "+s.crop+" · "+stageLabel(s.stage),start:s.due,color:"#1d4ed8"});
+    ev.push({title:"◆ "+s.crop+" · "+stageLabel(s.stage),start:s.due,color:"#0369a1"});
   });
   return ev;
 }
@@ -4421,7 +4789,6 @@ function renderDocs(){
 var fullCalInst=null;
 function initCalendar(){
   var el=$("fullCal"); if(!el) return;
-  loadLib("dayjs").catch(function(){});
   loadLib("fullcalendar").then(function(FC){
     if(!document.body.contains(el)) return;
     if(fullCalInst) fullCalInst.destroy();
@@ -4462,7 +4829,7 @@ function initMap(refresh){
     if(c.okF) leafletMarkers.push(Lf.marker(c.farm).addTo(leafletMap).bindPopup(L("Farm","खेत")));
     if(c.okM) leafletMarkers.push(Lf.marker(c.mandi).addTo(leafletMap).bindPopup(L("Mandi","मंडी")));
     if(c.okF&&c.okM){
-      Lf.polyline([c.farm,c.mandi],{color:"#166534",weight:3,dashArray:"6 6"}).addTo(leafletMap);
+      Lf.polyline([c.farm,c.mandi],{color:"#3730a3",weight:3,dashArray:"6 6"}).addTo(leafletMap);
       leafletMap.fitBounds([c.farm,c.mandi],{padding:[36,36]});
     }
     leafletMap.on("click",function(e){
@@ -4750,13 +5117,12 @@ var SUPABASE_SQL=[
 "  for update using (auth.uid() = user_id) with check (auth.uid() = user_id);"
 ].join("\n");
 var CREDITS_USED=[
+  ["Bootstrap 5.3.3","twbs/bootstrap","175,216","MIT","Mobile-first responsive grid, All-desks offcanvas sheet, FAQ accordion, toasts, alerts, badges, progress bars & form controls — themed navy/indigo/amber, built-in fallback if CDN blocked"],
   ["Supabase (platform) + supabase-js","supabase/supabase · supabase/supabase-js","116,133 · 4,645","Apache-2.0 · MIT","Cloud auth (email link), database & phone sync — only with your own project keys"],
   ["Apache ECharts","apache/echarts","67,979","Apache-2.0","Dashboard cashflow chart (income vs cost vs net)"],
-  ["Chart.js","chartjs/Chart.js","67,867","MIT","Weather & ledger charts"],
-  ["Day.js","iamkun/dayjs","48,617","MIT","Date handling for calendar / due labels"],
+  ["Chart.js","chartjs/Chart.js","67,867","MIT","Weather & ledger charts (lazy-loaded only when a chart is on screen)"],
   ["Leaflet + OpenStreetMap","Leaflet/Leaflet","46,084","BSD-2-Clause (tiles © OSM, ODbL)","Farm → mandi map pins"],
   ["SheetJS","SheetJS/sheetjs","36,337","Apache-2.0","Excel workbook export"],
-  ["GSAP","greensock/GSAP","32,473","GSAP standard license","Premium motion"],
   ["jsPDF","parallax/jsPDF","31,317","MIT","PDF season report"],
   ["FullCalendar","fullcalendar/fullcalendar","20,842","MIT","Farm calendar (payments, claims, tasks, seasons)"],
   ["Fuse.js","krisk/Fuse","20,555","Apache-2.0","Global search & command palette (Ctrl+K)"],
@@ -4780,10 +5146,13 @@ function creditsHTML(){
       return "<tr><td><b>"+esc(c[0])+"</b><br/><span style='color:var(--muted)'>github.com/"+esc(c[1])+"</span></td><td>★ "+esc(c[2])+"</td><td>"+esc(c[3])+"</td><td>"+esc(c[4])+"</td></tr>";
     }).join("");
   }
-  return '<div class="card" id="creditsCard"><h3>'+L("Open-source stack — repos that power this desk","ओपन-सोर्स स्टैक — इस डेस्क को चलाने वाले रिपो")+"</h3>"+
-    '<p style="color:var(--muted);margin-top:0">'+L("Stars & licenses verified on GitHub, 18 Dec 2026. “Used” = library/API actually runs in this page (lazy-loaded, with fallback). “Inspired-by” = idea/model learned, no code copied — GPL projects are never copied into this product.",
-      "स्टार व लाइसेंस GitHub पर 18 दिसंबर 2026 को जाँचे गए। “Used” = लाइब्रेरी/API सच में इस पेज में चलती है (आवश्यकता पर लोड, फॉलबैक सहित)। “Inspired-by” = विचार/मॉडल सीखा, कोड कॉपी नहीं — GPL प्रोजेक्ट इस उत्पाद में कभी कॉपी नहीं होते।")+"</p>"+
-    "<h4>"+L("✅ Used in Farmer Desk","✅ Farmer Desk में उपयोग")+'</h4><table class="credits"><thead><tr><th>'+L("Repo","रिपो")+"</th><th>★</th><th>"+L("License","लाइसेंस")+"</th><th>"+L("What it powers","क्या चलाता है")+"</th></tr></thead><tbody>"+rows(CREDITS_USED)+"</tbody></table>"+
+  return '<div class="card" id="creditsCard"><div class="row g-3 align-items-start"><div class="col-12 col-lg-8"><h3>'+L("Open-source stack — repos that power this desk","ओपन-सोर्स स्टैक — इस डेस्क को चलाने वाले रिपो")+"</h3>"+
+    '<p style="color:var(--muted);margin:8px 0 0">'+L("Stars & licenses verified on GitHub, 18 Dec 2026. “Used” = library/API actually runs in this page (lazy-loaded, with fallback). “Inspired-by” = idea/model learned, no code copied — GPL projects are never copied into this product.",
+      "स्टार व लाइसेंस GitHub पर 18 दिसंबर 2026 को जाँचे गए। “Used” = लाइब्रेरी/API सच में इस पेज में चलती है (आवश्यकता पर लोड, फॉलबैक सहित)। “Inspired-by” = विचार/मॉडल सीखा, कोड कॉपी नहीं — GPL प्रोजेक्ट इस उत्पाद में कभी कॉपी नहीं होते।")+"</p></div>"+
+    '<div class="col-12 col-lg-4"><div class="alert alert-primary mb-0" role="status"><div class="d-flex flex-wrap align-items-center gap-2"><b>Bootstrap 5.3.3</b><span class="badge rounded-pill" id="bsStatus">twbs/bootstrap · ★ 175,216 · MIT</span></div>'+
+    '<div style="margin-top:8px">'+L("Mobile All-desks sheet, FAQ accordion, toasts, alerts, badges, progress bars and form controls — themed navy / indigo / amber. If the CDN is blocked, the built-in sheet, FAQ and toast still work.",
+      "मोबाइल All-desks शीट, FAQ accordion, toast, alert, badge, progress bar व form control — navy / indigo / amber थीम। CDN बंद हो तो built-in शीट, FAQ व toast फिर भी काम करेंगे।")+"</div></div></div></div>"+
+    "<h4>"+L("✓ Used in Farmer Desk","✓ Farmer Desk में उपयोग")+'</h4><table class="credits"><thead><tr><th>'+L("Repo","रिपो")+"</th><th>★</th><th>"+L("License","लाइसेंस")+"</th><th>"+L("What it powers","क्या चलाता है")+"</th></tr></thead><tbody>"+rows(CREDITS_USED)+"</tbody></table>"+
     "<h4 style='margin-top:20px'>"+L("💡 Inspired-by (potential-first, any star count)","💡 प्रेरित (क्षमता पहले, स्टार कोई भी)")+'</h4><table class="credits"><thead><tr><th>'+L("Repo","रिपो")+"</th><th>★</th><th>"+L("License","लाइसेंस")+"</th><th>"+L("What we learned","क्या सीखा")+"</th></tr></thead><tbody>"+rows(CREDITS_IDEAS)+"</tbody></table></div>";
 }
 var dexieStatus="", cloudUser=null, supabaseClient=null;
@@ -5044,7 +5413,7 @@ function paletteItems(){
     items.push({title:"🤝 "+b.name,sub:(b.quote?inr(b.quote)+"/q · ":"")+(b.crop||""),kind:L("Buyer","खरीदार"),keys:b.name+" "+(b.crop||"")+" "+(b.village||""),act:function(){openSaas("buyers");}});
   });
   state.seasons.forEach(function(s){
-    items.push({title:"🌱 "+s.crop,sub:stageLabel(s.stage)+" · "+seasonLabel(s.season),kind:L("Season","मौसम"),keys:s.crop,act:function(){openSaas("pipeline");}});
+    items.push({title:"◆ "+s.crop,sub:stageLabel(s.stage)+" · "+seasonLabel(s.season),kind:L("Season","मौसम"),keys:s.crop,act:function(){openSaas("pipeline");}});
   });
   state.tasks.forEach(function(t){
     items.push({title:"✓ "+t.text,sub:t.due?fmtDate(t.due):"",kind:L("Task","काम"),keys:t.text,act:function(){openSaas("calendar");}});
@@ -5112,24 +5481,26 @@ function openNotifs(){
   modal.classList.add("open");
 }
 /* ----- Dexie / IndexedDB data engine ----- */
-var dexieDb=null, dexieTimer=null;
+var dexieDb=null, dexieTimer=null, dexieStarted=false;
 function dexieWrite(){
-  if(!dexieDb) return;
+  if(!dexieDb){ if(!dexieStarted && countEntries(state)>0) startDexie(); return; }
   clearTimeout(dexieTimer);
   dexieTimer=setTimeout(function(){
     try{ dexieDb.kv.put({key:"db",value:JSON.parse(JSON.stringify(DB)),savedAt:Date.now()}).catch(function(){}); }catch(e){}
   },350);
 }
-function initDexie(){
-  if(!window.indexedDB){ dexieStatus=L("localStorage (IndexedDB unavailable)","localStorage (IndexedDB उपलब्ध नहीं)"); return; }
+function startDexie(){
+  if(dexieStarted||!window.indexedDB) return;
+  dexieStarted=true;
   loadLib("dexie").then(function(Dexie){
     dexieDb=new Dexie("farmerDeskDb");
     dexieDb.version(1).stores({kv:"key"});
     return dexieDb.kv.get("db");
   }).then(function(row){
     dexieStatus=L("IndexedDB (Dexie) + localStorage backup","IndexedDB (Dexie) + localStorage बैकअप");
+    try{ localStorage.setItem("farmerDeskDexie","1"); }catch(e){}
     var localEmpty=DB.profiles.length===1&&DB.profiles[0].name==="Farmer"&&countEntries(DB.profiles[0].data)===0;
-    if(row&&row.value&&localEmpty){
+    if(row&&row.value&&localEmpty&&!window.__dexieNoRestore){
       var v=validateBackup(row.value);
       if(v.ok&&v.db.profiles.reduce(function(s,p){return s+countEntries(p.data);},0)>0){
         DB=v.db; syncState(); ensureSaas();
@@ -5143,6 +5514,23 @@ function initDexie(){
   }).catch(function(){
     dexieStatus=L("localStorage (IndexedDB blocked — backup file still works)","localStorage (IndexedDB ब्लॉक — बैकअप फाइल फिर भी काम करेगी)");
   });
+}
+function initDexie(){
+  if(!window.indexedDB){ dexieStatus=L("localStorage (IndexedDB unavailable)","localStorage (IndexedDB उपलब्ध नहीं)"); return; }
+  var known=false;
+  try{ known=localStorage.getItem("farmerDeskDexie")==="1"; }catch(e){}
+  if(known){ startDexie(); return; }
+  if(indexedDB.databases){
+    indexedDB.databases().then(function(list){
+      if(list.some(function(d){return d.name==="farmerDeskDb";})) startDexie();
+      else if(countEntries(state)>0) scheduleDexie();
+    }).catch(function(){ if(countEntries(state)>0) scheduleDexie(); });
+  }else if(countEntries(state)>0) scheduleDexie();
+}
+function scheduleDexie(){
+  var run=function(){ startDexie(); };
+  if("requestIdleCallback" in window) requestIdleCallback(run,{timeout:4000});
+  else setTimeout(run,2500);
 }
 /* ----- Inject shell + wrap core functions ----- */
 (function initSaas(){
@@ -5182,12 +5570,55 @@ function initDexie(){
   nm.innerHTML='<div class="box" style="max-width:520px"><h3 id="notifTitle"></h3><div class="notif-list" id="notifList" style="margin-top:12px"></div>'+
     '<div class="row"><button type="button" class="btn ghost" id="notifClose"></button></div></div>';
   document.body.appendChild(nm);
+  /* mobile sidebar: all desks + workspace in a thumb-zone bottom sheet */
+  var sheet=document.createElement("div"); sheet.className="more-sheet"; sheet.id="moreSheet";
+  sheet.setAttribute("role","dialog"); sheet.setAttribute("aria-modal","true");
+  document.body.appendChild(sheet);
+  function closeMoreSheet(){
+    sheet.classList.remove("open");
+    document.body.classList.remove("sheet-open");
+  }
+  function renderMoreSheet(){
+    var tabIcons={dash:ICONS.saas,pipeline:ICONS.track,buyers:ICONS.labour,calendar:ICONS.land,reports:ICONS.credit,cloud:ICONS.online};
+    sheet.setAttribute("aria-label",L("All desks","सभी डेस्क"));
+    sheet.innerHTML='<div class="more-box"><div class="more-handle" aria-hidden="true"></div>'+
+      '<div class="more-head"><h2>'+L("All desks","सभी डेस्क")+'</h2><button type="button" class="more-close" id="moreClose" aria-label="'+L("Close","बंद करें")+'">✕</button></div>'+
+      '<div class="more-ws"><label for="moreWs">'+L("Workspace (farmer / FPO)","Workspace (किसान / FPO)")+'</label><select id="moreWs">'+
+      DB.profiles.map(function(p){return '<option value="'+esc(p.id)+'"'+(p.id===DB.activeProfileId?" selected":"")+">"+esc(profileDisplayName(p))+(p.village?" · "+esc(p.village):"")+"</option>";}).join("")+
+      '</select></div>'+
+      '<div class="more-sec">'+L("SaaS Workspace","SaaS Workspace")+'</div><div class="more-grid">'+
+      SAAS_TABS.map(function(t){
+        var on=currentModule==="saas"&&saasTab===t[0];
+        return '<button type="button" class="'+(on?"on":"")+'" data-more-saas="'+t[0]+'">'+(tabIcons[t[0]]||ICONS.saas)+"<span>"+L(t[1],t[2])+"</span></button>";
+      }).join("")+'</div>'+
+      '<div class="more-sec">'+L("Farmer desks","किसान डेस्क")+'</div><div class="more-grid">'+
+      PROBLEMS.filter(function(p){return p.id!=="saas";}).map(function(p){
+        var label=L(p.en,p.hi).split(" — ")[0];
+        return '<button type="button" class="'+(currentModule===p.id?"on":"")+'" data-more-open="'+p.id+'">'+(ICONS[p.icon]||ICONS.online)+"<span>"+esc(label)+"</span></button>";
+      }).join("")+'</div>'+
+      '<div class="more-plan"><b>'+L("Free plan active","मुफ़्त प्लान चालू")+'</b><span>'+L("Pro coming soon · payment inactive","Pro जल्द · पेमेंट बंद")+"</span></div></div>";
+    $("moreClose").onclick=closeMoreSheet;
+    var ws=$("moreWs"); if(ws) ws.onchange=function(){ switchProfile(ws.value); };
+    sheet.querySelectorAll("[data-more-open]").forEach(function(b){
+      b.onclick=function(){ closeMoreSheet(); openModule(b.getAttribute("data-more-open")); };
+    });
+    sheet.querySelectorAll("[data-more-saas]").forEach(function(b){
+      b.onclick=function(){ closeMoreSheet(); openSaas(b.getAttribute("data-more-saas")); };
+    });
+  }
+  function openMoreSheet(){
+    renderMoreSheet();
+    sheet.classList.add("open");
+    document.body.classList.add("sheet-open");
+    var close=$("moreClose"); if(close) close.focus({preventScroll:true});
+  }
+  sheet.addEventListener("click",function(e){ if(e.target===sheet) closeMoreSheet(); });
   $("paletteBtn").onclick=openPalette;
   $("bellBtn").onclick=openNotifs;
   $("notifClose").onclick=function(){ nm.classList.remove("open"); };
   nm.addEventListener("click",function(e){ if(e.target===nm) nm.classList.remove("open"); });
   pal.addEventListener("click",function(e){ if(e.target===pal) closePalette(); });
-  $("paletteInput").addEventListener("input",function(){ renderPalette(this.value); });
+  $("paletteInput").addEventListener("input",debounce(function(){ renderPalette(this.value); },100));
   $("paletteInput").addEventListener("keydown",function(e){
     if(e.key==="ArrowDown"){ e.preventDefault(); paletteSel=Math.min(paletteCurrent.length-1,paletteSel+1); }
     else if(e.key==="ArrowUp"){ e.preventDefault(); paletteSel=Math.max(0,paletteSel-1); }
@@ -5197,7 +5628,7 @@ function initDexie(){
   });
   document.addEventListener("keydown",function(e){
     if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==="k"){ e.preventDefault(); openPalette(); }
-    if(e.key==="Escape"){ closePalette(); nm.classList.remove("open"); }
+    if(e.key==="Escape"){ closePalette(); nm.classList.remove("open"); closeMoreSheet(); }
   });
   document.addEventListener("click",function(e){
     var id=e.target&&e.target.id;
@@ -5205,7 +5636,9 @@ function initDexie(){
     if(id==="deleteConfirm"){
       saasSettings.supabaseUrl=""; saasSettings.supabaseKey=""; saasSettings.agmarkKey=""; saasSettings.queue=[]; saasSettings.lastSync="";
       saveSettings();
+      window.__dexieNoRestore=true;
       if(dexieDb){ try{ dexieDb.kv.clear().catch(function(){}); }catch(err){} }
+      else { try{ if(localStorage.getItem("farmerDeskDexie")==="1") startDexie(); }catch(err){} }
     }
   });
   window.addEventListener("online",function(){
@@ -5218,19 +5651,21 @@ function initDexie(){
   /* wraps */
   var _save=save;
   save=function(){
-    _save(); ensureSaas(); dexieWrite();
+    _save(); ensureSaas(); window.__cashflowCache=null; dexieWrite();
     if(cloudConfigured()&&!navigator.onLine){ saasSettings.queue=[{type:"push",at:Date.now()}]; saveSettings(); }
     updateBell();
   };
   var _openModule=openModule;
   openModule=function(id){
+    closeMoreSheet();
     _openModule(id);
     var back=$("saasBack"); if(back) back.textContent=L("← All problems","← सभी समस्याएँ");
     if(id==="saas") renderSaas();
     renderSidebar();
+    renderMoreSheet();
   };
   var _goHome=goHome;
-  goHome=function(){ _goHome(); renderSidebar(); };
+  goHome=function(){ closeMoreSheet(); _goHome(); renderSidebar(); renderMoreSheet(); };
   var _renderHome=renderHome;
   renderHome=function(){ _renderHome(); renderDashHome(); };
   var _applyLang=applyLang;
@@ -5241,6 +5676,7 @@ function initDexie(){
     var back=$("saasBack"); if(back) back.textContent=L("← All problems","← सभी समस्याएँ");
     renderSidebar();
     if(currentModule==="saas") renderSaas();
+    renderMoreSheet();
     updateBell();
   };
   renderBottomNav=function(){
@@ -5250,30 +5686,226 @@ function initDexie(){
       ["home",L("Home","होम"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 11 12 4l8 7M6 9.5V20h12V9.5"/></svg>'],
       ["fair",L("Price","भाव"),ICONS.fair],
       ["saas",L("Workspace","Workspace"),ICONS.saas],
-      ["online",L("Online","ऑनलाइन"),ICONS.online],
-      ["track",L("Tracking","ट्रैकिंग"),ICONS.track]
+      ["track",L("Tracking","ट्रैकिंग"),ICONS.track],
+      ["more",L("All desks","सभी डेस्क"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>']
     ];
     nav.innerHTML=items.map(function(it){
-      var on=(it[0]==="home"&&!currentModule)||it[0]===currentModule;
-      return '<button type="button" class="'+(on?"on":"")+'" data-nav="'+it[0]+'">'+it[2]+"<span>"+it[1]+"</span></button>";
+      var on=(it[0]==="home"&&!currentModule)||it[0]===currentModule||
+        (it[0]==="more"&&currentModule&&["fair","saas","track"].indexOf(currentModule)<0);
+      return '<button type="button" class="'+(on?"on":"")+'" data-nav="'+it[0]+'"'+(it[0]==="more"?' aria-haspopup="dialog"':"")+">"+it[2]+"<span>"+it[1]+"</span></button>";
     }).join("");
     nav.querySelectorAll("[data-nav]").forEach(function(b){
       b.onclick=function(){
         var id=b.getAttribute("data-nav");
         if(id==="home") goHome();
         else if(id==="saas") openSaas(saasTab);
+        else if(id==="more") openMoreSheet();
         else openModule(id);
       };
     });
   };
-  loadLib("dayjs").catch(function(){});
+  /* phone rotation / browser chrome resize: keep charts, calendar and map fitted */
+  var resizeTimer=null;
+  window.addEventListener("resize",function(){
+    clearTimeout(resizeTimer);
+    resizeTimer=setTimeout(function(){
+      if(window.innerWidth>820) closeMoreSheet();
+      try{ if(echartInst) echartInst.resize(); }catch(e){}
+      try{ Object.keys(chartRegistry).forEach(function(k){ if(chartRegistry[k]) chartRegistry[k].resize(); }); }catch(e){}
+      try{ if(fullCalInst) fullCalInst.updateSize(); }catch(e){}
+      try{ if(leafletMap) leafletMap.invalidateSize(); }catch(e){}
+    },180);
+  });
+  document.addEventListener("focusin",function(e){
+    if(window.innerWidth>820||!/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+    setTimeout(function(){
+      try{ e.target.scrollIntoView({block:"center",behavior:"smooth"}); }catch(err){}
+    },260);
+  });
   initDexie();
   applyLang();
   renderBottomNav();
   renderSidebar();
+  renderMoreSheet();
   updateBell();
 })();
 
+</script>
+
+<script>
+/* ===== Bootstrap 5.3.3 layer (twbs/bootstrap ★175,216 MIT) =====
+   CSS is in <head> (themed above). JS bundle lazy-loads after first paint with SRI;
+   if the CDN is blocked, the built-in All-desks sheet, native FAQ <details> and
+   custom toast keep working — nothing here is required for core desks/data. */
+(function(){
+  var bsState="loading"; /* loading | active | failed */
+  function $(id){return document.getElementById(id);}
+  function add(el,cls){cls.split(" ").forEach(function(c){if(c&&!el.classList.contains(c))el.classList.add(c);});}
+  function each(sel,fn){document.querySelectorAll(sel).forEach(fn);}
+
+  function convertFaq(){
+    if(!window.bootstrap||!bootstrap.Collapse) return;
+    var faq=$("faq"); if(!faq) return;
+    var items=faq.querySelectorAll(":scope > details");
+    if(!items.length) return;
+    var acc=document.createElement("div");
+    acc.className="accordion faq-accordion"; acc.id="faqAccordion";
+    items.forEach(function(d,i){
+      var q=d.querySelector("summary"), a=d.querySelector("p");
+      var item=document.createElement("div"); item.className="accordion-item";
+      var head=document.createElement("h3"); head.className="accordion-header";
+      var btn=document.createElement("button");
+      btn.type="button"; btn.className="accordion-button collapsed";
+      btn.setAttribute("data-bs-toggle","collapse");
+      btn.setAttribute("data-bs-target","#faqCollapse"+i);
+      btn.setAttribute("aria-expanded","false");
+      btn.setAttribute("aria-controls","faqCollapse"+i);
+      btn.textContent=q?q.textContent:"";
+      head.appendChild(btn);
+      var panel=document.createElement("div");
+      panel.id="faqCollapse"+i; panel.className="accordion-collapse collapse";
+      panel.setAttribute("data-bs-parent","#faqAccordion");
+      var body=document.createElement("div"); body.className="accordion-body";
+      body.textContent=a?a.textContent:"";
+      panel.appendChild(body);
+      item.appendChild(head); item.appendChild(panel); acc.appendChild(item);
+    });
+    faq.innerHTML=""; faq.appendChild(acc);
+  }
+
+  function enhance(){
+    each(".field input:not([type=checkbox]):not([type=radio]):not([type=file]):not(.form-control)",function(el){add(el,"form-control");});
+    each(".field select:not(.form-select),.profilebar select:not(.form-select),.more-ws select:not(.form-select)",function(el){add(el,"form-select");});
+    each(".field textarea:not(.form-control),textarea.sqlbox:not(.form-control)",function(el){add(el,"form-control");});
+    each(".check input[type=checkbox]:not(.form-check-input),.toggle-row input[type=checkbox]:not(.form-check-input)",function(el){add(el,"form-check-input");});
+    each(".badge:not(.rounded-pill)",function(el){add(el,"rounded-pill");});
+    each(".warn:not(.alert)",function(el){add(el,"alert alert-danger");el.setAttribute("role","alert");});
+    each(".okbox:not(.alert)",function(el){add(el,"alert alert-primary");el.setAttribute("role","status");});
+    each(".netbanner:not(.alert)",function(el){add(el,"alert alert-warning");});
+    each(".verdict:not(.alert)",function(el){
+      add(el,"alert "+(el.classList.contains("bad")?"alert-danger":el.classList.contains("warnv")?"alert-warning":"alert-primary"));
+      el.setAttribute("role","status");
+    });
+    each(".progress,.bar,.pbar",function(el){
+      if(!el.classList.contains("progress")) add(el,"progress");
+      el.setAttribute("role","progressbar");
+      el.setAttribute("aria-valuemin","0"); el.setAttribute("aria-valuemax","100");
+      var bar=el.querySelector("i");
+      if(bar){
+        add(bar,"progress-bar");
+        var pct=parseFloat(bar.style.width);
+        if(isFinite(pct)) el.setAttribute("aria-valuenow",String(Math.round(pct)));
+      }
+    });
+    var st=$("bsStatus");
+    if(st&&bsState!=="loading"){
+      var txt="twbs/bootstrap · ★ 175,216 · MIT · "+(bsState==="active"
+        ?(typeof L==="function"?L("active ✓","चालू ✓"):"active ✓")
+        :(typeof L==="function"?L("fallback mode","फॉलबैक मोड"):"fallback mode"));
+      if(st.textContent!==txt) st.textContent=txt;
+    }
+    convertFaq();
+  }
+
+  /* All-desks: Bootstrap Offcanvas bottom sheet, cloned from the always-rendered
+     fallback sheet so language/workspace/active states stay identical. */
+  function openAllDesksOffcanvas(){
+    var src=document.querySelector("#moreSheet .more-box");
+    if(!src||!window.bootstrap||!bootstrap.Offcanvas) return false;
+    var oc=$("fdAllDesks");
+    if(!oc){
+      oc=document.createElement("div");
+      oc.className="offcanvas offcanvas-bottom fd-offcanvas";
+      oc.id="fdAllDesks"; oc.tabIndex=-1;
+      document.body.appendChild(oc);
+    }
+    oc.setAttribute("aria-label",typeof L==="function"?L("All desks","सभी डेस्क"):"All desks");
+    var clone=src.cloneNode(true);
+    clone.querySelectorAll("[id]").forEach(function(el){el.removeAttribute("id");});
+    var ws=clone.querySelector(".more-ws select");
+    if(ws){ws.id="fdWs";add(ws,"form-select");}
+    var wsLabel=clone.querySelector(".more-ws label");
+    if(wsLabel) wsLabel.setAttribute("for","fdWs");
+    var close=clone.querySelector(".more-close");
+    if(close) close.setAttribute("data-bs-dismiss","offcanvas");
+    clone.querySelectorAll(".more-grid").forEach(function(grid){
+      grid.className="row g-2 fd-desk-grid";
+      Array.prototype.slice.call(grid.querySelectorAll(":scope > button")).forEach(function(btn){
+        var col=document.createElement("div"); col.className="col-6";
+        grid.insertBefore(col,btn); col.appendChild(btn);
+        add(btn,"w-100 h-100");
+      });
+    });
+    oc.innerHTML="";
+    var body=document.createElement("div");
+    body.className="offcanvas-body fd-offcanvas-body";
+    body.appendChild(clone); oc.appendChild(body);
+    var inst=bootstrap.Offcanvas.getOrCreateInstance(oc,{backdrop:true,keyboard:true,scroll:false});
+    clone.querySelectorAll("[data-more-open]").forEach(function(b){
+      b.onclick=function(){inst.hide();openModule(b.getAttribute("data-more-open"));};
+    });
+    clone.querySelectorAll("[data-more-saas]").forEach(function(b){
+      b.onclick=function(){inst.hide();openSaas(b.getAttribute("data-more-saas"));};
+    });
+    if(ws) ws.onchange=function(){switchProfile(ws.value);};
+    inst.show();
+    return true;
+  }
+  document.addEventListener("click",function(e){
+    var btn=e.target&&e.target.closest?e.target.closest('[data-nav="more"]'):null;
+    if(!btn) return;
+    if(bsState==="active"&&openAllDesksOffcanvas()){
+      e.preventDefault(); e.stopPropagation();
+    }else{
+      loadBootstrap(); /* fallback sheet opens this time; Bootstrap next time */
+    }
+  },true);
+
+  /* Toasts via Bootstrap Toast API when present, custom pill otherwise. */
+  if(typeof toast==="function"){
+    var fallbackToast=toast;
+    toast=function(msg){
+      var t=$("toast");
+      if(bsState==="active"&&window.bootstrap&&bootstrap.Toast&&t){
+        var b=$("toastBody"); if(b)b.textContent=msg; else t.textContent=msg;
+        var old=bootstrap.Toast.getInstance(t); if(old)old.dispose();
+        t.classList.remove("show");
+        new bootstrap.Toast(t,{autohide:true,delay:2600}).show();
+      }else fallbackToast(msg);
+    };
+  }
+
+  var loading=false;
+  function loadBootstrap(){
+    if(loading||window.bootstrap) return;
+    loading=true;
+    var sc=document.createElement("script");
+    sc.src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js";
+    sc.integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz";
+    sc.crossOrigin="anonymous"; sc.async=true;
+    sc.onload=function(){bsState="active";enhance();};
+    sc.onerror=function(){bsState="failed";enhance();};
+    document.head.appendChild(sc);
+  }
+
+  enhance();
+  var scheduled=false;
+  function schedule(){
+    if(scheduled) return; scheduled=true;
+    if(window.requestIdleCallback) requestIdleCallback(loadBootstrap,{timeout:2500});
+    else setTimeout(loadBootstrap,900);
+  }
+  if(document.readyState==="complete") schedule();
+  else window.addEventListener("load",schedule);
+  document.addEventListener("pointerdown",function(e){
+    if(e.target&&e.target.closest&&e.target.closest('#faq,[data-nav="more"]')) loadBootstrap();
+  },{passive:true});
+
+  var timer=null;
+  new MutationObserver(function(){
+    clearTimeout(timer); timer=setTimeout(enhance,60);
+  }).observe(document.body,{childList:true,subtree:true});
+})();
 </script>
 </body>
 </html>
