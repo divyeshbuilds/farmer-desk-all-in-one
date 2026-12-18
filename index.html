@@ -14,7 +14,7 @@
 <meta name="format-detection" content="telephone=no" />
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23166534'/%3E%3Cpath d='M90 148V84M90 96C90 62 64 40 34 36c2 38 22 60 56 60Zm0-14c0-30 20-50 52-54-2 36-20 54-52 54Z' stroke='white' stroke-width='11' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="icon" href="data:," />
-<title>Farmer Desk All in One — Fair Price, Profit, Schemes, Insurance, Credit | किसान डेस्क</title>
+<title>Farmer Desk SaaS — Dashboard, Season Pipeline, Buyer CRM, Fair Price, Schemes | किसान डेस्क</title>
 <meta name="description" content="Free farmer desk for India: mandi net price calculator after transport and commission, MSP 2026-27, crop profit calculator, store or sell, PM-KISAN and PMFBY checklist, KCC loan calculator, input cost, labour planner, land records. आज का मंडी भाव समझें, फसल बेचने का सही भाव निकालें, aaj ka mandi bhav, soyabean bhav, fasals bechne ka rate, kisan payment hisaab. No login, English and Hindi." />
 <meta name="keywords" content="mandi price calculator, MSP 2026-27, net price mandi commission transport, farmer profit calculator, store or sell calculator, PM-KISAN eligibility, PMFBY claim checklist, KCC loan calculator, आज का मंडी भाव, सोयाबीन का भाव, किसान योजना, aaj ka mandi bhav, mandi bhav calculator, kisan payment hisaab" />
 <meta property="og:title" content="Farmer Desk All in One — किसान डेस्क" />
@@ -368,6 +368,145 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 }
 @media(max-width:520px){#installTopBtn{display:none}}
 @media print{#splash,.netbanner,.chart-wrap{display:none!important}}
+
+/* ===== SaaS Workspace layer ===== */
+:root{--side:#0b2e1a;--side2:#11402a;--gold2:#fbbf24}
+#sidebar{display:none}
+@media(min-width:1100px){
+  body{padding-left:248px}
+  #sidebar{display:flex;flex-direction:column;position:fixed;left:0;top:0;bottom:0;width:248px;z-index:70;
+    background:linear-gradient(180deg,var(--side),var(--side2) 70%,#14532d);color:#e7f6e9;padding:20px 14px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));overflow-y:auto}
+  .wrap{max-width:1180px}
+}
+.side-brand{display:flex;gap:10px;align-items:center;padding:2px 8px 16px;border-bottom:1px solid rgba(255,255,255,.16)}
+.side-brand .leaf{width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
+.side-brand b{font-family:"Sora","Hind",sans-serif;font-size:1.06rem;line-height:1.15;display:block}
+.side-brand span{color:#b7dcc0;font-size:.82rem}
+.side-ws{margin:16px 0 6px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:11px 12px}
+.side-ws label{font-size:.78rem;font-weight:700;color:#b7dcc0;display:block;margin-bottom:6px}
+.side-ws select{width:100%;border:0;border-radius:10px;padding:10px;min-height:46px;font-weight:700;background:#fff;color:#14231a}
+.side-nav{display:flex;flex-direction:column;gap:3px;margin-top:12px}
+.side-nav button{display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#d9eed2;text-align:left;
+  padding:11px 12px;border-radius:12px;font-weight:700;min-height:48px;font-size:.98rem}
+.side-nav button svg{width:21px;height:21px;flex:none}
+.side-nav button:hover{background:rgba(255,255,255,.10)}
+.side-nav button.on{background:#fff;color:#14532d}
+.side-plan{margin-top:auto;background:linear-gradient(140deg,rgba(251,191,36,.22),rgba(255,255,255,.08));border:1px solid rgba(251,191,36,.45);border-radius:14px;padding:13px}
+.side-plan b{display:block}.side-plan span{color:#fde68a;font-size:.88rem}
+.side-plan button{margin-top:9px;width:100%}
+.top-actions{display:flex;gap:8px;align-items:center}
+.bell-wrap{position:relative}
+.bell-badge{position:absolute;top:-4px;right:-4px;background:var(--red);color:#fff;border-radius:99px;min-width:21px;height:21px;
+  display:grid;place-items:center;font-size:.74rem;font-weight:800;padding:0 5px;border:2px solid var(--bg)}
+.search-pill{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:0 16px;min-height:48px;color:var(--muted);font-weight:600;box-shadow:var(--shadow-sm)}
+.search-pill kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:0 6px;font-size:.78rem;background:var(--card2)}
+@media(max-width:640px){.search-pill span,.search-pill kbd{display:none}.search-pill{padding:0 13px}}
+/* dashboard */
+.dash{margin:0 0 18px}
+.dash-head{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:4px 0 12px}
+.dash-head h2{font-size:1.5rem}
+.dash-head p{margin:2px 0 0;color:var(--muted)}
+.dash-head .sp{flex:1}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-bottom:12px}
+@media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}}
+.kpi{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow-sm);position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;right:-26px;top:-26px;width:78px;height:78px;border-radius:50%;background:var(--green-soft);opacity:.75}
+.kpi.amber::after{background:var(--amber-soft)}.kpi.blue::after{background:var(--blue-soft)}.kpi.red::after{background:var(--red-soft)}
+.kpi .kl{color:var(--muted);font-weight:700;font-size:.88rem;position:relative;z-index:1}
+.kpi .kv2{font-family:"Sora","Hind",sans-serif;font-size:clamp(1.35rem,4.5vw,1.8rem);font-weight:800;line-height:1.15;position:relative;z-index:1}
+.kpi .ks{color:var(--muted);font-size:.88rem;position:relative;z-index:1}
+.dash-cols{display:grid;grid-template-columns:1.25fr .75fr;gap:12px;align-items:start}
+@media(max-width:860px){.dash-cols{grid-template-columns:1fr}}
+.dash-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow-sm);margin-bottom:12px}
+.dash-card h3{margin-bottom:10px}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+@media(max-width:640px){.quick{grid-template-columns:1fr 1fr}}
+.quick button{border:1px solid var(--line);background:var(--card2);border-radius:14px;padding:13px 10px;font-weight:800;min-height:56px;color:var(--ink)}
+.quick button:hover{border-color:var(--green2);background:var(--green-soft)}
+.onboard{list-style:none;margin:0;padding:0}
+.onboard li{display:flex;gap:11px;align-items:flex-start;padding:10px 2px;border-bottom:1px dashed var(--line)}
+.onboard li:last-child{border-bottom:0}
+.onboard .tick{width:27px;height:27px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;background:var(--bg2);color:var(--muted)}
+.onboard li.done .tick{background:var(--green2);color:#fff}
+.onboard li.done .ot{color:var(--muted);text-decoration:line-through}
+.onboard .ot{font-weight:700}.onboard .os{color:var(--muted);font-size:.9rem;display:block;font-weight:400}
+.onboard button{margin-left:auto;flex:none}
+.act-item{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.act-item:last-child{border-bottom:0}
+.act-item .dot{width:10px;height:10px;border-radius:50%;background:var(--green2);flex:none;margin-top:8px}
+.act-item span{color:var(--muted);font-size:.88rem;display:block}
+.echart{height:260px;width:100%}
+@media(max-width:640px){.echart{height:230px}}
+/* kanban */
+.kanban{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:10px;align-items:start}
+.kcol{background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:11px;min-height:120px}
+.kcol h4{margin:0 0 3px;font-family:"Sora","Hind",sans-serif;font-size:.98rem;display:flex;justify-content:space-between;align-items:center}
+.kcol .kc{color:var(--muted);font-size:.82rem;margin-bottom:9px}
+.kcard{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:9px;box-shadow:var(--shadow-sm)}
+.kcard b{display:block;line-height:1.3}
+.kcard .sub{color:var(--muted);font-size:.88rem}
+.kcard .moves{display:flex;gap:7px;margin-top:10px}
+.kcard .moves button{flex:1;border:1px solid var(--line);background:var(--card2);border-radius:9px;min-height:44px;font-weight:800;color:var(--green)}
+.kcard .moves button:disabled{opacity:.35}
+.pbar{height:8px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-top:9px}
+.pbar i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),#84cc16)}
+/* crm / tables */
+.crm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.buyer{border:1px solid var(--line);border-radius:16px;padding:16px;background:linear-gradient(180deg,var(--card),var(--card2))}
+.buyer h4{margin:0;font-family:"Sora","Hind",sans-serif;font-size:1.08rem}
+.buyer .quote{font-family:"Sora","Hind",sans-serif;font-size:1.5rem;font-weight:800;color:var(--green)}
+.credits{width:100%;border-collapse:collapse}
+.credits th,.credits td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.credits th{color:var(--muted);font-size:.88rem}
+@media(max-width:640px){.credits thead{display:none}.credits tr{display:block;padding:9px 0;border-bottom:1px solid var(--line)}.credits td{display:block;border:0;padding:2px 0}}
+/* palette + notifications */
+.palette{position:fixed;inset:0;background:rgba(8,20,12,.58);z-index:120;display:none;padding:7vh 14px 14px}
+.palette.open{display:block}
+.palette-box{max-width:640px;margin:0 auto;background:var(--card);border-radius:20px;box-shadow:var(--shadow);overflow:hidden;animation:fade .18s ease}
+.palette-box input{width:100%;border:0;border-bottom:1px solid var(--line);padding:18px;font-size:18px;min-height:60px;outline:none;background:var(--card);color:var(--ink)}
+.palette-list{max-height:56vh;overflow:auto;padding:8px}
+.palette-list button{display:flex;gap:11px;align-items:center;width:100%;text-align:left;border:0;background:transparent;border-radius:12px;padding:12px;min-height:54px;color:var(--ink)}
+.palette-list button:hover,.palette-list button.sel{background:var(--green-soft)}
+.palette-list .pt{font-weight:700;display:block;line-height:1.3}
+.palette-list .ps{color:var(--muted);font-size:.9rem;display:block}
+.palette-list .pk{margin-left:auto;flex:none}
+.notif-list{max-height:60vh;overflow:auto}
+/* map + calendar */
+#farmMap{height:340px;border-radius:16px;border:1px solid var(--line);z-index:0;background:var(--card2)}
+@media(max-width:640px){#farmMap{height:280px}}
+#fullCal{--fc-border-color:var(--line);--fc-page-bg-color:transparent;--fc-neutral-bg-color:var(--card2);--fc-today-bg-color:var(--green-soft);font-size:.92rem}
+#fullCal .fc-button{background:var(--green);border-color:var(--green);min-height:44px;font-weight:700}
+#fullCal .fc-toolbar{flex-wrap:wrap;gap:8px}
+#fullCal a{color:var(--ink)}
+/* plan */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.plans{grid-template-columns:1fr}}
+.plan{border:1.5px solid var(--line);border-radius:20px;padding:22px;background:linear-gradient(180deg,var(--card),var(--card2))}
+.plan.active{border-color:var(--green2);box-shadow:0 0 0 3px var(--green-soft)}
+.plan .price{font-family:"Sora","Hind",sans-serif;font-size:2.1rem;font-weight:800}
+.plan ul{margin:12px 0;padding-left:20px;color:var(--muted)}
+.plan li{margin:7px 0}
+.statusline{display:flex;gap:9px;align-items:center;flex-wrap:wrap;font-weight:700}
+.sqlbox{width:100%;min-height:190px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.84rem;border:1.5px solid var(--line);border-radius:13px;background:var(--card2);padding:13px;color:var(--ink)}
+.task-done{text-decoration:line-through;opacity:.65}
+.libstat{font-size:.9rem;color:var(--muted);font-weight:600}
+@media print{#sidebar,.palette{display:none!important}body{padding-left:0}}
+
+
+@media(max-width:760px){
+  .topbar-in{gap:7px;padding:9px 10px}
+  .brand{margin-right:0}
+  .brand>span:last-child{display:none}
+  .top-actions{margin-left:auto;gap:6px}
+  .search-pill{min-height:46px;padding:0 11px}
+  .icon-btn{min-width:46px;min-height:46px}
+  .lang button{min-width:56px;padding:7px 9px;min-height:46px}
+  #deleteAllBtn{display:none}
+}
+@media(max-width:380px){.lang button{min-width:50px;padding:7px 7px;font-size:.94rem}}
+html,body{overflow-x:clip}
+#splash{max-width:100vw}
 </style>
 </head>
 <body>
@@ -432,7 +571,7 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
 
   <div class="card" style="margin-top:18px">
     <h3 data-en="Your data, your control — no limits" data-hi="आपका डेटा, आपका नियंत्रण — कोई सीमा नहीं">Your data, your control — no limits</h3>
-    <p style="color:var(--muted);margin:0 0 14px" data-en="Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server — the backup file is yours." data-hi="एक फोन पर कई किसान (परिवार / FPO) ट्रैक करें, बैकअप फाइल डाउनलोड करके किसी नए फोन पर वापस लाएँ, CSV निकालें, रिमाइंडर फोन कैलेंडर में जोड़ें, और सारांश WhatsApp पर भेजें। कुछ भी किसी सर्वर पर नहीं जाता — बैकअप फाइल आपकी है।">Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server — the backup file is yours.</p>
+    <p style="color:var(--muted);margin:0 0 14px" data-en="Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server unless you connect your own Supabase cloud and choose to sync — the backup file is yours." data-hi="एक फोन पर कई किसान (परिवार / FPO) ट्रैक करें, बैकअप फाइल डाउनलोड करके किसी नए फोन पर वापस लाएँ, CSV निकालें, रिमाइंडर फोन कैलेंडर में जोड़ें, और सारांश WhatsApp पर भेजें। कुछ भी किसी सर्वर पर नहीं जाता, जब तक आप अपना Supabase क्लाउड जोड़कर सिंक न चुनें — बैकअप फाइल आपकी है।">Track many farmers (family / FPO) on one phone, download a backup file and restore it on any new phone, export CSV, add reminders to your phone calendar, and share your summary on WhatsApp. Nothing is sent to any server unless you connect your own Supabase cloud and choose to sync — the backup file is yours.</p>
 <p id="installStatus" style="color:var(--muted);margin:0 0 14px;font-weight:600"></p>
     <p style="color:var(--muted);margin:0 0 14px" data-en="Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap. Take a backup file every month and keep it in WhatsApp / Drive / memory card." data-hi="सलाह: इस डेस्क को होम स्क्रीन पर रखें — ब्राउज़र मेनू (⋮) → “होम स्क्रीन पर जोड़ें”। फिर ऐप की तरह एक टैप में खुलेगा। हर महीने बैकअप फाइल लेकर WhatsApp / Drive / मेमोरी कार्ड में रखें।">Tip: keep this desk on your home screen — browser menu (⋮) → “Add to Home screen”. Then it opens like an app, one tap. Take a backup file every month and keep it in WhatsApp / Drive / memory card.</p>
     <div class="btnrow" style="margin:0 0 12px">
@@ -1162,7 +1301,7 @@ body{background:radial-gradient(900px 420px at 85% -80px,color-mix(in srgb,var(-
       <button class="btn ghost small" type="button" id="printReport" data-en="📄 View season report ↓" data-hi="📄 मौसम रिपोर्ट देखें ↓">📄 View season report ↓</button>
       <button class="btn ghost small" type="button" id="downloadReport" data-en="⬇ Download report file" data-hi="⬇ रिपोर्ट फाइल डाउनलोड">⬇ Download report file</button>
     </div>
-    <div class="note" data-en="Honest limit: this free desk has no server, so two phones cannot live-sync by themselves. The backup file is how data moves — send it on WhatsApp and Restore on the other phone. True automatic multi-phone sync would need a future cloud version with login; we will not fake it." data-hi="ईमानदार सीमा: इस मुफ़्त डेस्क का कोई सर्वर नहीं, इसलिए दो फोन अपने आप लाइव-सिंक नहीं हो सकते। बैकअप फाइल से डेटा जाता है — WhatsApp पर भेजें और दूसरे फोन पर वापस लाएँ। असली ऑटोमैटिक मल्टी-फोन सिंक के लिए भविष्य का लॉगिन वाला क्लाउड संस्करण चाहिए; हम इसका झूठा दावा नहीं करेंगे।">Honest limit: this free desk has no server, so two phones cannot live-sync by themselves. The backup file is how data moves — send it on WhatsApp and Restore on the other phone. True automatic multi-phone sync would need a future cloud version with login; we will not fake it.</div>
+    <div class="note" data-en="Two ways to move data: (1) backup file — send on WhatsApp and Restore on the other phone; (2) Cloud Sync in SaaS Workspace → Cloud & Settings — connect your own free Supabase project and sign in with email to sync phones. Until you connect it, everything stays on this phone. We never fake cloud." data-hi="डेटा ले जाने के दो तरीके: (1) बैकअप फाइल — WhatsApp पर भेजें और दूसरे फोन पर वापस लाएँ; (2) SaaS Workspace → Cloud & Settings में क्लाउड सिंक — अपना मुफ़्त Supabase प्रोजेक्ट जोड़कर ईमेल से साइन-इन करें और फोन सिंक करें। जब तक न जोड़ें, सब इसी फोन में रहता है। हम क्लाउड का झूठा दावा कभी नहीं करते।">Honest limit: this free desk has no server, so two phones cannot live-sync by themselves. The backup file is how data moves — send it on WhatsApp and Restore on the other phone. True automatic multi-phone sync would need a future cloud version with login; we will not fake it.</div>
   </div>
 
   <div class="card">
@@ -1393,7 +1532,7 @@ function seasonParts(v){
   return m ? {kind:m[1], year:m[2]} : null;
 }
 function blankData(){
-  return {payments:[],claims:[],labour:[],irrigation:[],reminders:[],ledger:[],checks:{},currentSeason:seasonGuess("")};
+  return {payments:[],claims:[],labour:[],irrigation:[],reminders:[],ledger:[],seasons:[],buyers:[],tasks:[],documents:[],activity:[],checks:{},currentSeason:seasonGuess("")};
 }
 function safeId(id){
   return (typeof id==="string" && /^[A-Za-z0-9_-]{1,64}$/.test(id)) ? id : uid();
@@ -1404,7 +1543,7 @@ function normalizeEntry(e, kind){
   o.id = safeId(o.id);
   if(!seasonParts(o.season)) o.season = seasonGuess(o.date||o.due||"");
   if(!o.createdAt) o.createdAt = Date.now();
-  ["total","received","amount","workers","days","wage","hours","cost"].forEach(function(f){
+  ["total","received","amount","workers","days","wage","hours","cost","quote","qty","acres","price","lat","lon"].forEach(function(f){
     if(o[f]!=null){ o[f]=parseFloat(o[f]); if(!isFinite(o[f])||o[f]<0) o[f]=0; }
   });
   return o;
@@ -1412,9 +1551,10 @@ function normalizeEntry(e, kind){
 function normalizeData(d){
   var out = blankData();
   if(!d || typeof d!=="object") return out;
-  ["payments","claims","labour","irrigation","reminders","ledger"].forEach(function(kind){
+  ["payments","claims","labour","irrigation","reminders","ledger","seasons","buyers","tasks","documents","activity"].forEach(function(kind){
     if(Array.isArray(d[kind])) out[kind] = d[kind].map(function(e){return normalizeEntry(e,kind);}).filter(Boolean);
   });
+  out.activity = out.activity.slice(0,200);
   if(d.checks && typeof d.checks==="object") out.checks = d.checks;
   if(seasonParts(d.currentSeason)) out.currentSeason = d.currentSeason;
   return out;
@@ -1427,7 +1567,7 @@ function normalizeProfile(p, fallbackName){
 }
 function countEntries(data){
   if(!data) return 0;
-  return ["payments","claims","labour","irrigation","reminders","ledger"].reduce(function(s,k){
+  return ["payments","claims","labour","irrigation","reminders","ledger","seasons","buyers","tasks","documents"].reduce(function(s,k){
     return s + (Array.isArray(data[k])?data[k].length:0);
   },0);
 }
@@ -1460,7 +1600,7 @@ function mergeDB(current, imported){
                (p.village||"").trim().toLowerCase()===(ip.village||"").trim().toLowerCase();
       })[0];
     if(!match){ db.profiles.push(JSON.parse(JSON.stringify(ip))); addedProfiles++; addedEntries+=countEntries(ip.data); return; }
-    ["payments","claims","labour","irrigation","reminders","ledger"].forEach(function(kind){
+    ["payments","claims","labour","irrigation","reminders","ledger","seasons","buyers","tasks","documents","activity"].forEach(function(kind){
       var ids={}; match.data[kind].forEach(function(e){ids[e.id]=1;});
       ip.data[kind].forEach(function(e){
         if(ids[e.id]) skipped++;
@@ -1732,7 +1872,7 @@ var PROBLEMS = [
 var FAQS = [
  ["How do I start?","कैसे शुरू करूँ?","Tap your problem above. For selling, tap Fair Price, enter your crop, quantity, and the price each buyer offers. The desk subtracts transport, commission and other costs and shows who truly pays more.","ऊपर अपनी समस्या चुनें। बेचने के लिए सही भाव चुनें, फसल, मात्रा और हर खरीदार का भाव लिखें। डेस्क ट्रांसपोर्ट, कमीशन आदि घटाकर दिखाएगा कौन सच में ज़्यादा देता है।"],
  ["Is this really free? Any hidden charge?","क्या यह सच में मुफ़्त है? कोई छिपा शुल्क?","Yes, fully free. No login, no credits, no watermark, nothing to buy. We never ask for OTP, bank details or money — if any person asks in this desk's name, it is fraud.","हाँ, पूरी तरह मुफ़्त। लॉगिन नहीं, क्रेडिट नहीं, वॉटरमार्क नहीं, कुछ खरीदना नहीं। हम कभी OTP, बैंक जानकारी या पैसा नहीं माँगते — इस डेस्क के नाम पर कोई माँगे तो वह धोखा है।"],
- ["Where is my data saved?","मेरा डेटा कहाँ सेव होता है?","On this phone/browser, so your lists are here when you return. Nothing is sent to any server. Download a backup file in My Tracking to keep it safe forever and move it to any phone.","इसी फोन/ब्राउज़र में, ताकि आपकी लिस्ट वापस मिले। कुछ भी किसी सर्वर पर नहीं भेजा जाता। हमेशा सुरक्षित रखने व किसी फोन पर ले जाने के लिए मेरी ट्रैकिंग से बैकअप फाइल डाउनलोड करें।"],
+ ["Where is my data saved?","मेरा डेटा कहाँ सेव होता है?","On this phone/browser, so your lists are here when you return. Nothing is sent anywhere unless you connect your own Supabase cloud in SaaS Workspace and choose to sync. Download a backup file in My Tracking to keep it safe forever and move it to any phone.","इसी फोन/ब्राउज़र में, ताकि आपकी लिस्ट वापस मिले। कुछ भी कहीं नहीं भेजा जाता, जब तक आप SaaS Workspace में अपना Supabase क्लाउड जोड़कर सिंक न चुनें। हमेशा सुरक्षित रखने व किसी फोन पर ले जाने के लिए मेरी ट्रैकिंग से बैकअप फाइल डाउनलोड करें।"],
  ["How do I move data to a new phone?","डेटा नए फोन पर कैसे ले जाऊँ?","My Tracking → “Backup — all farmers” downloads one file. Send it to the new phone (WhatsApp / Bluetooth / memory card), open this desk there, My Tracking → Restore → choose the file → Merge or Replace. Everything returns: profiles, payments, claims, labour, ledger.","मेरी ट्रैकिंग → “बैकअप — सभी किसान” से एक फाइल डाउनलोड होगी। नए फोन पर भेजें (WhatsApp / Bluetooth / मेमोरी कार्ड), वहाँ यह डेस्क खोलें, मेरी ट्रैकिंग → वापस लाएँ → फाइल चुनें → मिलाएँ या बदलें। सब लौट आएगा: प्रोफ़ाइल, पेमेंट, दावे, मज़दूरी, खाता।"],
  ["Can I track father + uncle on one phone?","क्या एक फोन पर पिता + चाचा ट्रैक कर सकता हूँ?","Yes. My Tracking → add a profile for each farmer (name, village, crop). Every desk then works for the selected farmer only, fully separate. Switch from the home screen in one tap.","हाँ। मेरी ट्रैकिंग → हर किसान की प्रोफ़ाइल जोड़ें (नाम, गाँव, फसल)। फिर हर डेस्क सिर्फ़ चुने किसान के लिए काम करेगा, पूरी तरह अलग। होम स्क्रीन से एक टैप में बदलें।"],
  ["Will the phone remind me automatically?","क्या फोन अपने आप याद दिलाएगा?","Yes, through your phone calendar: My Tracking → “Add all to phone calendar” downloads a file; open it and every due payment, claim follow-up and reminder is added with an alert one day before — even when this desk is closed. WhatsApp reminders open ready-made; you press send.","हाँ, फोन कैलेंडर से: मेरी ट्रैकिंग → “सभी फोन कैलेंडर में जोड़ें” से फाइल डाउनलोड होगी; खोलते ही हर पेमेंट, दावा फॉलो-अप व रिमाइंडर एक दिन पहले अलर्ट सहित जुड़ जाएगा — डेस्क बंद हो तब भी। WhatsApp रिमाइंडर तैयार खुलता है; भेजना आप दबाते हैं।"],
@@ -3796,6 +3936,1344 @@ applyLang();
 renderBottomNav();
 premiumMotion(".hero");
 refreshIcons();
+</script>
+<script>
+
+/* ===== SaaS Workspace layer: dashboard, pipeline, CRM, calendar, map,
+   reports, cloud-ready Supabase adapter. Libraries lazy-loaded from CDN
+   with honest fallbacks. Free core unchanged; starts empty. ===== */
+var SAAS_SETTINGS_KEY="farmerDeskSaasSettingsV1";
+var saasSettings={supabaseUrl:"",supabaseKey:"",agmarkKey:"",agmarkResource:"9ef84268-d588-465a-a308-a864a43d0070",queue:[],lastSync:"",backupDone:false,cloudEmail:""};
+try{ var _ss=JSON.parse(localStorage.getItem(SAAS_SETTINGS_KEY)||"null"); if(_ss&&typeof _ss==="object"){ for(var _k in saasSettings){ if(_ss[_k]!=null) saasSettings[_k]=_ss[_k]; } } }catch(e){}
+function saveSettings(){ try{ localStorage.setItem(SAAS_SETTINGS_KEY,JSON.stringify(saasSettings)); }catch(e){} }
+function ensureSaas(){
+  ["seasons","buyers","tasks","documents","activity"].forEach(function(k){ if(!Array.isArray(state[k])) state[k]=[]; });
+}
+var LIBS={
+  fuse:{url:"https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js",global:"Fuse"},
+  dexie:{url:"https://cdn.jsdelivr.net/npm/dexie@4.0.8/dist/dexie.min.js",global:"Dexie"},
+  papaparse:{url:"https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js",global:"Papa"},
+  xlsx:{url:"https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js",global:"XLSX"},
+  jspdf:{url:"https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js",global:"jspdf"},
+  echarts:{url:"https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js",global:"echarts"},
+  leaflet:{url:"https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js",global:"L",css:"https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"},
+  fullcalendar:{url:"https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js",global:"FullCalendar"},
+  dayjs:{url:"https://cdn.jsdelivr.net/npm/dayjs@1.11.13/dayjs.min.js",global:"dayjs"},
+  supabase:{url:"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.47.10/dist/umd/supabase.js",global:"supabase"},
+  turf:{url:"https://cdn.jsdelivr.net/npm/@turf/turf@7.1.0/turf.min.js",global:"turf"}
+};
+var libPromises={};
+function loadLib(name){
+  var lib=LIBS[name]; if(!lib) return Promise.reject(new Error("unknown lib"));
+  if(window[lib.global]) return Promise.resolve(window[lib.global]);
+  if(libPromises[name]) return libPromises[name];
+  libPromises[name]=new Promise(function(resolve,reject){
+    if(lib.css && !document.querySelector('link[data-lib="'+name+'"]')){
+      var lk=document.createElement("link"); lk.rel="stylesheet"; lk.href=lib.css; lk.setAttribute("data-lib",name); document.head.appendChild(lk);
+    }
+    var sc=document.createElement("script"); sc.src=lib.url; sc.async=true;
+    sc.onload=function(){ window[lib.global]?resolve(window[lib.global]):reject(new Error(name+" loaded without global")); };
+    sc.onerror=function(){ delete libPromises[name]; reject(new Error(name+" failed to load")); };
+    document.head.appendChild(sc);
+  });
+  return libPromises[name];
+}
+function relDay(dateStr){
+  if(!dateStr) return "";
+  var d=daysBetween(todayStr(),dateStr); if(d==null) return fmtDate(dateStr);
+  if(window.dayjs){ /* Day.js powers relative labels when loaded */ }
+  if(d<0) return Math.abs(d)+" "+L("day(s) overdue","दिन बीत गए");
+  if(d===0) return L("Today","आज");
+  if(d===1) return L("Tomorrow","कल");
+  return d+" "+L("days left","दिन बाकी");
+}
+function logActivity(en,hi){
+  ensureSaas();
+  state.activity.unshift({id:uid(),season:state.currentSeason,createdAt:Date.now(),date:todayStr(),en:en,hi:hi});
+  state.activity=state.activity.slice(0,200);
+}
+var STAGES=[
+  ["plan","Plan","योजना"],["input","Input","इनपुट"],["labour","Labour","मज़दूरी"],
+  ["irrigation","Irrigation","सिंचाई"],["harvest","Harvest","कटाई"],["sale","Sale","बिक्री"],["payment","Payment","पेमेंट"]
+];
+function stageLabel(i){ var s=STAGES[Math.max(0,Math.min(STAGES.length-1,i||0))]; return L(s[1],s[2]); }
+function saasTotals(){ return seasonTotals(state,state.currentSeason); }
+function pendingTotal(){ return state.payments.reduce(function(s,p){return s+Math.max(0,(p.total||0)-(p.received||0));},0); }
+function dueTasks(){ ensureSaas(); return state.tasks.filter(function(t){ return !t.done && t.due && daysBetween(todayStr(),t.due)<=7; }); }
+function notifItems(){
+  ensureSaas();
+  var items=buildReminders(state,todayStr()).filter(function(r){ return r.daysLeft!=null && r.daysLeft<=7; })
+    .map(function(r){ return {title:kindLabel(r.kind)+": "+r.title, sub:(r.amount?inr(r.amount)+" · ":"")+relDay(r.date), mod:r.kind==="payment"?"fair":r.kind==="claim"?"insurance":"track"}; });
+  dueTasks().forEach(function(t){ items.push({title:"✓ "+t.text,sub:relDay(t.due),mod:"saas",tab:"calendar"}); });
+  return items;
+}
+function onboardingSteps(){
+  ensureSaas();
+  var p=activeProfile();
+  return [
+    {done:p.name!=="Farmer"&&!!p.village,en:"Add your name & village",hi:"नाम व गाँव जोड़ें",sen:"Workspace shows your farm, not a blank profile.",shi:"Workspace में आपका खेत दिखेगा, खाली प्रोफ़ाइल नहीं।",act:"track"},
+    {done:countEntries(state)>0,en:"Add first entry (payment / cost / labour)",hi:"पहली एंट्री जोड़ें (पेमेंट / खर्च / मज़दूरी)",sen:"Dashboard numbers come only from your real entries.",shi:"डैशबोर्ड नंबर सिर्फ़ आपकी असली एंट्री से आते हैं।",act:"track"},
+    {done:state.seasons.length>0,en:"Start a crop season pipeline",hi:"फसल मौसम पाइपलाइन शुरू करें",sen:"Plan → Input → Labour → Harvest → Sale → Payment.",shi:"योजना → इनपुट → मज़दूरी → कटाई → बिक्री → पेमेंट।",act:"saas",tab:"pipeline"},
+    {done:state.buyers.length>0,en:"Save a buyer & quote in CRM",hi:"CRM में खरीदार व भाव सेव करें",sen:"Compare quotes and track who still owes you.",shi:"भाव तुलना करें और देखें किसका पैसा बाकी है।",act:"saas",tab:"buyers"},
+    {done:!!saasSettings.backupDone,en:"Download a backup file",hi:"बैकअप फाइल डाउनलोड करें",sen:"Your safety copy for a new phone.",shi:"नए फोन के लिए आपकी सुरक्षा कॉपी।",act:"track"},
+    {done:!!(saasSettings.supabaseUrl&&saasSettings.supabaseKey),en:"(Optional) Connect your free cloud",hi:"(वैकल्पिक) अपना मुफ़्त क्लाउड जोड़ें",sen:"Your own Supabase project syncs phones. Free core works without it.",shi:"आपका अपना Supabase प्रोजेक्ट फोन सिंक करेगा। मुफ़्त कोर इसके बिना भी चलता है।",act:"saas",tab:"cloud"}
+  ];
+}
+function kpiHTML(){
+  ensureSaas();
+  var t=saasTotals(), best=state.buyers.reduce(function(m,b){return Math.max(m,b.quote||0);},0);
+  var activeSeasons=state.seasons.filter(function(s){return (s.stage||0)<STAGES.length-1;}).length;
+  var cards=[
+    ["",L("Season profit","मौसम लाभ"),inr(t.profit),seasonLabel(state.currentSeason)+" · "+L("income","आय")+" "+inr(t.income)+" · "+L("cost","खर्च")+" "+inr(t.cost)],
+    ["amber",L("Payment pending","पेमेंट बाकी"),inr(pendingTotal()),state.payments.filter(function(p){return (p.total||0)>(p.received||0);}).length+" "+L("buyer(s) still to pay","खरीदार का पैसा बाकी")],
+    ["blue",L("Active crop seasons","चालू फसल मौसम"),String(activeSeasons),state.seasons.length+" "+L("total in pipeline","कुल पाइपलाइन में")+" · "+dueTasks().length+" "+L("tasks due soon","काम जल्द देय")],
+    ["red",L("Best buyer quote","सबसे अच्छा खरीदार भाव"),best?inr(best)+"/q":"—",state.buyers.length+" "+L("buyer(s) in CRM","खरीदार CRM में")]
+  ];
+  return '<div class="kpis">'+cards.map(function(c){
+    return '<div class="kpi '+c[0]+'"><div class="kl">'+c[1]+'</div><div class="kv2">'+c[2]+'</div><div class="ks">'+c[3]+"</div></div>";
+  }).join("")+"</div>";
+}
+function cashflowData(){
+  var by={};
+  state.ledger.forEach(function(e){
+    var m=(e.date||"").slice(0,7); if(!/^\d{4}-\d{2}$/.test(m)) return;
+    by[m]=by[m]||{income:0,cost:0};
+    if(e.type==="income") by[m].income+=e.amount||0; else by[m].cost+=e.amount||0;
+  });
+  var months=Object.keys(by).sort().slice(-8);
+  return {months:months,income:months.map(function(m){return by[m].income;}),cost:months.map(function(m){return by[m].cost;})};
+}
+var echartInst=null;
+function renderCashflow(elId){
+  var el=$(elId); if(!el) return;
+  var d=cashflowData();
+  if(!d.months.length){
+    el.innerHTML=emptyBox("No ledger entries yet — add income/cost in My Tracking and your cashflow chart appears here. No sample data, ever.",
+      "अभी खाता एंट्री नहीं — मेरी ट्रैकिंग में आय/खर्च जोड़ें, कैशफ्लो चार्ट यहाँ आएगा। नमूना डेटा कभी नहीं।");
+    el.className=""; return;
+  }
+  el.className="echart";
+  loadLib("echarts").then(function(echarts){
+    if(!document.body.contains(el)) return;
+    if(echartInst) echartInst.dispose();
+    echartInst=echarts.init(el);
+    echartInst.setOption({
+      tooltip:{trigger:"axis",valueFormatter:function(v){return inr(v);}},
+      legend:{data:[L("Income","आय"),L("Cost","खर्च")]},
+      grid:{left:8,right:14,top:42,bottom:4,containLabel:true},
+      xAxis:{type:"category",data:d.months},
+      yAxis:{type:"value",axisLabel:{formatter:function(v){return "₹"+(v>=1000?Math.round(v/100)/10+"k":v);}}},
+      series:[
+        {name:L("Income","आय"),type:"bar",data:d.income,itemStyle:{color:"#16a34a",borderRadius:[6,6,0,0]}},
+        {name:L("Cost","खर्च"),type:"bar",data:d.cost,itemStyle:{color:"#d97706",borderRadius:[6,6,0,0]}},
+        {name:L("Net","शुद्ध"),type:"line",smooth:true,data:d.months.map(function(m,i){return d.income[i]-d.cost[i];}),itemStyle:{color:"#1d4ed8"}}
+      ]
+    });
+  }).catch(function(){
+    el.className="";
+    el.innerHTML=d.months.map(function(m,i){
+      var mx=Math.max.apply(null,d.income.concat(d.cost).concat([1]));
+      return '<div class="kv"><span>'+m+'</span><b class="pos">'+inr(d.income[i])+'</b><b class="neg">'+inr(d.cost[i])+"</b></div>"+
+        '<div class="bar"><i style="width:'+Math.round(d.income[i]/mx*100)+'%"></i></div>';
+    }).join("")+'<div class="note">'+L("Chart library could not load (offline?) — showing the same numbers as bars.","चार्ट लाइब्रेरी लोड नहीं हुई (ऑफलाइन?) — वही नंबर बार में दिख रहे हैं।")+"</div>";
+  });
+}
+function activityHTML(limit){
+  ensureSaas();
+  if(!state.activity.length) return emptyBox("No activity yet. Add a season, buyer or task and it will be logged here.","अभी कोई गतिविधि नहीं। मौसम, खरीदार या काम जोड़ें, यहाँ दर्ज होगा।");
+  return state.activity.slice(0,limit||8).map(function(a){
+    return '<div class="act-item"><span class="dot"></span><div><b>'+esc(state.lang==="hi"?(a.hi||a.en):(a.en||a.hi))+"</b><span>"+esc(fmtDate(a.date))+"</span></div></div>";
+  }).join("");
+}
+function fpoHTML(){
+  if(DB.profiles.length<2) return "";
+  return '<div class="dash-card"><h3>'+L("FPO / family view — all workspaces","FPO / परिवार दृश्य — सभी Workspace")+'</h3>'+
+    DB.profiles.map(function(p){
+      var t=seasonTotals(p.data,p.data.currentSeason||state.currentSeason);
+      var pend=(p.data.payments||[]).reduce(function(s,x){return s+Math.max(0,(x.total||0)-(x.received||0));},0);
+      return '<div class="entry"><span class="grow"><b class="t">'+esc(profileDisplayName(p))+(p.id===DB.activeProfileId?' <span class="badge">'+L("Current","वर्तमान")+"</span>":"")+'</b><span class="sub">'+
+        esc([p.village,p.crop].filter(Boolean).join(" · "))+" · "+countEntries(p.data)+" "+L("entries","एंट्री")+" · "+L("profit","लाभ")+" "+inr(t.profit)+" · "+L("pending","बाकी")+" "+inr(pend)+
+        '</span></span>'+(p.id===DB.activeProfileId?"":'<button type="button" class="btn small" data-saas-switch="'+esc(p.id)+'">'+L("Switch","बदलें")+"</button>")+"</div>";
+    }).join("")+"</div>";
+}
+function renderDashHome(){
+  var box=$("saasHome"); if(!box) return;
+  ensureSaas();
+  var p=activeProfile(), steps=onboardingSteps(), done=steps.filter(function(s){return s.done;}).length;
+  box.innerHTML='<div class="dash">'+
+    '<div class="dash-head"><div><h2>'+L("Farm Dashboard","खेत डैशबोर्ड")+'</h2><p>'+
+      esc(profileDisplayName(p))+(p.village?" · "+esc(p.village):"")+" · "+esc(seasonLabel(state.currentSeason))+" · "+
+      (navigator.onLine?'<span class="live-dot"></span>'+L("Online","ऑनलाइन"):L("Offline — local mode, everything still works","ऑफलाइन — लोकल मोड, सब काम करेगा"))+
+      '</p></div><span class="sp"></span>'+
+      '<button type="button" class="btn small" data-saas-open="pipeline">'+L("Open SaaS Workspace →","SaaS Workspace खोलें →")+"</button></div>"+
+    kpiHTML()+
+    '<div class="dash-cols"><div>'+
+      '<div class="dash-card"><h3>'+L("Cashflow — income vs cost (your ledger)","कैशफ्लो — आय बनाम खर्च (आपका खाता)")+'</h3><div id="homeCashflow"></div></div>'+
+      fpoHTML()+
+    '</div><div>'+
+      '<div class="dash-card"><h3>'+L("Setup checklist","सेटअप चेकलिस्ट")+" · "+done+"/"+steps.length+'</h3><div class="progress"><i style="width:'+Math.round(done/steps.length*100)+'%"></i></div>'+
+        '<ul class="onboard">'+steps.map(function(s,i){
+          return '<li class="'+(s.done?"done":"")+'"><span class="tick">'+(s.done?"✓":(i+1))+'</span><span><span class="ot">'+L(s.en,s.hi)+'</span><span class="os">'+L(s.sen,s.shi)+"</span></span>"+
+            (s.done?"":'<button type="button" class="btn ghost small" data-saas-go="'+s.act+'" data-saas-tab="'+(s.tab||"")+'">'+L("Do it","करें")+"</button>")+"</li>";
+        }).join("")+"</ul></div>"+
+      '<div class="dash-card"><h3>'+L("Quick actions","त्वरित कार्य")+'</h3><div class="quick">'+
+        [["pipeline","🌱 "+L("Season pipeline","मौसम पाइपलाइन")],["buyers","🤝 "+L("Buyer CRM","खरीदार CRM")],
+         ["calendar","📅 "+L("Calendar & map","कैलेंडर व नक्शा")],["reports","📊 "+L("Reports & data","रिपोर्ट व डेटा")]]
+        .map(function(q){return '<button type="button" data-saas-open="'+q[0]+'">'+q[1]+"</button>";}).join("")+
+      "</div></div>"+
+      '<div class="dash-card"><h3>'+L("Recent activity","हाल की गतिविधि")+"</h3>"+activityHTML(5)+"</div>"+
+    "</div></div></div>";
+  bindSaasButtons(box);
+  renderCashflow("homeCashflow");
+  updateBell();
+}
+function bindSaasButtons(scope){
+  (scope||document).querySelectorAll("[data-saas-open]").forEach(function(b){
+    b.onclick=function(){ openSaas(b.getAttribute("data-saas-open")); };
+  });
+  (scope||document).querySelectorAll("[data-saas-go]").forEach(function(b){
+    b.onclick=function(){
+      var act=b.getAttribute("data-saas-go"), tab=b.getAttribute("data-saas-tab");
+      if(act==="saas") openSaas(tab||"dash"); else openModule(act);
+    };
+  });
+  (scope||document).querySelectorAll("[data-saas-switch]").forEach(function(b){
+    b.onclick=function(){ switchProfile(b.getAttribute("data-saas-switch")); };
+  });
+}
+
+/* ---------- SaaS module ---------- */
+var saasTab="dash";
+var SAAS_TABS=[
+  ["dash","Dashboard","डैशबोर्ड"],["pipeline","Season Pipeline","मौसम पाइपलाइन"],
+  ["buyers","Buyer CRM","खरीदार CRM"],["calendar","Calendar · Map · Tasks","कैलेंडर · नक्शा · काम"],
+  ["reports","Reports & Data","रिपोर्ट व डेटा"],["cloud","Cloud · Plan · Settings","क्लाउड · प्लान · सेटिंग"]
+];
+function openSaas(tab){ saasTab=tab||"dash"; openModule("saas"); }
+function renderSaas(){
+  var root=$("saasRoot"); if(!root) return;
+  ensureSaas();
+  root.innerHTML=
+    '<div class="mod-head"><h2>'+L("SaaS Workspace — your farm, run like a business","SaaS Workspace — खेत, व्यवसाय की तरह चलाएँ")+"</h2>"+
+    '<p class="why">'+L("Season pipeline, buyer CRM, calendar, farm map, reports and cloud-ready sync — built on your real entries. Free core, no login needed. Cloud activates only when you connect your own free Supabase project.",
+      "मौसम पाइपलाइन, खरीदार CRM, कैलेंडर, खेत नक्शा, रिपोर्ट और क्लाउड-तैयार सिंक — आपकी असली एंट्री पर आधारित। मुफ़्त कोर, लॉगिन ज़रूरी नहीं। क्लाउड तभी चालू होगा जब आप अपना मुफ़्त Supabase प्रोजेक्ट जोड़ेंगे।")+"</p></div>"+
+    '<div class="tabs" role="tablist">'+SAAS_TABS.map(function(t){
+      return '<button type="button" class="'+(saasTab===t[0]?"on":"")+'" data-saas-tabbtn="'+t[0]+'">'+L(t[1],t[2])+"</button>";
+    }).join("")+"</div>"+
+    '<div id="saasPane"></div>';
+  root.querySelectorAll("[data-saas-tabbtn]").forEach(function(b){
+    b.onclick=function(){ saasTab=b.getAttribute("data-saas-tabbtn"); renderSaas(); };
+  });
+  ({dash:saasDash,pipeline:saasPipeline,buyers:saasBuyers,calendar:saasCalendar,reports:saasReports,cloud:saasCloud}[saasTab]||saasDash)();
+  labelize();
+}
+function saasDash(){
+  var pane=$("saasPane");
+  pane.innerHTML=kpiHTML()+
+    '<div class="dash-cols"><div>'+
+    '<div class="dash-card"><h3>'+L("Cashflow — income vs cost","कैशफ्लो — आय बनाम खर्च")+'</h3><div id="saasCashflow"></div>'+
+    '<p class="libstat">'+L("Powered by Apache ECharts (lazy-loaded).","Apache ECharts द्वारा (आवश्यकता पर लोड)।")+"</p></div>"+
+    fpoHTML()+
+    '<div class="dash-card"><h3>'+L("Due soon","जल्द देय")+"</h3>"+
+      (notifItems().length?notifItems().slice(0,8).map(function(n){
+        return '<div class="entry"><span class="grow"><b class="t">'+esc(n.title)+'</b><span class="sub">'+esc(n.sub)+"</span></span></div>";
+      }).join(""):emptyBox("Nothing due in the next 7 days. Add due dates to payments, claims and tasks.","अगले 7 दिन में कुछ देय नहीं। पेमेंट, दावे व कामों में तारीख़ जोड़ें।"))+
+    "</div></div><div>"+
+    '<div class="dash-card"><h3>'+L("Recent activity","हाल की गतिविधि")+"</h3>"+activityHTML(10)+"</div>"+
+    '<div class="dash-card"><h3>'+L("Workspace","Workspace")+"</h3>"+
+      '<div class="field"><label>'+L("Switch farmer / FPO workspace","किसान / FPO Workspace बदलें")+'</label><select id="saasWsSwitch">'+
+      DB.profiles.map(function(p){return '<option value="'+esc(p.id)+'"'+(p.id===DB.activeProfileId?" selected":"")+">"+esc(profileDisplayName(p))+(p.village?" · "+esc(p.village):"")+"</option>";}).join("")+
+      '</select></div><button type="button" class="btn ghost small" data-open="track">'+L("Add / manage profiles →","प्रोफ़ाइल जोड़ें / प्रबंधन →")+"</button></div>"+
+    "</div></div>";
+  bindOpenButtons(); bindSaasButtons(pane);
+  var sw=$("saasWsSwitch"); if(sw) sw.onchange=function(){ switchProfile(sw.value); };
+  renderCashflow("saasCashflow");
+}
+/* ----- Pipeline kanban ----- */
+function saasPipeline(){
+  var pane=$("saasPane");
+  pane.innerHTML=
+    '<div class="card"><h3>'+L("Start a crop season","फसल मौसम शुरू करें")+"</h3>"+
+    '<div class="frow">'+
+    '<div class="field"><label>'+L("Crop","फसल")+'</label><input id="snCrop" type="text" placeholder="'+L("e.g. Soybean","उदाहरण सोयाबीन")+'"></div>'+
+    '<div class="field"><label>'+L("Land (acre)","ज़मीन (एकड़)")+'</label><input id="snAcres" type="number" inputmode="decimal" min="0" placeholder="2"></div>'+
+    '<div class="field"><label>'+L("Season","मौसम")+'</label><select id="snSeason">'+seasonOptionsHTML(false,state.currentSeason)+"</select></div>"+
+    '<div class="field"><label>'+L("Target / due date","लक्ष्य / तारीख़")+'</label><input id="snDue" type="date"></div></div>'+
+    '<div class="field"><label>'+L("Note (optional)","नोट (वैकल्पिक)")+'</label><input id="snNote" type="text" placeholder="'+L("e.g. Plot near well","उदाहरण कुएँ के पास वाला खेत")+'"></div>'+
+    '<button type="button" class="btn" id="snAdd">'+L("+ Add season to pipeline","+ मौसम पाइपलाइन में जोड़ें")+"</button>"+
+    '<div class="note">'+L("Move each season stage by stage: Plan → Input → Labour → Irrigation → Harvest → Sale → Payment. On phone use ◀ ▶ buttons; on computer you can also drag cards.",
+      "हर मौसम चरण-दर-चरण बढ़ाएँ: योजना → इनपुट → मज़दूरी → सिंचाई → कटाई → बिक्री → पेमेंट। फोन पर ◀ ▶ बटन; कंप्यूटर पर कार्ड खींच भी सकते हैं।")+"</div></div>"+
+    '<div class="kanban" id="kanban">'+STAGES.map(function(st,i){
+      var cards=state.seasons.filter(function(s){return (s.stage||0)===i;});
+      return '<div class="kcol" data-kcol="'+i+'"><h4>'+L(st[1],st[2])+'<span class="badge">'+cards.length+'</span></h4><div class="kc">'+
+        L("Stage","चरण")+" "+(i+1)+"/"+STAGES.length+"</div>"+
+        (cards.length?cards.map(function(s){
+          return '<div class="kcard" draggable="true" data-kcard="'+esc(s.id)+'"><b>'+esc(s.crop||"—")+'</b><span class="sub">'+
+            esc(seasonLabel(s.season))+(s.acres?" · "+s.acres+" "+L("acre","एकड़"):"")+(s.due?"<br/>📅 "+esc(fmtDate(s.due))+" · "+esc(relDay(s.due)):"")+
+            (s.note?"<br/>"+esc(s.note):"")+'</span><div class="pbar"><i style="width:'+Math.round(((s.stage||0)+1)/STAGES.length*100)+'%"></i></div>'+
+            '<div class="moves"><button type="button" data-kmove="-1" data-kid="'+esc(s.id)+'" '+(i===0?"disabled":"")+' aria-label="Back">◀</button>'+
+            '<button type="button" data-kdel="'+esc(s.id)+'" aria-label="'+L("Delete","डिलीट")+'">🗑</button>'+
+            '<button type="button" data-kmove="1" data-kid="'+esc(s.id)+'" '+(i===STAGES.length-1?"disabled":"")+' aria-label="Next">▶</button></div></div>';
+        }).join(""):'<div class="empty" style="padding:14px 8px">'+L("Empty","खाली")+"</div>")+
+      "</div>";
+    }).join("")+"</div>";
+  $("snAdd").onclick=function(){
+    var crop=val("snCrop").trim();
+    if(!crop){ markInvalid("snCrop",L("Write crop name, e.g. Soybean","फसल नाम लिखें, जैसे सोयाबीन")); return; }
+    state.seasons.unshift({id:uid(),createdAt:Date.now(),crop:crop,acres:num("snAcres"),season:val("snSeason")||state.currentSeason,due:val("snDue"),note:val("snNote").trim(),stage:0});
+    logActivity("Season started: "+crop+" (Plan)","मौसम शुरू: "+crop+" (योजना)");
+    save(); renderSaas(); toast(L("Season added to pipeline ✓","मौसम पाइपलाइन में जुड़ा ✓"));
+  };
+  pane.querySelectorAll("[data-kmove]").forEach(function(b){
+    b.onclick=function(){ moveSeason(b.getAttribute("data-kid"),parseInt(b.getAttribute("data-kmove"),10)); };
+  });
+  pane.querySelectorAll("[data-kdel]").forEach(function(b){
+    b.onclick=function(){
+      var id=b.getAttribute("data-kdel");
+      askConfirm(L("Delete this season card?","यह मौसम कार्ड डिलीट करें?"),"",function(){
+        state.seasons=state.seasons.filter(function(s){return s.id!==id;}); save(); renderSaas();
+      });
+    };
+  });
+  pane.querySelectorAll("[data-kcard]").forEach(function(card){
+    card.addEventListener("dragstart",function(e){ e.dataTransfer.setData("text/plain",card.getAttribute("data-kcard")); });
+  });
+  pane.querySelectorAll("[data-kcol]").forEach(function(col){
+    col.addEventListener("dragover",function(e){ e.preventDefault(); });
+    col.addEventListener("drop",function(e){
+      e.preventDefault();
+      var id=e.dataTransfer.getData("text/plain"), target=parseInt(col.getAttribute("data-kcol"),10);
+      var s=state.seasons.filter(function(x){return x.id===id;})[0];
+      if(s&&s.stage!==target){ s.stage=target; logActivity("Season "+s.crop+" → "+stageLabel(target),"मौसम "+s.crop+" → "+stageLabel(target)); save(); renderSaas(); }
+    });
+  });
+}
+function moveSeason(id,dir){
+  var s=state.seasons.filter(function(x){return x.id===id;})[0]; if(!s) return;
+  s.stage=Math.max(0,Math.min(STAGES.length-1,(s.stage||0)+dir));
+  logActivity("Season "+s.crop+" → "+stageLabel(s.stage),"मौसम "+s.crop+" → "+stageLabel(s.stage));
+  save(); renderSaas(); renderDashHome();
+}
+/* ----- Buyer CRM ----- */
+function buyerStats(name){
+  var ps=state.payments.filter(function(p){return (p.buyer||"").trim().toLowerCase()===(name||"").trim().toLowerCase();});
+  return {count:ps.length,total:ps.reduce(function(s,p){return s+(p.total||0);},0),
+    received:ps.reduce(function(s,p){return s+Math.min(p.received||0,p.total||0);},0),
+    pending:ps.reduce(function(s,p){return s+Math.max(0,(p.total||0)-(p.received||0));},0)};
+}
+function saasBuyers(){
+  var pane=$("saasPane");
+  var sorted=state.buyers.slice().sort(function(a,b){return (b.quote||0)-(a.quote||0);});
+  pane.innerHTML=
+    '<div class="card"><h3>'+L("Add buyer / quote","खरीदार / भाव जोड़ें")+"</h3>"+
+    '<div class="frow">'+
+    '<div class="field"><label>'+L("Buyer name","खरीदार नाम")+'</label><input id="byName" type="text" placeholder="'+L("e.g. Sharma Traders","उदाहरण शर्मा ट्रेडर्स")+'"></div>'+
+    '<div class="field"><label>'+L("Phone / WhatsApp (optional)","फोन / WhatsApp (वैकल्पिक)")+'</label><input id="byPhone" type="tel" inputmode="tel" placeholder="98XXXXXXXX"></div>'+
+    '<div class="field"><label>'+L("Village / mandi","गाँव / मंडी")+'</label><input id="byVillage" type="text"></div>'+
+    '<div class="field"><label>'+L("Crop","फसल")+'</label><input id="byCrop" type="text" placeholder="'+L("e.g. Soybean","उदाहरण सोयाबीन")+'"></div>'+
+    '<div class="field"><label>'+L("Quote (₹/quintal)","भाव (₹/क्विंटल)")+'</label><input id="byQuote" type="number" inputmode="decimal" min="0" placeholder="5400"></div>'+
+    '<div class="field"><label>'+L("Quantity they want (quintal)","चाही गई मात्रा (क्विंटल)")+'</label><input id="byQty" type="number" inputmode="decimal" min="0"></div></div>'+
+    '<div class="field"><label>'+L("Note — payment days, commission, quality…","नोट — पेमेंट दिन, कमीशन, गुणवत्ता…")+'</label><input id="byNote" type="text"></div>'+
+    '<button type="button" class="btn" id="byAdd">'+L("+ Save buyer","+ खरीदार सेव करें")+"</button></div>"+
+    (sorted.length?'<div class="crm-grid">'+sorted.map(function(b,i){
+      var st=buyerStats(b.name);
+      var phone=(b.phone||"").replace(/\D/g,"");
+      return '<div class="buyer"><h4>'+esc(b.name)+(i===0&&b.quote?' <span class="badge">'+L("Best quote","सबसे अच्छा भाव")+"</span>":"")+"</h4>"+
+        '<div class="quote">'+(b.quote?inr(b.quote)+'<span style="font-size:.95rem;color:var(--muted)"> /'+L("quintal","क्विंटल")+"</span>":"—")+"</div>"+
+        '<p style="color:var(--muted);margin:6px 0">'+esc([b.crop,b.village,b.qty?b.qty+" q":""].filter(Boolean).join(" · "))+(b.note?"<br/>"+esc(b.note):"")+"</p>"+
+        '<div class="kv"><span>'+L("Deals tracked","ट्रैक सौदे")+"</span><b>"+st.count+"</b></div>"+
+        '<div class="kv"><span>'+L("Received","मिला")+'</span><b class="pos">'+inr(st.received)+"</b></div>"+
+        '<div class="kv"><span>'+L("Still pending","अभी बाकी")+'</span><b class="'+(st.pending?"neg":"")+'">'+inr(st.pending)+"</b></div>"+
+        '<div class="btnrow">'+
+        (phone.length>=10?'<a class="btn small amber" target="_blank" rel="noopener" href="https://wa.me/'+(phone.length===10?"91"+phone:phone)+'?text='+encodeURIComponent(L("Namaste, regarding "+(b.crop||"crop")+" sale — your quote was ₹"+(b.quote||"")+"/quintal. Please confirm final rate and payment day.","नमस्ते, "+(b.crop||"फसल")+" बिक्री बारे — आपका भाव ₹"+(b.quote||"")+"/क्विंटल था। कृपया अंतिम भाव व पेमेंट दिन बताएँ।"))+'">WhatsApp</a>':"")+
+        '<button type="button" class="btn ghost small" data-byfair="'+esc(b.id)+'">'+L("Check net price →","शुद्ध भाव जाँचें →")+"</button>"+
+        '<button type="button" class="btn danger small" data-bydel="'+esc(b.id)+'">🗑</button></div></div>';
+    }).join("")+"</div>"
+    :'<div class="card">'+emptyBox("No buyers yet. Save every quote you get — mandi, trader, FPO — then compare truly in Fair Price Desk.","अभी खरीदार नहीं। मिला हर भाव सेव करें — मंडी, व्यापारी, FPO — फिर सही भाव डेस्क में सच तुलना करें।")+"</div>");
+  $("byAdd").onclick=function(){
+    var name=val("byName").trim();
+    if(!name){ markInvalid("byName",L("Write buyer name","खरीदार नाम लिखें")); return; }
+    state.buyers.unshift({id:uid(),createdAt:Date.now(),season:state.currentSeason,name:name,phone:val("byPhone").trim(),
+      village:val("byVillage").trim(),crop:val("byCrop").trim(),quote:num("byQuote"),qty:num("byQty"),note:val("byNote").trim(),date:todayStr()});
+    logActivity("Buyer saved: "+name+(num("byQuote")?" @ "+inr(num("byQuote"))+"/q":""),"खरीदार सेव: "+name+(num("byQuote")?" @ "+inr(num("byQuote"))+"/क्विंटल":""));
+    save(); renderSaas(); toast(L("Buyer saved ✓","खरीदार सेव ✓"));
+  };
+  pane.querySelectorAll("[data-bydel]").forEach(function(b){
+    b.onclick=function(){
+      var id=b.getAttribute("data-bydel");
+      askConfirm(L("Delete this buyer?","यह खरीदार डिलीट करें?"),L("Payment history entries stay safe.","पेमेंट इतिहास एंट्री सुरक्षित रहेगी।"),function(){
+        state.buyers=state.buyers.filter(function(x){return x.id!==id;}); save(); renderSaas();
+      });
+    };
+  });
+  pane.querySelectorAll("[data-byfair]").forEach(function(b){
+    b.onclick=function(){
+      var buyer=state.buyers.filter(function(x){return x.id===b.getAttribute("data-byfair");})[0];
+      openModule("fair");
+      setTimeout(function(){
+        var nameEl=document.querySelector('[data-optname="0"]'), priceEl=document.querySelector('[data-opt="0"][data-field="price"]');
+        if(buyer&&nameEl) nameEl.value=buyer.name;
+        if(buyer&&priceEl&&buyer.quote) priceEl.value=buyer.quote;
+        if(typeof calcFair==="function") calcFair();
+        toast(L("Quote filled in Fair Price — add transport & commission","भाव सही भाव में भर गया — ट्रांसपोर्ट व कमीशन जोड़ें"));
+      },80);
+    };
+  });
+}
+
+/* ----- Calendar · Map · Tasks · Documents ----- */
+function calendarEvents(){
+  ensureSaas();
+  var ev=[];
+  buildReminders(state,todayStr()).filter(function(r){return r.date;}).forEach(function(r){
+    ev.push({title:kindLabel(r.kind)+": "+r.title,start:r.date,color:r.daysLeft<0?"#b91c1c":"#166534"});
+  });
+  state.tasks.filter(function(t){return t.due;}).forEach(function(t){
+    ev.push({title:"✓ "+t.text,start:t.due,color:t.done?"#6b7280":"#b45309"});
+  });
+  state.seasons.filter(function(s){return s.due;}).forEach(function(s){
+    ev.push({title:"🌱 "+s.crop+" · "+stageLabel(s.stage),start:s.due,color:"#1d4ed8"});
+  });
+  return ev;
+}
+function saasCalendar(){
+  var pane=$("saasPane");
+  pane.innerHTML=
+    '<div class="card"><h3>'+L("Farm calendar","खेत कैलेंडर")+'</h3><div id="fullCal"></div><div id="calFallback"></div>'+
+    '<p class="libstat">'+L("Powered by FullCalendar (lazy-loaded). Events come from your payments, claims, tasks and seasons.","FullCalendar द्वारा (आवश्यकता पर लोड)। इवेंट आपके पेमेंट, दावे, काम व मौसम से आते हैं।")+"</p></div>"+
+    '<div class="cols"><div class="card"><h3>'+L("Tasks with due dates","तारीख़ वाले काम")+"</h3>"+
+    '<div class="frow"><div class="field"><label>'+L("Task","काम")+'</label><input id="tkText" type="text" placeholder="'+L("e.g. Book harvest workers","उदाहरण कटाई मज़दूर बुक करें")+'"></div>'+
+    '<div class="field"><label>'+L("Due date","तारीख़")+'</label><input id="tkDue" type="date"></div></div>'+
+    '<button type="button" class="btn small" id="tkAdd">'+L("+ Add task","+ काम जोड़ें")+'</button><div style="margin-top:14px" id="taskList"></div></div>'+
+    '<div class="card"><h3>'+L("Documents vault (list)","दस्तावेज़ तिजोरी (सूची)")+"</h3>"+
+    '<p style="color:var(--muted);margin-top:0">'+L("List your important papers and where they are kept. Only names/notes are saved here — keep originals safe at home / DigiLocker.",
+      "ज़रूरी कागज़ और वे कहाँ रखे हैं, सूची बनाएँ। यहाँ सिर्फ़ नाम/नोट सेव होता है — असली कागज़ घर / DigiLocker में सुरक्षित रखें।")+"</p>"+
+    '<div class="frow"><div class="field"><label>'+L("Document name","दस्तावेज़ नाम")+'</label><input id="dcName" type="text" placeholder="'+L("e.g. Khasra / PMFBY receipt","उदाहरण खसरा / PMFBY रसीद")+'"></div>'+
+    '<div class="field"><label>'+L("Kept where / note","कहाँ रखा / नोट")+'</label><input id="dcNote" type="text" placeholder="'+L("e.g. Steel box, home","उदाहरण घर, लोहे का बक्सा")+'"></div></div>'+
+    '<button type="button" class="btn small" id="dcAdd">'+L("+ Add document","+ दस्तावेज़ जोड़ें")+'</button><div style="margin-top:14px" id="docList"></div></div></div>'+
+    '<div class="card"><h3>'+L("Farm → Mandi map & transport cost","खेत → मंडी नक्शा व ट्रांसपोर्ट लागत")+"</h3>"+
+    '<p style="color:var(--muted);margin-top:0">'+L("Pin your farm and mandi, get road distance (OSRM free routing) and true transport cost per quintal — then use it in Fair Price Desk. Map by Leaflet + OpenStreetMap.",
+      "खेत व मंडी पिन करें, सड़क दूरी (OSRM मुफ़्त रूटिंग) व प्रति क्विंटल असली ट्रांसपोर्ट लागत पाएँ — फिर सही भाव डेस्क में इस्तेमाल करें। नक्शा Leaflet + OpenStreetMap से।")+"</p>"+
+    '<div id="farmMap"></div><div id="mapFallback"></div>'+
+    '<div class="frow" style="margin-top:14px">'+
+    '<div class="field"><label>'+L("Farm latitude","खेत अक्षांश (lat)")+'</label><input id="mapFarmLat" type="number" step="any" placeholder="23.20"></div>'+
+    '<div class="field"><label>'+L("Farm longitude","खेत देशांतर (lon)")+'</label><input id="mapFarmLon" type="number" step="any" placeholder="77.08"></div>'+
+    '<div class="field"><label>'+L("Mandi latitude","मंडी अक्षांश (lat)")+'</label><input id="mapMandiLat" type="number" step="any"></div>'+
+    '<div class="field"><label>'+L("Mandi longitude","मंडी देशांतर (lon)")+'</label><input id="mapMandiLon" type="number" step="any"></div>'+
+    '<div class="field"><label>'+L("Vehicle cost (₹ per km, full load)","वाहन लागत (₹ प्रति किमी, पूरा लोड)")+'</label><input id="mapRate" type="number" inputmode="decimal" min="0" placeholder="45"></div>'+
+    '<div class="field"><label>'+L("Load (quintal)","लोड (क्विंटल)")+'</label><input id="mapQty" type="number" inputmode="decimal" min="0" placeholder="20"></div></div>'+
+    '<div class="btnrow"><button type="button" class="btn ghost small" id="mapLocate">📍 '+L("Use my location as farm","मेरी लोकेशन = खेत")+'</button>'+
+    '<button type="button" class="btn small" id="mapCalc">'+L("Calculate distance & cost","दूरी व लागत निकालें")+"</button></div>"+
+    '<div id="mapResult" style="margin-top:14px" aria-live="polite"></div></div>';
+  renderTasks(); renderDocs(); initCalendar(); initMap();
+  $("tkAdd").onclick=function(){
+    var text=val("tkText").trim();
+    if(!text){ markInvalid("tkText",L("Write the task","काम लिखें")); return; }
+    state.tasks.unshift({id:uid(),createdAt:Date.now(),season:state.currentSeason,text:text,due:val("tkDue"),done:false,date:todayStr()});
+    logActivity("Task added: "+text,"काम जुड़ा: "+text); save(); renderSaas();
+  };
+  $("dcAdd").onclick=function(){
+    var name=val("dcName").trim();
+    if(!name){ markInvalid("dcName",L("Write document name","दस्तावेज़ नाम लिखें")); return; }
+    state.documents.unshift({id:uid(),createdAt:Date.now(),season:state.currentSeason,name:name,note:val("dcNote").trim(),date:todayStr()});
+    logActivity("Document listed: "+name,"दस्तावेज़ सूची: "+name); save(); renderSaas();
+  };
+  $("mapLocate").onclick=function(){
+    if(!navigator.geolocation){ toast(L("Location not available on this device","इस डिवाइस पर लोकेशन उपलब्ध नहीं")); return; }
+    navigator.geolocation.getCurrentPosition(function(pos){
+      $("mapFarmLat").value=pos.coords.latitude.toFixed(6);
+      $("mapFarmLon").value=pos.coords.longitude.toFixed(6);
+      toast(L("Farm location set ✓ Now add mandi lat/lon","खेत लोकेशन सेट ✓ अब मंडी lat/lon जोड़ें"));
+      initMap(true);
+    },function(){ toast(L("Location permission denied — type lat/lon manually","लोकेशन अनुमति नहीं मिली — lat/lon खुद लिखें")); });
+  };
+  $("mapCalc").onclick=calcMapDistance;
+}
+function renderTasks(){
+  var box=$("taskList"); if(!box) return;
+  var list=state.tasks.slice().sort(function(a,b){ return (a.done-b.done)||String(a.due||"9999").localeCompare(String(b.due||"9999")); });
+  box.innerHTML=list.length?list.map(function(t){
+    return '<div class="entry"><span class="grow"><b class="t '+(t.done?"task-done":"")+'">'+esc(t.text)+'</b><span class="sub">'+
+      (t.due?esc(fmtDate(t.due))+" · "+esc(relDay(t.due)):L("No date","तारीख़ नहीं"))+'</span></span>'+
+      '<button type="button" class="btn ghost small" data-tktoggle="'+esc(t.id)+'">'+(t.done?L("Undo","वापस"):L("Done ✓","हो गया ✓"))+'</button>'+
+      '<button type="button" class="del" data-tkdel="'+esc(t.id)+'" aria-label="'+L("Delete","डिलीट")+'">🗑</button></div>';
+  }).join(""):emptyBox("No tasks yet.","अभी कोई काम नहीं।");
+  box.querySelectorAll("[data-tktoggle]").forEach(function(b){
+    b.onclick=function(){
+      var t=state.tasks.filter(function(x){return x.id===b.getAttribute("data-tktoggle");})[0];
+      if(t){ t.done=!t.done; if(t.done) logActivity("Task done: "+t.text,"काम पूरा: "+t.text); save(); renderSaas(); }
+    };
+  });
+  box.querySelectorAll("[data-tkdel]").forEach(function(b){
+    b.onclick=function(){ state.tasks=state.tasks.filter(function(x){return x.id!==b.getAttribute("data-tkdel");}); save(); renderSaas(); };
+  });
+}
+function renderDocs(){
+  var box=$("docList"); if(!box) return;
+  box.innerHTML=state.documents.length?state.documents.map(function(d){
+    return '<div class="entry"><span class="grow"><b class="t">📄 '+esc(d.name)+'</b><span class="sub">'+esc(d.note||"")+(d.date?" · "+esc(fmtDate(d.date)):"")+'</span></span>'+
+      '<button type="button" class="del" data-dcdel="'+esc(d.id)+'" aria-label="'+L("Delete","डिलीट")+'">🗑</button></div>';
+  }).join(""):emptyBox("No documents listed yet — Khasra, KCC passbook, PMFBY receipt…","अभी दस्तावेज़ सूची खाली — खसरा, KCC पासबुक, PMFBY रसीद…");
+  box.querySelectorAll("[data-dcdel]").forEach(function(b){
+    b.onclick=function(){ state.documents=state.documents.filter(function(x){return x.id!==b.getAttribute("data-dcdel");}); save(); renderSaas(); };
+  });
+}
+var fullCalInst=null;
+function initCalendar(){
+  var el=$("fullCal"); if(!el) return;
+  loadLib("dayjs").catch(function(){});
+  loadLib("fullcalendar").then(function(FC){
+    if(!document.body.contains(el)) return;
+    if(fullCalInst) fullCalInst.destroy();
+    fullCalInst=new FC.Calendar(el,{
+      initialView:window.innerWidth<640?"listMonth":"dayGridMonth",
+      locale:state.lang==="hi"?"hi":"en",
+      height:"auto",
+      headerToolbar:{left:"prev,next today",center:"title",right:"dayGridMonth,listMonth"},
+      events:calendarEvents()
+    });
+    fullCalInst.render();
+  }).catch(function(){
+    el.style.display="none";
+    var fb=$("calFallback"); if(!fb) return;
+    var ev=calendarEvents().sort(function(a,b){return String(a.start).localeCompare(String(b.start));});
+    fb.innerHTML=(ev.length?ev.map(function(e){
+      return '<div class="entry"><span class="grow"><b class="t">'+esc(e.title)+'</b><span class="sub">'+esc(fmtDate(e.start))+" · "+esc(relDay(e.start))+"</span></span></div>";
+    }).join(""):emptyBox("No dated events yet.","अभी तारीख़ वाला इवेंट नहीं।"))+
+    '<div class="note">'+L("Calendar library could not load (offline?) — same events as a list.","कैलेंडर लाइब्रेरी लोड नहीं हुई (ऑफलाइन?) — वही इवेंट सूची में।")+"</div>";
+  });
+}
+var leafletMap=null, leafletMarkers=[];
+function mapCoords(){
+  var f=[parseFloat(val("mapFarmLat")),parseFloat(val("mapFarmLon"))];
+  var m=[parseFloat(val("mapMandiLat")),parseFloat(val("mapMandiLon"))];
+  return {farm:f,mandi:m,okF:isFinite(f[0])&&isFinite(f[1]),okM:isFinite(m[0])&&isFinite(m[1])};
+}
+function initMap(refresh){
+  var el=$("farmMap"); if(!el) return;
+  loadLib("leaflet").then(function(Lf){
+    if(!document.body.contains(el)) return;
+    if(leafletMap){ leafletMap.remove(); leafletMap=null; }
+    var c=mapCoords();
+    var center=c.okF?c.farm:(c.okM?c.mandi:[22.5,78.9]);
+    leafletMap=Lf.map(el).setView(center,c.okF||c.okM?11:5);
+    Lf.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap contributors"}).addTo(leafletMap);
+    leafletMarkers=[];
+    if(c.okF) leafletMarkers.push(Lf.marker(c.farm).addTo(leafletMap).bindPopup(L("Farm","खेत")));
+    if(c.okM) leafletMarkers.push(Lf.marker(c.mandi).addTo(leafletMap).bindPopup(L("Mandi","मंडी")));
+    if(c.okF&&c.okM){
+      Lf.polyline([c.farm,c.mandi],{color:"#166534",weight:3,dashArray:"6 6"}).addTo(leafletMap);
+      leafletMap.fitBounds([c.farm,c.mandi],{padding:[36,36]});
+    }
+    leafletMap.on("click",function(e){
+      var target=(!val("mapFarmLat"))?["mapFarmLat","mapFarmLon"]:["mapMandiLat","mapMandiLon"];
+      $(target[0]).value=e.latlng.lat.toFixed(6); $(target[1]).value=e.latlng.lng.toFixed(6);
+      toast(target[0]==="mapFarmLat"?L("Farm pin set ✓ Tap again for mandi pin","खेत पिन सेट ✓ मंडी पिन के लिए फिर दबाएँ"):L("Mandi pin set ✓ Now calculate","मंडी पिन सेट ✓ अब निकालें"));
+      initMap(true);
+    });
+    setTimeout(function(){ if(leafletMap) leafletMap.invalidateSize(); },120);
+  }).catch(function(){
+    el.style.display="none";
+    var fb=$("mapFallback");
+    if(fb) fb.innerHTML='<div class="warn">⚠ '+L("Map could not load (offline or blocked). Type farm & mandi lat/lon below — distance and cost still calculate.",
+      "नक्शा लोड नहीं हुआ (ऑफलाइन या ब्लॉक)। नीचे खेत व मंडी lat/lon लिखें — दूरी व लागत फिर भी निकलेगी।")+"</div>";
+  });
+}
+function haversineKm(a,b){
+  var R=6371,dLat=(b[0]-a[0])*Math.PI/180,dLon=(b[1]-a[1])*Math.PI/180;
+  var h=Math.sin(dLat/2)*Math.sin(dLat/2)+Math.cos(a[0]*Math.PI/180)*Math.cos(b[0]*Math.PI/180)*Math.sin(dLon/2)*Math.sin(dLon/2);
+  return 2*R*Math.asin(Math.sqrt(h));
+}
+function calcMapDistance(){
+  var c=mapCoords(), out=$("mapResult");
+  if(!c.okF||!c.okM){ out.innerHTML='<div class="warn">⚠ '+L("Add both farm and mandi lat/lon — tap the map, use my location, or type coordinates.","खेत व मंडी दोनों lat/lon जोड़ें — नक्शा दबाएँ, मेरी लोकेशन इस्तेमाल करें, या निर्देशांक लिखें।")+"</div>"; return; }
+  initMap(true);
+  out.innerHTML='<div class="skel"></div><p class="libstat">'+L("Asking OSRM free routing for road distance…","OSRM मुफ़्त रूटिंग से सड़क दूरी पूछ रहे हैं…")+"</p>";
+  var straight=haversineKm(c.farm,c.mandi);
+  loadLib("turf").then(function(turf){
+    try{ straight=turf.distance(turf.point([c.farm[1],c.farm[0]]),turf.point([c.mandi[1],c.mandi[0]]),{units:"kilometers"}); }catch(e){}
+  }).catch(function(){}).then(function(){
+    var url="https://router.project-osrm.org/route/v1/driving/"+c.farm[1]+","+c.farm[0]+";"+c.mandi[1]+","+c.mandi[0]+"?overview=false";
+    return fetch(url).then(function(r){ if(!r.ok) throw new Error("osrm "+r.status); return r.json(); })
+      .then(function(j){
+        if(!j.routes||!j.routes[0]) throw new Error("no route");
+        return {roadKm:j.routes[0].distance/1000,mins:j.routes[0].duration/60,source:"OSRM"};
+      }).catch(function(){ return {roadKm:null,mins:null,source:"straight"}; });
+  }).then(function(res){
+    var km=res.roadKm!=null?res.roadKm:straight*1.3;
+    var rate=num("mapRate"), qty=num("mapQty");
+    var roundTrip=km*2, totalCost=rate?roundTrip*rate:0, perQ=(rate&&qty)?totalCost/qty:0;
+    out.innerHTML=verdictBox(
+      (res.roadKm!=null
+        ? L("Road distance (OSRM): ","सड़क दूरी (OSRM): ")+km.toFixed(1)+" km"+(res.mins?" · ~"+Math.round(res.mins)+" "+L("min one way","मिनट एक तरफ"):"")
+        : L("Road routing unavailable — estimated road distance: ","सड़क रूटिंग उपलब्ध नहीं — अनुमानित सड़क दूरी: ")+km.toFixed(1)+" km ("+L("straight-line","सीधी दूरी")+" "+straight.toFixed(1)+" km × 1.3)"))+
+      '<div class="kv"><span>'+L("Round trip","आना-जाना")+"</span><b>"+roundTrip.toFixed(1)+" km</b></div>"+
+      (rate?'<div class="kv"><span>'+L("Transport total (full load)","ट्रांसपोर्ट कुल (पूरा लोड)")+"</span><b>"+inr(totalCost)+"</b></div>":"")+
+      (perQ?'<div class="kv"><span>'+L("Transport per quintal","प्रति क्विंटल ट्रांसपोर्ट")+"</span><b>"+inr(perQ)+"/q</b></div>":"")+
+      '<div class="note">'+L("Use Transport total in Fair Price Desk for this buyer. Confirm vehicle rate locally — toll, loading and return-load change it.",
+        "इस खरीदार के लिए ट्रांसपोर्ट कुल सही भाव डेस्क में इस्तेमाल करें। वाहन दर स्थानीय जाँचें — टोल, लोडिंग व वापसी लोड से बदलती है।")+"</div>"+
+      (totalCost?'<div class="btnrow"><button type="button" class="btn small" id="mapUseFair">'+L("Fill transport in Fair Price →","सही भाव में ट्रांसपोर्ट भरें →")+"</button></div>":"");
+    var btn=$("mapUseFair");
+    if(btn) btn.onclick=function(){
+      openModule("fair");
+      setTimeout(function(){
+        var t=document.querySelector('[data-opt="0"][data-field="transportTotal"]');
+        if(t) t.value=Math.round(totalCost);
+        if(qty&&$("fairQty")&&!$("fairQty").value) $("fairQty").value=qty;
+        if(typeof calcFair==="function") calcFair();
+        toast(L("Transport filled ✓","ट्रांसपोर्ट भर गया ✓"));
+      },80);
+    };
+    logActivity("Mandi distance calculated: "+km.toFixed(1)+" km","मंडी दूरी निकाली: "+km.toFixed(1)+" किमी");
+    save();
+  });
+}
+
+/* ----- Reports & Data engine ----- */
+function saasReports(){
+  var pane=$("saasPane"), t=saasTotals();
+  pane.innerHTML=
+    '<div class="card"><h3>'+L("Season report centre","मौसम रिपोर्ट केंद्र")+" — "+esc(seasonLabel(state.currentSeason))+"</h3>"+
+    kpiHTML()+
+    '<div class="kv"><span>'+L("Ledger income","खाता आय")+"</span><b>"+inr(t.ledgerIncome)+"</b></div>"+
+    '<div class="kv"><span>'+L("Payments received","पेमेंट मिला")+"</span><b>"+inr(t.received)+"</b></div>"+
+    '<div class="kv"><span>'+L("Ledger cost + labour + irrigation","खाता खर्च + मज़दूरी + सिंचाई")+"</span><b>"+inr(t.cost)+"</b></div>"+
+    '<div class="kv"><span>'+L("Net profit","शुद्ध लाभ")+'</span><b class="'+(t.profit>=0?"pos":"neg")+'">'+inr(t.profit)+"</b></div>"+
+    '<div class="btnrow">'+
+    '<button type="button" class="btn small" id="repPdf">📄 '+L("PDF report (jsPDF)","PDF रिपोर्ट (jsPDF)")+'</button>'+
+    '<button type="button" class="btn ghost small" id="repXlsx">📗 '+L("Excel workbook (SheetJS)","Excel वर्कबुक (SheetJS)")+'</button>'+
+    '<button type="button" class="btn ghost small" data-open="track">'+L("Backup · CSV · Print →","बैकअप · CSV · प्रिंट →")+"</button></div>"+
+    '<div class="note">'+L("PDF uses English labels (PDF fonts cannot print Devanagari reliably) — all numbers are your real entries. Hindi report: use Print in My Tracking.",
+      "PDF में English लेबल हैं (PDF फॉन्ट देवनागरी विश्वसनीय नहीं छापते) — सभी नंबर आपकी असली एंट्री हैं। हिंदी रिपोर्ट: मेरी ट्रैकिंग में प्रिंट इस्तेमाल करें।")+"</div></div>"+
+    '<div class="card"><h3>'+L("Import CSV — ledger or payments (PapaParse)","CSV आयात — खाता या पेमेंट (PapaParse)")+"</h3>"+
+    '<p style="color:var(--muted);margin-top:0">'+L("Bring old hisaab from Excel. Download a template, fill it, import — preview first, nothing is added until you confirm.",
+      "पुराना हिसाब Excel से लाएँ। टेम्पलेट डाउनलोड करें, भरें, आयात करें — पहले झलक, पुष्टि तक कुछ नहीं जुड़ता।")+"</p>"+
+    '<div class="frow"><div class="field"><label>'+L("Import as","किस रूप में आयात")+'</label><select id="csvKind">'+
+      '<option value="ledger">'+L("Ledger (income/cost)","खाता (आय/खर्च)")+'</option><option value="payments">'+L("Payments (buyer pending)","पेमेंट (खरीदार बाकी)")+"</option></select></div></div>"+
+    '<div class="btnrow" style="margin-top:0"><button type="button" class="btn ghost small" id="csvTemplate">'+L("⬇ CSV template","⬇ CSV टेम्पलेट")+"</button></div>"+
+    '<label class="filepick" style="margin-top:12px"><span>'+L("⬆ Choose CSV file","⬆ CSV फाइल चुनें")+'</span><input id="csvFile" type="file" accept=".csv,text/csv"></label>'+
+    '<div id="csvPreview" style="margin-top:14px"></div></div>'+
+    '<div class="card"><h3>'+L("Official mandi prices — Agmarknet / data.gov.in adapter","आधिकारिक मंडी भाव — Agmarknet / data.gov.in एडाप्टर")+"</h3>"+
+    '<p style="color:var(--muted);margin-top:0">'+L("With your own free data.gov.in API key, fetch dated official mandi price records (state + commodity). Prices are shown with their arrival date — never as a promise for your lot. Without a key, use Agmarknet / eNAM links in Online Tools.",
+      "अपनी मुफ़्त data.gov.in API कुंजी से तारीख़ सहित आधिकारिक मंडी भाव रिकॉर्ड लाएँ (राज्य + फसल)। भाव आवक तारीख़ सहित दिखेंगे — आपके माल का वादा कभी नहीं। कुंजी बिना, ऑनलाइन टूल में Agmarknet / eNAM लिंक इस्तेमाल करें।")+"</p>"+
+    '<div class="frow">'+
+    '<div class="field"><label>'+L("data.gov.in API key (device only)","data.gov.in API कुंजी (सिर्फ़ डिवाइस)")+'</label><input id="agKey" type="password" autocomplete="off" value="'+esc(saasSettings.agmarkKey||"")+'" placeholder="'+L("Paste your free key","अपनी मुफ़्त कुंजी पेस्ट करें")+'"></div>'+
+    '<div class="field"><label>'+L("State","राज्य")+'</label><input id="agState" type="text" placeholder="Madhya Pradesh"></div>'+
+    '<div class="field"><label>'+L("Commodity","फसल")+'</label><input id="agCommodity" type="text" placeholder="Soybean"></div>'+
+    '<div class="field"><label>'+L("District (optional)","ज़िला (वैकल्पिक)")+'</label><input id="agDistrict" type="text"></div></div>'+
+    '<details><summary>'+L("Advanced: resource ID","उन्नत: रिसोर्स ID")+'</summary><div class="field"><input id="agResource" type="text" value="'+esc(saasSettings.agmarkResource||"")+'"></div></details>'+
+    '<div class="btnrow"><button type="button" class="btn small" id="agFetch">'+L("Fetch dated prices","तारीख़ सहित भाव लाएँ")+'</button>'+
+    '<a class="btn ghost small" href="https://data.gov.in" target="_blank" rel="noopener">'+L("Get free key: data.gov.in ↗","मुफ़्त कुंजी लें: data.gov.in ↗")+"</a></div>"+
+    '<div id="agResult" style="margin-top:14px" aria-live="polite"></div></div>';
+  bindOpenButtons();
+  $("repPdf").onclick=exportPDF;
+  $("repXlsx").onclick=exportExcel;
+  $("csvTemplate").onclick=function(){
+    var kind=val("csvKind");
+    var rows=kind==="ledger"
+      ? [["type","category","amount","date","note"],["income","Soybean sale","25000",todayStr(),"Mandi sale 5 quintal"],["cost","Seed","4200",todayStr(),""]]
+      : [["buyer","total","received","due","note"],["Sharma Traders","108000","50000",todayStr(),"Soybean 20 quintal"]];
+    downloadText("farmer-desk-"+kind+"-template.csv","\ufeff"+buildCSV(rows),"text/csv;charset=utf-8");
+    toast(L("Template downloaded ✓ Fill in Excel, then import","टेम्पलेट डाउनलोड ✓ Excel में भरकर आयात करें"));
+  };
+  $("csvFile").addEventListener("change",function(){
+    var f=this.files&&this.files[0]; if(f) importCSVFile(f);
+    this.value="";
+  });
+  $("agFetch").onclick=fetchAgmark;
+}
+function exportPDF(){
+  loadLib("jspdf").then(function(ns){
+    var doc=new ns.jsPDF({unit:"mm",format:"a4"});
+    var p=activeProfile(), t=saasTotals(), y=18;
+    doc.setFontSize(17); doc.text("Farmer Desk - Season Report",14,y); y+=8;
+    doc.setFontSize(11);
+    doc.text("Farmer: "+p.name+(p.village?"  |  "+p.village:"")+(p.crop?"  |  "+p.crop:""),14,y); y+=6;
+    doc.text("Season: "+seasonLabel(state.currentSeason)+"  |  Generated: "+todayStr(),14,y); y+=10;
+    [["Ledger income",t.ledgerIncome],["Payments received",t.received],["Total income",t.income],
+     ["Ledger cost",t.ledgerCost],["Labour cost",t.labour],["Irrigation cost",t.irrigation],
+     ["Total cost",t.cost],["Net profit",t.profit],["Payment pending",pendingTotal()]]
+     .forEach(function(r){ doc.text(r[0],14,y); doc.text("Rs "+Math.round(r[1]).toLocaleString("en-IN"),150,y); y+=7; });
+    y+=4; doc.setFontSize(13); doc.text("Ledger entries",14,y); y+=7; doc.setFontSize(10);
+    state.ledger.slice(0,38).forEach(function(e){
+      if(y>282){ doc.addPage(); y=16; }
+      doc.text((e.date||"")+"  "+e.type+"  "+String(e.category||"").slice(0,34),14,y);
+      doc.text("Rs "+Math.round(e.amount||0).toLocaleString("en-IN"),150,y); y+=6;
+    });
+    y+=6; doc.setFontSize(9);
+    doc.text("Generated by Farmer Desk (free). Guidance only - confirm prices and rules locally.",14,y);
+    doc.save("farmer-desk-report-"+todayStr()+".pdf");
+    logActivity("PDF report exported","PDF रिपोर्ट निकाली"); save();
+    toast(L("PDF downloaded ✓","PDF डाउनलोड ✓"));
+  }).catch(function(){
+    toast(L("PDF library could not load (offline?) — use Print report in My Tracking","PDF लाइब्रेरी लोड नहीं हुई (ऑफलाइन?) — मेरी ट्रैकिंग में प्रिंट रिपोर्ट इस्तेमाल करें"));
+  });
+}
+function exportExcel(){
+  loadLib("xlsx").then(function(XLSX){
+    var wb=XLSX.utils.book_new();
+    function sheet(name,rows){ XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(rows),name); }
+    sheet("Ledger",csvRows("ledger")); sheet("Payments",csvRows("payments"));
+    sheet("Claims",csvRows("claims")); sheet("Labour",csvRows("labour"));
+    ensureSaas();
+    sheet("Buyers",[["Buyer","Phone","Village/Mandi","Crop","Quote Rs/q","Qty q","Note"]]
+      .concat(state.buyers.map(function(b){return [b.name,b.phone,b.village,b.crop,b.quote,b.qty,b.note];})));
+    sheet("Seasons",[["Crop","Season","Acres","Stage","Due","Note"]]
+      .concat(state.seasons.map(function(s){return [s.crop,seasonLabel(s.season),s.acres,stageLabel(s.stage),s.due||"",s.note||""];})));
+    sheet("Tasks",[["Task","Due","Done"]].concat(state.tasks.map(function(t){return [t.text,t.due||"",t.done?"Yes":"No"];})));
+    XLSX.writeFile(wb,"farmer-desk-"+todayStr()+".xlsx");
+    logActivity("Excel workbook exported","Excel वर्कबुक निकाली"); save();
+    toast(L("Excel downloaded ✓","Excel डाउनलोड ✓"));
+  }).catch(function(){
+    downloadText("farmer-desk-ledger-"+todayStr()+".csv","\ufeff"+buildCSV(csvRows("ledger")),"text/csv;charset=utf-8");
+    toast(L("Excel library could not load — CSV downloaded instead (opens in Excel)","Excel लाइब्रेरी लोड नहीं हुई — CSV डाउनलोड हुआ (Excel में खुलेगा)"));
+  });
+}
+var pendingCsvRows=null;
+function importCSVFile(file){
+  var kind=val("csvKind"), box=$("csvPreview");
+  box.innerHTML='<div class="skel"></div>';
+  loadLib("papaparse").then(function(Papa){
+    Papa.parse(file,{header:true,skipEmptyLines:true,complete:function(res){
+      previewCsvImport(kind,res.data||[]);
+    },error:function(){ box.innerHTML='<div class="warn">⚠ '+L("Could not read this CSV file.","यह CSV फाइल पढ़ी नहीं गई।")+"</div>"; }});
+  }).catch(function(){
+    file.text().then(function(text){
+      var lines=text.trim().split(/\r?\n/), head=lines[0].split(",").map(function(h){return h.trim().toLowerCase();});
+      var rows=lines.slice(1).map(function(ln){
+        var cells=ln.split(","), o={}; head.forEach(function(h,i){o[h]=(cells[i]||"").trim();}); return o;
+      });
+      previewCsvImport(kind,rows);
+    }).catch(function(){ box.innerHTML='<div class="warn">⚠ '+L("Could not read this CSV file.","यह CSV फाइल पढ़ी नहीं गई।")+"</div>"; });
+  });
+}
+function previewCsvImport(kind,rows){
+  var box=$("csvPreview"), clean=[];
+  rows.forEach(function(r){
+    var o={}; Object.keys(r||{}).forEach(function(k){ o[String(k).trim().toLowerCase()]=String(r[k]==null?"":r[k]).trim(); });
+    if(kind==="ledger"){
+      var amt=parseFloat(o.amount);
+      if(o.category&&isFinite(amt)&&amt>0) clean.push({type:(o.type||"").toLowerCase()==="income"?"income":"cost",category:o.category,amount:amt,
+        date:/^\d{4}-\d{2}-\d{2}$/.test(o.date||"")?o.date:todayStr(),note:o.note||""});
+    }else{
+      var tot=parseFloat(o.total);
+      if(o.buyer&&isFinite(tot)&&tot>0) clean.push({buyer:o.buyer,total:tot,received:Math.min(parseFloat(o.received)||0,tot),
+        due:/^\d{4}-\d{2}-\d{2}$/.test(o.due||"")?o.due:"",note:o.note||""});
+    }
+  });
+  if(!clean.length){
+    box.innerHTML='<div class="warn">⚠ '+L("No valid rows found. Check the template columns: ","कोई सही पंक्ति नहीं मिली। टेम्पलेट कॉलम जाँचें: ")+
+      (kind==="ledger"?"type, category, amount, date, note":"buyer, total, received, due, note")+"</div>";
+    return;
+  }
+  pendingCsvRows={kind:kind,rows:clean};
+  box.innerHTML='<div class="okbox">✓ '+clean.length+" "+L("valid row(s) ready. Preview:","सही पंक्ति तैयार। झलक:")+
+    clean.slice(0,5).map(function(r){
+      return "<br/>• "+esc(kind==="ledger"?(r.type+" · "+r.category+" · "+inr(r.amount)+" · "+r.date):(r.buyer+" · "+inr(r.total)+" · "+L("received","मिला")+" "+inr(r.received)));
+    }).join("")+(clean.length>5?"<br/>…":"")+"</div>"+
+    '<div class="btnrow"><button type="button" class="btn small" id="csvConfirm">'+L("Import","आयात करें")+" "+clean.length+" "+L("rows ✓","पंक्ति ✓")+'</button>'+
+    '<button type="button" class="btn ghost small" id="csvCancel">'+L("Cancel","रद्द करें")+"</button></div>";
+  $("csvConfirm").onclick=function(){
+    var n=pendingCsvRows.rows.length;
+    pendingCsvRows.rows.forEach(function(r){
+      if(pendingCsvRows.kind==="ledger")
+        state.ledger.unshift({id:uid(),createdAt:Date.now(),season:state.currentSeason,type:r.type,category:r.category,amount:r.amount,date:r.date,note:r.note});
+      else
+        state.payments.unshift({id:uid(),createdAt:Date.now(),season:state.currentSeason,buyer:r.buyer,note:r.note,total:r.total,received:r.received,due:r.due,date:r.due});
+    });
+    logActivity("CSV imported: "+n+" "+pendingCsvRows.kind+" rows","CSV आयात: "+n+" "+pendingCsvRows.kind+" पंक्ति");
+    pendingCsvRows=null; save(); renderSaas(); renderDashHome();
+    toast(L("Imported ✓","आयात हो गया ✓")+" "+n+" "+L("rows","पंक्ति"));
+  };
+  $("csvCancel").onclick=function(){ pendingCsvRows=null; box.innerHTML=""; };
+}
+function fetchAgmark(){
+  var key=val("agKey").trim(), out=$("agResult");
+  saasSettings.agmarkKey=key;
+  saasSettings.agmarkResource=val("agResource").trim()||saasSettings.agmarkResource;
+  saveSettings();
+  if(!key){
+    out.innerHTML='<div class="warn">⚠ '+L("Add your free data.gov.in API key first — no key, no fake prices. Or check Agmarknet / eNAM in Online Tools.",
+      "पहले अपनी मुफ़्त data.gov.in API कुंजी जोड़ें — कुंजी बिना, नकली भाव नहीं। या ऑनलाइन टूल में Agmarknet / eNAM देखें।")+"</div>";
+    return;
+  }
+  var params=new URLSearchParams({"api-key":key,format:"json",limit:"20"});
+  if(val("agState").trim()) params.set("filters[state]",val("agState").trim());
+  if(val("agCommodity").trim()) params.set("filters[commodity]",val("agCommodity").trim());
+  if(val("agDistrict").trim()) params.set("filters[district]",val("agDistrict").trim());
+  var url="https://api.data.gov.in/resource/"+encodeURIComponent(saasSettings.agmarkResource)+"?"+params.toString();
+  out.innerHTML='<div class="skel"></div><p class="libstat">'+L("Fetching official records…","आधिकारिक रिकॉर्ड ला रहे हैं…")+"</p>";
+  fetch(url).then(function(r){
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    return r.json();
+  }).then(function(j){
+    var recs=j.records||[];
+    if(!recs.length){
+      out.innerHTML='<div class="warn">⚠ '+L("No records for this state/commodity today. Check spelling (e.g. “Madhya Pradesh”, “Soybean”) or try without district.",
+        "आज इस राज्य/फसल का रिकॉर्ड नहीं। वर्तनी जाँचें (जैसे “Madhya Pradesh”, “Soybean”) या ज़िला हटाकर आज़माएँ।")+"</div>";
+      return;
+    }
+    out.innerHTML='<div class="okbox">✓ '+recs.length+" "+L("official record(s) — arrival date shown with every price.","आधिकारिक रिकॉर्ड — हर भाव के साथ आवक तारीख़।")+"</div>"+
+      recs.map(function(r){
+        function g(){ for(var i=0;i<arguments.length;i++){ if(r[arguments[i]]!=null&&r[arguments[i]]!=="") return r[arguments[i]]; } return ""; }
+        return '<div class="entry"><span class="grow"><b class="t">'+esc(g("commodity","Commodity"))+" · "+esc(g("market","Market"))+'</b><span class="sub">'+
+          esc(g("district","District"))+", "+esc(g("state","State"))+" · "+esc(g("variety","Variety"))+" · "+L("Arrival","आवक")+": "+esc(g("arrival_date","Arrival_Date"))+
+          "<br/>"+L("Min","न्यूनतम")+" ₹"+esc(g("min_price","Min_Price"))+" · "+L("Max","अधिकतम")+" ₹"+esc(g("max_price","Max_Price"))+"</span></span>"+
+          '<span class="amt">'+L("Modal","मॉडल")+" ₹"+esc(g("modal_price","Modal_Price"))+"/q</span></div>";
+      }).join("")+
+      '<div class="note">'+L("Source: data.gov.in / Agmarknet official dataset, fetched just now with your key. Confirm at your mandi board before selling — grade and arrivals change the rate.",
+        "स्रोत: data.gov.in / Agmarknet आधिकारिक डेटासेट, आपकी कुंजी से अभी लाया गया। बेचने से पहले मंडी बोर्ड पर जाँचें — ग्रेड व आवक से भाव बदलता है।")+"</div>";
+    logActivity("Agmarknet prices fetched ("+recs.length+" records)","Agmarknet भाव लाए ("+recs.length+" रिकॉर्ड)"); save();
+  }).catch(function(err){
+    out.innerHTML='<div class="warn">⚠ '+L("Fetch failed (","लाना असफल (")+esc(err.message)+L("). Check key, internet, and resource ID — or use Agmarknet / eNAM links in Online Tools. No prices shown rather than wrong prices.",
+      ")। कुंजी, इंटरनेट व रिसोर्स ID जाँचें — या ऑनलाइन टूल में Agmarknet / eNAM लिंक इस्तेमाल करें। गलत भाव से बेहतर कोई भाव नहीं।")+"</div>";
+  });
+}
+
+/* ----- Cloud · Plan · Settings · Credits ----- */
+var SUPABASE_SQL=[
+"-- Farmer Desk cloud sync — run once in Supabase SQL Editor",
+"create table if not exists public.farmer_desk_state (",
+"  user_id uuid primary key references auth.users(id) on delete cascade,",
+"  data jsonb not null,",
+"  updated_at timestamptz not null default now()",
+");",
+"alter table public.farmer_desk_state enable row level security;",
+"drop policy if exists \"farmer desk own select\" on public.farmer_desk_state;",
+"drop policy if exists \"farmer desk own insert\" on public.farmer_desk_state;",
+"drop policy if exists \"farmer desk own update\" on public.farmer_desk_state;",
+"create policy \"farmer desk own select\" on public.farmer_desk_state",
+"  for select using (auth.uid() = user_id);",
+"create policy \"farmer desk own insert\" on public.farmer_desk_state",
+"  for insert with check (auth.uid() = user_id);",
+"create policy \"farmer desk own update\" on public.farmer_desk_state",
+"  for update using (auth.uid() = user_id) with check (auth.uid() = user_id);"
+].join("\n");
+var CREDITS_USED=[
+  ["Supabase (platform) + supabase-js","supabase/supabase · supabase/supabase-js","116,133 · 4,645","Apache-2.0 · MIT","Cloud auth (email link), database & phone sync — only with your own project keys"],
+  ["Apache ECharts","apache/echarts","67,979","Apache-2.0","Dashboard cashflow chart (income vs cost vs net)"],
+  ["Chart.js","chartjs/Chart.js","67,867","MIT","Weather & ledger charts"],
+  ["Day.js","iamkun/dayjs","48,617","MIT","Date handling for calendar / due labels"],
+  ["Leaflet + OpenStreetMap","Leaflet/Leaflet","46,084","BSD-2-Clause (tiles © OSM, ODbL)","Farm → mandi map pins"],
+  ["SheetJS","SheetJS/sheetjs","36,337","Apache-2.0","Excel workbook export"],
+  ["GSAP","greensock/GSAP","32,473","GSAP standard license","Premium motion"],
+  ["jsPDF","parallax/jsPDF","31,317","MIT","PDF season report"],
+  ["FullCalendar","fullcalendar/fullcalendar","20,842","MIT","Farm calendar (payments, claims, tasks, seasons)"],
+  ["Fuse.js","krisk/Fuse","20,555","Apache-2.0","Global search & command palette (Ctrl+K)"],
+  ["Dexie.js","dexie/Dexie.js","14,718","Apache-2.0","IndexedDB data engine with localStorage fallback"],
+  ["PapaParse","mholt/PapaParse","13,616","MIT","CSV import with preview"],
+  ["Turf.js","Turfjs/turf","10,579","MIT","Straight-line farm→mandi distance"],
+  ["OSRM (public routing API)","Project-OSRM/osrm-backend","8,305","BSD-2-Clause","Real road distance & time to mandi"],
+  ["Open-Meteo (weather API)","open-meteo/open-meteo","6,839","AGPL-3.0 (API used, no code copied)","Live weather forecast"]
+];
+var CREDITS_IDEAS=[
+  ["farmOS","farmOS/farmOS","1,404","GPL-2.0","Inspired-by only: asset / log / quantity model for season pipeline. No GPL code copied."],
+  ["LiteFarm","LiteFarmOrg/LiteFarm","259","GPL-3.0","Inspired-by only: crop & task model. No GPL code copied."],
+  ["Workbox","GoogleChrome/workbox","13,083","MIT","Inspired-by: offline-first messaging pattern. Not bundled — static hosting limits service workers here."],
+  ["agmarket-mcp","Krishna-Baldwa/agmarket-mcp","0","MIT","Inspired-by: Agmarknet / CEDA price-tool design for our data.gov.in adapter."],
+  ["mandicompass","shaurya703/mandicompass","0","No license found","Inspired-by idea only: net price after transport. No code used."],
+  ["mandi-api","shrinivas-sn/mandi-api","3","License not asserted","Inspired-by idea only: daily Agmarknet fetch pattern. No code used."]
+];
+function creditsHTML(){
+  function rows(list){
+    return list.map(function(c){
+      return "<tr><td><b>"+esc(c[0])+"</b><br/><span style='color:var(--muted)'>github.com/"+esc(c[1])+"</span></td><td>★ "+esc(c[2])+"</td><td>"+esc(c[3])+"</td><td>"+esc(c[4])+"</td></tr>";
+    }).join("");
+  }
+  return '<div class="card" id="creditsCard"><h3>'+L("Open-source stack — repos that power this desk","ओपन-सोर्स स्टैक — इस डेस्क को चलाने वाले रिपो")+"</h3>"+
+    '<p style="color:var(--muted);margin-top:0">'+L("Stars & licenses verified on GitHub, 18 Dec 2026. “Used” = library/API actually runs in this page (lazy-loaded, with fallback). “Inspired-by” = idea/model learned, no code copied — GPL projects are never copied into this product.",
+      "स्टार व लाइसेंस GitHub पर 18 दिसंबर 2026 को जाँचे गए। “Used” = लाइब्रेरी/API सच में इस पेज में चलती है (आवश्यकता पर लोड, फॉलबैक सहित)। “Inspired-by” = विचार/मॉडल सीखा, कोड कॉपी नहीं — GPL प्रोजेक्ट इस उत्पाद में कभी कॉपी नहीं होते।")+"</p>"+
+    "<h4>"+L("✅ Used in Farmer Desk","✅ Farmer Desk में उपयोग")+'</h4><table class="credits"><thead><tr><th>'+L("Repo","रिपो")+"</th><th>★</th><th>"+L("License","लाइसेंस")+"</th><th>"+L("What it powers","क्या चलाता है")+"</th></tr></thead><tbody>"+rows(CREDITS_USED)+"</tbody></table>"+
+    "<h4 style='margin-top:20px'>"+L("💡 Inspired-by (potential-first, any star count)","💡 प्रेरित (क्षमता पहले, स्टार कोई भी)")+'</h4><table class="credits"><thead><tr><th>'+L("Repo","रिपो")+"</th><th>★</th><th>"+L("License","लाइसेंस")+"</th><th>"+L("What we learned","क्या सीखा")+"</th></tr></thead><tbody>"+rows(CREDITS_IDEAS)+"</tbody></table></div>";
+}
+var dexieStatus="", cloudUser=null, supabaseClient=null;
+function cloudConfigured(){ return !!(saasSettings.supabaseUrl&&saasSettings.supabaseKey); }
+function saasCloud(){
+  var pane=$("saasPane");
+  pane.innerHTML=
+    '<div class="card"><h3>☁️ '+L("Cloud sync — your own free Supabase","क्लाउड सिंक — आपका अपना मुफ़्त Supabase")+"</h3>"+
+    '<div class="statusline" id="cloudStatus"></div>'+
+    '<p style="color:var(--muted)">'+L("Honest setup: Farmer Desk has no server of its own. Create a free Supabase project, run the SQL below once, paste Project URL + anon key here, sign in with email — then Push/Pull syncs all farmer workspaces between phones. Keys stay on this device only and are never in backup files. Until then, local mode is fully working.",
+      "ईमानदार सेटअप: Farmer Desk का अपना सर्वर नहीं। मुफ़्त Supabase प्रोजेक्ट बनाएँ, नीचे SQL एक बार चलाएँ, Project URL + anon key यहाँ पेस्ट करें, ईमेल से साइन-इन करें — फिर Push/Pull सभी किसान Workspace फोन के बीच सिंक करेगा। कुंजियाँ सिर्फ़ इस डिवाइस में रहती हैं, बैकअप फाइल में कभी नहीं। तब तक लोकल मोड पूरा काम करता है।")+"</p>"+
+    '<ol class="install-steps">'+
+    "<li><b>supabase.com</b> → "+L("New project (free plan)","नया प्रोजेक्ट (मुफ़्त प्लान)")+"</li>"+
+    "<li>SQL Editor → "+L("paste & run the script below","नीचे स्क्रिप्ट पेस्ट करके चलाएँ")+"</li>"+
+    "<li>Project Settings → API → "+L("copy Project URL + anon public key","Project URL + anon public key कॉपी करें")+"</li>"+
+    "<li>"+L("In Supabase Authentication → URL Configuration, set Site URL to this desk\u2019s web address (so the email link returns here).","Supabase Authentication → URL Configuration में Site URL इस डेस्क का वेब पता रखें (ताकि ईमेल लिंक यहीं लौटे)।")+"</li>"+
+    "<li>"+L("Paste here, save, sign in with email link, Push from this phone, Pull on the other.","यहाँ पेस्ट करें, सेव करें, ईमेल लिंक से साइन-इन करें, इस फोन से Push, दूसरे पर Pull।")+"</li></ol>"+
+    '<div class="frow">'+
+    '<div class="field"><label>'+L("Supabase Project URL","Supabase Project URL")+'</label><input id="sbUrl" type="url" placeholder="https://xxxx.supabase.co" value="'+esc(saasSettings.supabaseUrl||"")+'"></div>'+
+    '<div class="field"><label>'+L("Anon public key (device only)","Anon public key (सिर्फ़ डिवाइस)")+'</label><input id="sbKey" type="password" autocomplete="off" value="'+esc(saasSettings.supabaseKey||"")+'"></div>'+
+    '<div class="field"><label>'+L("Your email (for sign-in link)","आपका ईमेल (साइन-इन लिंक के लिए)")+'</label><input id="sbEmail" type="email" placeholder="you@example.com" value="'+esc(saasSettings.cloudEmail||"")+'"></div></div>'+
+    '<div class="btnrow">'+
+    '<button type="button" class="btn small" id="sbSave">'+L("Save connection","कनेक्शन सेव करें")+'</button>'+
+    '<button type="button" class="btn ghost small" id="sbSignIn">'+L("Email me sign-in link","साइन-इन लिंक ईमेल करें")+'</button>'+
+    '<button type="button" class="btn ghost small" id="sbCheck">'+L("Check sign-in","साइन-इन जाँचें")+'</button>'+
+    '<button type="button" class="btn ghost small" id="sbSignOut">'+L("Sign out","साइन-आउट")+"</button></div>"+
+    '<div class="btnrow">'+
+    '<button type="button" class="btn amber small" id="sbPush">⬆ '+L("Push this phone → cloud","इस फोन से क्लाउड भेजें (Push)")+'</button>'+
+    '<button type="button" class="btn small" id="sbPull">⬇ '+L("Pull cloud → this phone","क्लाउड से इस फोन पर लाएँ (Pull)")+"</button></div>"+
+    '<div id="cloudResult" style="margin-top:14px" aria-live="polite"></div>'+
+    '<h4 style="margin:20px 0 8px">'+L("One-time SQL (creates your private table + row security)","एक बार का SQL (आपकी निजी तालिका + पंक्ति सुरक्षा)")+'</h4>'+
+    '<textarea class="sqlbox" id="sbSql" readonly>'+esc(SUPABASE_SQL)+"</textarea>"+
+    '<div class="btnrow"><button type="button" class="btn ghost small" id="sbSqlCopy">'+L("Copy SQL","SQL कॉपी करें")+'</button>'+
+    '<button type="button" class="btn ghost small" id="sbSqlDl">'+L("Download SQL file","SQL फाइल डाउनलोड")+"</button></div></div>"+
+    '<div class="card"><h3>'+L("Plan","प्लान")+'</h3><div class="plans">'+
+    '<div class="plan active"><span class="badge">'+L("Active now","अभी चालू")+"</span><h4>Free</h4><div class=\"price\">₹0</div>"+
+    "<ul><li>"+L("All desks + SaaS Workspace, unlimited profiles & entries","सभी डेस्क + SaaS Workspace, असीमित प्रोफ़ाइल व एंट्री")+"</li>"+
+    "<li>"+L("Live weather, map, calendar, CRM, pipeline, reports","लाइव मौसम, नक्शा, कैलेंडर, CRM, पाइपलाइन, रिपोर्ट")+"</li>"+
+    "<li>"+L("Backup file + your own free Supabase cloud","बैकअप फाइल + आपका अपना मुफ़्त Supabase क्लाउड")+"</li>"+
+    "<li>"+L("No login needed, no ads, no paywall","लॉगिन ज़रूरी नहीं, विज्ञापन नहीं, पेमेंट दीवार नहीं")+"</li></ul>"+
+    '<button type="button" class="btn" disabled>'+L("Your current plan ✓","आपका वर्तमान प्लान ✓")+"</button></div>"+
+    '<div class="plan"><span class="badge amber">'+L("Coming soon","जल्द आ रहा है")+"</span><h4>Pro</h4><div class=\"price\">—</div>"+
+    "<ul><li>"+L("Managed cloud (no Supabase setup)","प्रबंधित क्लाउड (Supabase सेटअप बिना)")+"</li>"+
+    "<li>"+L("FPO team roles & shared workspaces","FPO टीम भूमिकाएँ व साझा Workspace")+"</li>"+
+    "<li>"+L("Priority support","प्राथमिकता सहायता")+"</li></ul>"+
+    '<button type="button" class="btn ghost" disabled>'+L("Payment not active yet","पेमेंट अभी चालू नहीं")+"</button>"+
+    '<p class="libstat">'+L("Honest: Pro cannot be bought today. Free stays free — nothing here is locked.","ईमानदार: Pro आज खरीदा नहीं जा सकता। Free मुफ़्त रहेगा — यहाँ कुछ बंद नहीं।")+"</p></div>"+
+    "</div></div>"+
+    '<div class="card"><h3>'+L("Settings & storage","सेटिंग व स्टोरेज")+"</h3>"+
+    '<div class="kv"><span>'+L("Language","भाषा")+"</span><b>"+(state.lang==="hi"?"हिंदी":"English")+"</b></div>"+
+    '<div class="kv"><span>'+L("Data engine","डेटा इंजन")+'</span><b>'+esc(dexieStatus||L("localStorage (IndexedDB starting…)","localStorage (IndexedDB शुरू हो रहा…)"))+"</b></div>"+
+    '<div class="kv"><span>'+L("Connection","कनेक्शन")+"</span><b>"+(navigator.onLine?L("Online","ऑनलाइन"):L("Offline — changes queue safely","ऑफलाइन — बदलाव सुरक्षित कतार में"))+"</b></div>"+
+    '<div class="kv"><span>'+L("Offline queue","ऑफलाइन कतार")+"</span><b>"+(saasSettings.queue||[]).length+"</b></div>"+
+    '<div class="kv"><span>'+L("Last cloud sync","अंतिम क्लाउड सिंक")+"</span><b>"+esc(saasSettings.lastSync||L("Never","कभी नहीं"))+"</b></div>"+
+    '<div class="btnrow"><button type="button" class="btn ghost small" data-open="track">'+L("Profiles · Backup · Restore →","प्रोफ़ाइल · बैकअप · वापस लाएँ →")+"</button>"+
+    '<button type="button" class="btn danger small" id="saasDeleteAll">'+L("Delete all my data","मेरा सारा डेटा डिलीट करें")+"</button></div>"+
+    '<div class="note">'+L("Offline-first: every desk works without internet. Live weather, map tiles, routing, prices and cloud need internet and say so honestly when offline.",
+      "ऑफलाइन-पहले: हर डेस्क इंटरनेट बिना काम करता है। लाइव मौसम, नक्शा, रूटिंग, भाव व क्लाउड को इंटरनेट चाहिए और ऑफलाइन होने पर ईमानदारी से बताते हैं।")+"</div></div>"+
+    creditsHTML();
+  bindOpenButtons();
+  renderCloudStatus();
+  $("sbSave").onclick=function(){
+    saasSettings.supabaseUrl=val("sbUrl").trim().replace(/\/+$/,"");
+    saasSettings.supabaseKey=val("sbKey").trim();
+    saasSettings.cloudEmail=val("sbEmail").trim();
+    supabaseClient=null; saveSettings(); renderCloudStatus();
+    toast(cloudConfigured()?L("Cloud connection saved on this device ✓","क्लाउड कनेक्शन इस डिवाइस में सेव ✓"):L("Connection cleared — local mode","कनेक्शन हटाया — लोकल मोड"));
+  };
+  $("sbSignIn").onclick=cloudSignIn;
+  $("sbCheck").onclick=function(){ cloudCheck(true); };
+  $("sbSignOut").onclick=cloudSignOut;
+  $("sbPush").onclick=cloudPush;
+  $("sbPull").onclick=cloudPull;
+  $("sbSqlCopy").onclick=function(){ copyText(SUPABASE_SQL,L("SQL copied ✓ Paste in Supabase SQL Editor","SQL कॉपी ✓ Supabase SQL Editor में पेस्ट करें")); };
+  $("sbSqlDl").onclick=function(){ downloadText("farmer-desk-supabase-setup.sql",SUPABASE_SQL,"text/plain;charset=utf-8"); };
+  $("saasDeleteAll").onclick=openDelete;
+  cloudCheck(false);
+}
+function cloudMsg(html){ var r=$("cloudResult"); if(r) r.innerHTML=html; }
+function renderCloudStatus(){
+  var el=$("cloudStatus"); if(!el) return;
+  if(!cloudConfigured())
+    el.innerHTML='<span class="badge amber">'+L("Local mode","लोकल मोड")+"</span> "+L("Cloud not connected — everything works on this phone.","क्लाउड जुड़ा नहीं — सब इस फोन में काम करता है।");
+  else if(cloudUser)
+    el.innerHTML='<span class="badge">'+L("Cloud signed in","क्लाउड साइन-इन")+"</span> "+esc(cloudUser.email||"")+(saasSettings.lastSync?" · "+L("Last sync","अंतिम सिंक")+" "+esc(saasSettings.lastSync):"");
+  else
+    el.innerHTML='<span class="badge blue">'+L("Cloud configured","क्लाउड सेट")+"</span> "+L("Sign in with email link to sync.","सिंक के लिए ईमेल लिंक से साइन-इन करें।");
+}
+function getSupabase(){
+  if(!cloudConfigured()) return Promise.reject(new Error("no-keys"));
+  if(supabaseClient) return Promise.resolve(supabaseClient);
+  return loadLib("supabase").then(function(ns){
+    supabaseClient=ns.createClient(saasSettings.supabaseUrl,saasSettings.supabaseKey);
+    return supabaseClient;
+  });
+}
+function cloudErr(err){
+  if(err&&err.message==="no-keys")
+    return L("Connect your Supabase URL + anon key first (steps above). No keys = local mode, no fake cloud.","पहले Supabase URL + anon key जोड़ें (ऊपर चरण)। कुंजी नहीं = लोकल मोड, नकली क्लाउड नहीं।");
+  return L("Cloud error: ","क्लाउड त्रुटि: ")+(err&&err.message?err.message:String(err))+
+    L(" — check URL/key, SQL table created, and internet."," — URL/key, SQL तालिका व इंटरनेट जाँचें।");
+}
+function cloudCheck(announce){
+  if(!cloudConfigured()){ renderCloudStatus(); return; }
+  getSupabase().then(function(sb){ return sb.auth.getSession(); }).then(function(res){
+    cloudUser=res&&res.data&&res.data.session?res.data.session.user:null;
+    renderCloudStatus();
+    if(announce) cloudMsg(cloudUser?'<div class="okbox">✓ '+L("Signed in as ","साइन-इन: ")+esc(cloudUser.email||"")+"</div>"
+      :'<div class="warn">⚠ '+L("Not signed in yet. Tap “Email me sign-in link”, open the email link on this phone, then Check again.","अभी साइन-इन नहीं। “साइन-इन लिंक ईमेल करें” दबाएँ, इस फोन पर ईमेल लिंक खोलें, फिर जाँचें।")+"</div>");
+  }).catch(function(err){ if(announce) cloudMsg('<div class="warn">⚠ '+esc(cloudErr(err))+"</div>"); });
+}
+function cloudSignIn(){
+  saasSettings.supabaseUrl=val("sbUrl").trim().replace(/\/+$/,"");
+  saasSettings.supabaseKey=val("sbKey").trim();
+  saasSettings.cloudEmail=val("sbEmail").trim(); saveSettings();
+  if(!saasSettings.cloudEmail){ markInvalid("sbEmail",L("Write your email","अपना ईमेल लिखें")); return; }
+  cloudMsg('<div class="skel"></div>');
+  getSupabase().then(function(sb){
+    return sb.auth.signInWithOtp({email:saasSettings.cloudEmail}); /* redirect uses Site URL set in your Supabase Auth settings */
+  }).then(function(res){
+    if(res.error) throw res.error;
+    cloudMsg('<div class="okbox">✓ '+L("Sign-in link sent to ","साइन-इन लिंक भेजा: ")+esc(saasSettings.cloudEmail)+
+      L(". Open it on this phone, then tap Check sign-in.","। इस फोन पर खोलें, फिर साइन-इन जाँचें दबाएँ।")+"</div>");
+  }).catch(function(err){ cloudMsg('<div class="warn">⚠ '+esc(cloudErr(err))+"</div>"); });
+}
+function cloudSignOut(){
+  getSupabase().then(function(sb){ return sb.auth.signOut(); }).then(function(){
+    cloudUser=null; renderCloudStatus();
+    cloudMsg('<div class="okbox">✓ '+L("Signed out. Local data stays on this phone.","साइन-आउट हो गया। लोकल डेटा इस फोन में रहेगा।")+"</div>");
+  }).catch(function(err){ cloudMsg('<div class="warn">⚠ '+esc(cloudErr(err))+"</div>"); });
+}
+function requireCloudUser(){
+  return getSupabase().then(function(sb){
+    return sb.auth.getSession().then(function(res){
+      var user=res&&res.data&&res.data.session?res.data.session.user:null;
+      if(!user) throw new Error(L("Not signed in — email sign-in link first.","साइन-इन नहीं — पहले ईमेल साइन-इन लिंक।"));
+      cloudUser=user; return {sb:sb,user:user};
+    });
+  });
+}
+function cloudPush(){
+  cloudMsg('<div class="skel"></div><p class="libstat">'+L("Pushing to your cloud…","आपके क्लाउड में भेज रहे हैं…")+"</p>");
+  requireCloudUser().then(function(ctx){
+    var payload=backupObject(true); payload.savedAt=new Date().toISOString();
+    return ctx.sb.from("farmer_desk_state").upsert({user_id:ctx.user.id,data:payload,updated_at:new Date().toISOString()});
+  }).then(function(res){
+    if(res&&res.error) throw res.error;
+    saasSettings.lastSync=new Date().toLocaleString(state.lang==="hi"?"hi-IN":"en-IN");
+    saasSettings.queue=[]; saveSettings(); renderCloudStatus();
+    logActivity("Cloud push done","क्लाउड Push हो गया"); save();
+    cloudMsg('<div class="okbox">✓ '+L("Pushed ✓ All workspaces are in your Supabase cloud. Pull on your other phone.","Push हो गया ✓ सभी Workspace आपके Supabase क्लाउड में हैं। दूसरे फोन पर Pull करें।")+"</div>");
+  }).catch(function(err){
+    if(!navigator.onLine){
+      saasSettings.queue=[{type:"push",at:Date.now()}]; saveSettings();
+      cloudMsg('<div class="warn">⚠ '+L("Offline — push queued. It will retry when internet returns and you are signed in.","ऑफलाइन — Push कतार में। इंटरनेट लौटने व साइन-इन होने पर फिर कोशिश होगी।")+"</div>");
+    }else cloudMsg('<div class="warn">⚠ '+esc(cloudErr(err))+"</div>");
+  });
+}
+function cloudPull(){
+  cloudMsg('<div class="skel"></div><p class="libstat">'+L("Pulling from your cloud…","आपके क्लाउड से ला रहे हैं…")+"</p>");
+  requireCloudUser().then(function(ctx){
+    return ctx.sb.from("farmer_desk_state").select("data,updated_at").eq("user_id",ctx.user.id).maybeSingle();
+  }).then(function(res){
+    if(res&&res.error) throw res.error;
+    if(!res||!res.data){
+      cloudMsg('<div class="warn">⚠ '+L("No cloud data yet. Push from your main phone first.","अभी क्लाउड डेटा नहीं। पहले मुख्य फोन से Push करें।")+"</div>");
+      return;
+    }
+    var v=validateBackup(res.data.data);
+    if(!v.ok){ cloudMsg('<div class="warn">⚠ '+L("Cloud data could not be read safely. Nothing changed.","क्लाउड डेटा सुरक्षित पढ़ा नहीं गया। कुछ नहीं बदला।")+"</div>"); return; }
+    var cloudDb=v.db;
+    var cloudCount=cloudDb.profiles.reduce(function(s,p){return s+countEntries(p.data);},0);
+    var localCount=DB.profiles.reduce(function(s,p){return s+countEntries(p.data);},0);
+    cloudMsg('<div class="okbox">✓ '+L("Cloud copy found: ","क्लाउड कॉपी मिली: ")+cloudDb.profiles.length+" "+L("workspace(s)","Workspace")+", "+cloudCount+" "+L("entries","एंट्री")+
+      " · "+L("This phone: ","यह फोन: ")+localCount+" "+L("entries","एंट्री")+"<br/><b>"+L("Choose — nothing changes until you tap:","चुनें — दबाने तक कुछ नहीं बदलेगा:")+"</b></div>"+
+      '<div class="btnrow"><button type="button" class="btn small" id="pullMerge">'+L("Merge cloud + phone (safe)","क्लाउड + फोन मिलाएँ (सुरक्षित)")+'</button>'+
+      '<button type="button" class="btn ghost small" id="pullReplace">'+L("Use cloud only","सिर्फ़ क्लाउड इस्तेमाल करें")+'</button>'+
+      '<button type="button" class="btn ghost small" id="pullKeep">'+L("Keep this phone","यह फोन रखें")+"</button></div>");
+    function finish(msg){
+      saasSettings.lastSync=new Date().toLocaleString(state.lang==="hi"?"hi-IN":"en-IN"); saveSettings();
+      fillProfileForm(); applyLang(); openSaas("cloud");
+      setTimeout(function(){ cloudMsg('<div class="okbox">✓ '+msg+"</div>"); },60);
+    }
+    $("pullMerge").onclick=function(){
+      var r=mergeDB(DB,cloudDb); DB=r.db; syncState(); save();
+      logActivity("Cloud pull merged ("+r.addedEntries+" entries)","क्लाउड Pull मिला ("+r.addedEntries+" एंट्री)"); save();
+      finish(L("Merged ✓ ","मिल गया ✓ ")+r.addedEntries+" "+L("entries added, duplicates skipped.","एंट्री जुड़ी, दोहरी छूटी।"));
+    };
+    $("pullReplace").onclick=function(){
+      askConfirm(L("Use cloud only?","सिर्फ़ क्लाउड इस्तेमाल करें?"),L("This phone's current data will be replaced by the cloud copy.","इस फोन का वर्तमान डेटा क्लाउड कॉपी से बदल जाएगा।"),function(){
+        DB=cloudDb; syncState(); save();
+        logActivity("Cloud pull replaced local data","क्लाउड Pull ने लोकल डेटा बदला"); save();
+        finish(L("Cloud copy restored ✓","क्लाउड कॉपी वापस आ गई ✓"));
+      });
+    };
+    $("pullKeep").onclick=function(){ cloudMsg('<div class="okbox">✓ '+L("Kept this phone. Cloud unchanged.","यह फोन रखा। क्लाउड अपरिवर्तित।")+"</div>"); };
+  }).catch(function(err){ cloudMsg('<div class="warn">⚠ '+esc(cloudErr(err))+"</div>"); });
+}
+
+/* ----- App shell: sidebar, palette, notifications ----- */
+function sidebarHTML(){
+  var items=[
+    ["home",L("Dashboard","डैशबोर्ड"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>'],
+    ["saas:pipeline",L("Season Pipeline","मौसम पाइपलाइन"),ICONS.track],
+    ["saas:buyers",L("Buyer CRM","खरीदार CRM"),ICONS.labour],
+    ["saas:calendar",L("Calendar · Map","कैलेंडर · नक्शा"),ICONS.land],
+    ["fair",L("Fair Price","सही भाव"),ICONS.fair],
+    ["online",L("Online Tools","ऑनलाइन टूल"),ICONS.online],
+    ["scheme",L("Schemes","योजनाएँ"),ICONS.scheme],
+    ["insurance",L("Insurance","बीमा"),ICONS.insurance],
+    ["track",L("Tracking · Backup","ट्रैकिंग · बैकअप"),ICONS.track],
+    ["saas:reports",L("Reports & Data","रिपोर्ट व डेटा"),ICONS.credit],
+    ["saas:cloud",L("Cloud · Plan · Settings","क्लाउड · प्लान · सेटिंग"),ICONS.online]
+  ];
+  return '<div class="side-brand"><span class="leaf"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9 5.5 4.5 5c.3 4.8 3 8 7.5 8Z"/><path d="M12 11c0-3.6 2.6-6.6 7-7-.2 4.4-2.8 7-7 7Z"/></svg></span>'+
+    "<span><b>Farmer Desk</b><span>"+L("SaaS Workspace","SaaS Workspace")+" · "+L("Free","मुफ़्त")+"</span></span></div>"+
+    '<div class="side-ws"><label>'+L("Workspace (farmer / FPO)","Workspace (किसान / FPO)")+'</label><select id="sideWs">'+
+    DB.profiles.map(function(p){return '<option value="'+esc(p.id)+'"'+(p.id===DB.activeProfileId?" selected":"")+">"+esc(profileDisplayName(p))+(p.village?" · "+esc(p.village):"")+"</option>";}).join("")+
+    "</select></div>"+
+    '<nav class="side-nav" aria-label="Farmer Desk">'+items.map(function(it){
+      var on=it[0]==="home"?!currentModule:(it[0].indexOf("saas:")===0?(currentModule==="saas"&&saasTab===it[0].slice(5)):currentModule===it[0]);
+      return '<button type="button" class="'+(on?"on":"")+'" data-side="'+it[0]+'">'+it[2]+"<span>"+it[1]+"</span></button>";
+    }).join("")+"</nav>"+
+    '<div class="side-plan"><b>'+L("Free plan active","मुफ़्त प्लान चालू")+"</b><span>"+L("Pro coming soon · payment inactive","Pro जल्द · पेमेंट बंद")+'</span>'+
+    '<button type="button" class="btn amber small" data-side="saas:cloud">'+L("View plan & credits","प्लान व क्रेडिट देखें")+"</button></div>";
+}
+function renderSidebar(){
+  var sb=$("sidebar"); if(!sb) return;
+  sb.innerHTML=sidebarHTML();
+  var ws=$("sideWs"); if(ws) ws.onchange=function(){ switchProfile(ws.value); };
+  sb.querySelectorAll("[data-side]").forEach(function(b){
+    b.onclick=function(){
+      var id=b.getAttribute("data-side");
+      if(id==="home") goHome();
+      else if(id.indexOf("saas:")===0) openSaas(id.slice(5));
+      else openModule(id);
+    };
+  });
+}
+function updateBell(){
+  var badge=$("bellBadge"); if(!badge) return;
+  var n=notifItems().length;
+  badge.textContent=n>9?"9+":String(n);
+  badge.style.display=n?"grid":"none";
+  var btn=$("bellBtn");
+  if(btn) btn.setAttribute("aria-label",L("Notifications","सूचनाएँ")+(n?": "+n:""));
+}
+function paletteItems(){
+  ensureSaas();
+  var items=[];
+  PROBLEMS.forEach(function(p){
+    items.push({title:L(p.en,p.hi),sub:L(p.den,p.dhi),kind:L("Desk","डेस्क"),keys:(SEARCH_KEYS[p.id]||"")+" "+p.en+" "+p.hi,act:function(){openModule(p.id);}});
+  });
+  SAAS_TABS.forEach(function(t){
+    items.push({title:L(t[1],t[2]),sub:L("SaaS Workspace","SaaS Workspace"),kind:"SaaS",keys:t[1]+" "+t[2],act:function(){openSaas(t[0]);}});
+  });
+  state.buyers.forEach(function(b){
+    items.push({title:"🤝 "+b.name,sub:(b.quote?inr(b.quote)+"/q · ":"")+(b.crop||""),kind:L("Buyer","खरीदार"),keys:b.name+" "+(b.crop||"")+" "+(b.village||""),act:function(){openSaas("buyers");}});
+  });
+  state.seasons.forEach(function(s){
+    items.push({title:"🌱 "+s.crop,sub:stageLabel(s.stage)+" · "+seasonLabel(s.season),kind:L("Season","मौसम"),keys:s.crop,act:function(){openSaas("pipeline");}});
+  });
+  state.tasks.forEach(function(t){
+    items.push({title:"✓ "+t.text,sub:t.due?fmtDate(t.due):"",kind:L("Task","काम"),keys:t.text,act:function(){openSaas("calendar");}});
+  });
+  state.payments.slice(0,20).forEach(function(p){
+    items.push({title:"💰 "+p.buyer,sub:inr(Math.max(0,(p.total||0)-(p.received||0)))+" "+L("pending","बाकी"),kind:L("Payment","पेमेंट"),keys:p.buyer+" "+(p.note||""),act:function(){openModule("fair");}});
+  });
+  state.documents.forEach(function(d){
+    items.push({title:"📄 "+d.name,sub:d.note||"",kind:L("Document","दस्तावेज़"),keys:d.name+" "+(d.note||""),act:function(){openSaas("calendar");}});
+  });
+  items.push({title:L("Download backup","बैकअप डाउनलोड"),sub:L("My Tracking","मेरी ट्रैकिंग"),kind:L("Action","कार्य"),keys:"backup restore download",act:function(){openModule("track");}});
+  items.push({title:L("Connect cloud (Supabase)","क्लाउड जोड़ें (Supabase)"),sub:L("Cloud · Plan · Settings","क्लाउड · प्लान · सेटिंग"),kind:L("Action","कार्य"),keys:"cloud supabase sync login",act:function(){openSaas("cloud");}});
+  return items;
+}
+var paletteSel=0, paletteCurrent=[];
+function openPalette(){
+  var pal=$("palette"); pal.classList.add("open");
+  var inp=$("paletteInput"); inp.value="";
+  inp.placeholder=L("Search desks, buyers, tasks, payments…","डेस्क, खरीदार, काम, पेमेंट खोजें…");
+  renderPalette("");
+  setTimeout(function(){ inp.focus(); },40);
+  loadLib("fuse").catch(function(){});
+}
+function closePalette(){ $("palette").classList.remove("open"); }
+function renderPalette(q){
+  var list=$("paletteList"), items=paletteItems(), results=items;
+  q=(q||"").trim();
+  if(q){
+    if(window.Fuse){
+      var fuse=new window.Fuse(items,{keys:["title","sub","keys"],threshold:0.42,ignoreLocation:true});
+      results=fuse.search(q).map(function(r){return r.item;});
+    }else{
+      var words=q.toLowerCase().split(/\s+/);
+      results=items.filter(function(it){
+        var hay=(it.title+" "+it.sub+" "+it.keys).toLowerCase();
+        return words.every(function(w){return hay.indexOf(w)>-1;});
+      });
+    }
+  }
+  paletteCurrent=results.slice(0,14); paletteSel=0;
+  list.innerHTML=paletteCurrent.length?paletteCurrent.map(function(it,i){
+    return '<button type="button" class="'+(i===paletteSel?"sel":"")+'" data-pal="'+i+'"><span><span class="pt">'+esc(it.title)+'</span><span class="ps">'+esc(it.sub)+'</span></span><span class="badge pk">'+esc(it.kind)+"</span></button>";
+  }).join(""):'<div class="empty">'+L("Nothing found. Try: mandi, loan, buyer name…","कुछ नहीं मिला। आज़माएँ: मंडी, लोन, खरीदार नाम…")+"</div>";
+  list.querySelectorAll("[data-pal]").forEach(function(b){
+    b.onclick=function(){ runPalette(parseInt(b.getAttribute("data-pal"),10)); };
+  });
+}
+function runPalette(i){
+  var it=paletteCurrent[i]; if(!it) return;
+  closePalette(); it.act();
+}
+function openNotifs(){
+  var modal=$("notifModal"), list=$("notifList"), items=notifItems();
+  $("notifTitle").textContent="🔔 "+L("Notifications — due in 7 days","सूचनाएँ — 7 दिन में देय");
+  list.innerHTML=items.length?items.map(function(n,i){
+    return '<button type="button" class="entry" style="width:100%;text-align:left;cursor:pointer" data-notif="'+i+'"><span class="grow"><b class="t">'+esc(n.title)+'</b><span class="sub">'+esc(n.sub)+'</span></span><span aria-hidden="true">→</span></button>';
+  }).join(""):emptyBox("All clear — nothing due in the next 7 days.","सब ठीक — अगले 7 दिन में कुछ देय नहीं।");
+  list.querySelectorAll("[data-notif]").forEach(function(b){
+    b.onclick=function(){
+      var n=items[parseInt(b.getAttribute("data-notif"),10)];
+      modal.classList.remove("open");
+      if(n.mod==="saas") openSaas(n.tab||"dash"); else openModule(n.mod);
+    };
+  });
+  modal.classList.add("open");
+}
+/* ----- Dexie / IndexedDB data engine ----- */
+var dexieDb=null, dexieTimer=null;
+function dexieWrite(){
+  if(!dexieDb) return;
+  clearTimeout(dexieTimer);
+  dexieTimer=setTimeout(function(){
+    try{ dexieDb.kv.put({key:"db",value:JSON.parse(JSON.stringify(DB)),savedAt:Date.now()}).catch(function(){}); }catch(e){}
+  },350);
+}
+function initDexie(){
+  if(!window.indexedDB){ dexieStatus=L("localStorage (IndexedDB unavailable)","localStorage (IndexedDB उपलब्ध नहीं)"); return; }
+  loadLib("dexie").then(function(Dexie){
+    dexieDb=new Dexie("farmerDeskDb");
+    dexieDb.version(1).stores({kv:"key"});
+    return dexieDb.kv.get("db");
+  }).then(function(row){
+    dexieStatus=L("IndexedDB (Dexie) + localStorage backup","IndexedDB (Dexie) + localStorage बैकअप");
+    var localEmpty=DB.profiles.length===1&&DB.profiles[0].name==="Farmer"&&countEntries(DB.profiles[0].data)===0;
+    if(row&&row.value&&localEmpty){
+      var v=validateBackup(row.value);
+      if(v.ok&&v.db.profiles.reduce(function(s,p){return s+countEntries(p.data);},0)>0){
+        DB=v.db; syncState(); ensureSaas();
+        try{ localStorage.setItem(LS_KEY,JSON.stringify(DB)); }catch(e){}
+        applyLang();
+        toast(L("Data restored from IndexedDB ✓","IndexedDB से डेटा वापस आया ✓"));
+        return;
+      }
+    }
+    dexieWrite();
+  }).catch(function(){
+    dexieStatus=L("localStorage (IndexedDB blocked — backup file still works)","localStorage (IndexedDB ब्लॉक — बैकअप फाइल फिर भी काम करेगी)");
+  });
+}
+/* ----- Inject shell + wrap core functions ----- */
+(function initSaas(){
+  ensureSaas();
+  ICONS.saas='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="M17 13v8M13 17h8"/></svg>';
+  SEARCH_KEYS.saas="saas workspace dashboard pipeline kanban crm buyer calendar map mandi distance transport reports excel pdf csv import cloud supabase sync plan settings credits task document fpo";
+  if(!PROBLEMS.some(function(p){return p.id==="saas";})){
+    PROBLEMS.splice(2,0,{id:"saas",cls:"blue",icon:"saas",
+      en:"SaaS Workspace — run your farm",hi:"SaaS Workspace — खेत चलाएँ",
+      den:"Dashboard, season pipeline, buyer CRM, calendar, farm map, reports, cloud sync with your own free Supabase.",
+      dhi:"डैशबोर्ड, मौसम पाइपलाइन, खरीदार CRM, कैलेंडर, खेत नक्शा, रिपोर्ट, अपने मुफ़्त Supabase से क्लाउड सिंक।"});
+  }
+  /* SaaS module section */
+  var main=document.querySelector("main.wrap");
+  var sec=document.createElement("section");
+  sec.className="module"; sec.id="mod-saas";
+  sec.innerHTML='<button class="btn ghost small back" type="button" id="saasBack"></button><div id="saasRoot"></div>';
+  main.appendChild(sec);
+  $("saasBack").onclick=goHome;
+  /* dashboard strip on home */
+  var dash=document.createElement("div"); dash.id="saasHome";
+  var alertStrip=$("alertStrip");
+  alertStrip.parentNode.insertBefore(dash,alertStrip.nextSibling);
+  /* sidebar */
+  var sb=document.createElement("aside"); sb.id="sidebar"; document.body.appendChild(sb);
+  /* topbar search + bell */
+  var topIn=document.querySelector(".topbar-in");
+  var actions=document.createElement("div"); actions.className="top-actions";
+  actions.innerHTML='<button type="button" class="search-pill" id="paletteBtn" aria-label="Search">🔍 <span id="paletteBtnLabel"></span><kbd>Ctrl K</kbd></button>'+
+    '<span class="bell-wrap"><button type="button" class="icon-btn" id="bellBtn" aria-label="Notifications">🔔</button><span class="bell-badge" id="bellBadge" style="display:none">0</span></span>';
+  topIn.insertBefore(actions,$("langGroup")||null);
+  /* palette + notifications overlays */
+  var pal=document.createElement("div"); pal.className="palette"; pal.id="palette"; pal.setAttribute("role","dialog"); pal.setAttribute("aria-modal","true");
+  pal.innerHTML='<div class="palette-box"><input id="paletteInput" type="search" autocomplete="off"><div class="palette-list" id="paletteList"></div></div>';
+  document.body.appendChild(pal);
+  var nm=document.createElement("div"); nm.className="modal"; nm.id="notifModal"; nm.setAttribute("role","dialog"); nm.setAttribute("aria-modal","true");
+  nm.innerHTML='<div class="box" style="max-width:520px"><h3 id="notifTitle"></h3><div class="notif-list" id="notifList" style="margin-top:12px"></div>'+
+    '<div class="row"><button type="button" class="btn ghost" id="notifClose"></button></div></div>';
+  document.body.appendChild(nm);
+  $("paletteBtn").onclick=openPalette;
+  $("bellBtn").onclick=openNotifs;
+  $("notifClose").onclick=function(){ nm.classList.remove("open"); };
+  nm.addEventListener("click",function(e){ if(e.target===nm) nm.classList.remove("open"); });
+  pal.addEventListener("click",function(e){ if(e.target===pal) closePalette(); });
+  $("paletteInput").addEventListener("input",function(){ renderPalette(this.value); });
+  $("paletteInput").addEventListener("keydown",function(e){
+    if(e.key==="ArrowDown"){ e.preventDefault(); paletteSel=Math.min(paletteCurrent.length-1,paletteSel+1); }
+    else if(e.key==="ArrowUp"){ e.preventDefault(); paletteSel=Math.max(0,paletteSel-1); }
+    else if(e.key==="Enter"){ e.preventDefault(); runPalette(paletteSel); return; }
+    else return;
+    $("paletteList").querySelectorAll("[data-pal]").forEach(function(b,i){ b.classList.toggle("sel",i===paletteSel); });
+  });
+  document.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==="k"){ e.preventDefault(); openPalette(); }
+    if(e.key==="Escape"){ closePalette(); nm.classList.remove("open"); }
+  });
+  document.addEventListener("click",function(e){
+    var id=e.target&&e.target.id;
+    if(id==="backupAll"||id==="backupOne"||id==="shareFileBtn"){ saasSettings.backupDone=true; saveSettings(); }
+    if(id==="deleteConfirm"){
+      saasSettings.supabaseUrl=""; saasSettings.supabaseKey=""; saasSettings.agmarkKey=""; saasSettings.queue=[]; saasSettings.lastSync="";
+      saveSettings();
+      if(dexieDb){ try{ dexieDb.kv.clear().catch(function(){}); }catch(err){} }
+    }
+  });
+  window.addEventListener("online",function(){
+    renderDashHome();
+    if(cloudConfigured()&&(saasSettings.queue||[]).length){
+      requireCloudUser().then(function(){ cloudPush(); }).catch(function(){});
+    }
+  });
+  window.addEventListener("offline",function(){ renderDashHome(); });
+  /* wraps */
+  var _save=save;
+  save=function(){
+    _save(); ensureSaas(); dexieWrite();
+    if(cloudConfigured()&&!navigator.onLine){ saasSettings.queue=[{type:"push",at:Date.now()}]; saveSettings(); }
+    updateBell();
+  };
+  var _openModule=openModule;
+  openModule=function(id){
+    _openModule(id);
+    var back=$("saasBack"); if(back) back.textContent=L("← All problems","← सभी समस्याएँ");
+    if(id==="saas") renderSaas();
+    renderSidebar();
+  };
+  var _goHome=goHome;
+  goHome=function(){ _goHome(); renderSidebar(); };
+  var _renderHome=renderHome;
+  renderHome=function(){ _renderHome(); renderDashHome(); };
+  var _applyLang=applyLang;
+  applyLang=function(){
+    _applyLang();
+    var lbl=$("paletteBtnLabel"); if(lbl) lbl.textContent=L("Search…","खोजें…");
+    var nc=$("notifClose"); if(nc) nc.textContent=L("Close","बंद करें");
+    var back=$("saasBack"); if(back) back.textContent=L("← All problems","← सभी समस्याएँ");
+    renderSidebar();
+    if(currentModule==="saas") renderSaas();
+    updateBell();
+  };
+  renderBottomNav=function(){
+    var nav=$("bottomNav"); if(!nav) return;
+    nav.setAttribute("aria-label",L("Quick actions","त्वरित कार्य"));
+    var items=[
+      ["home",L("Home","होम"),'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 11 12 4l8 7M6 9.5V20h12V9.5"/></svg>'],
+      ["fair",L("Price","भाव"),ICONS.fair],
+      ["saas",L("Workspace","Workspace"),ICONS.saas],
+      ["online",L("Online","ऑनलाइन"),ICONS.online],
+      ["track",L("Tracking","ट्रैकिंग"),ICONS.track]
+    ];
+    nav.innerHTML=items.map(function(it){
+      var on=(it[0]==="home"&&!currentModule)||it[0]===currentModule;
+      return '<button type="button" class="'+(on?"on":"")+'" data-nav="'+it[0]+'">'+it[2]+"<span>"+it[1]+"</span></button>";
+    }).join("");
+    nav.querySelectorAll("[data-nav]").forEach(function(b){
+      b.onclick=function(){
+        var id=b.getAttribute("data-nav");
+        if(id==="home") goHome();
+        else if(id==="saas") openSaas(saasTab);
+        else openModule(id);
+      };
+    });
+  };
+  loadLib("dayjs").catch(function(){});
+  initDexie();
+  applyLang();
+  renderBottomNav();
+  renderSidebar();
+  updateBell();
+})();
+
 </script>
 </body>
 </html>
